@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T02:16:15+00:00",
+ "generated_at": "2026-12-01T10:00:21+00:00",
  "courts": [
   "ca1",
   "ca4",
@@ -4872,56 +4872,6 @@
     "live": "https://ww2.ca2.uscourts.gov/court.html"
    },
    "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
-  },
-  {
-   "id": "ca5-25-11102-2026-11-30",
-   "court": "ca5",
-   "docket": "25-11102",
-   "title": "Asbury Automotive Group, Et Al., Appellants v. Federal Trade Commission, Et Al.",
-   "date": "2026-11-30",
-   "time_local": "14:00",
-   "tz": "America/Chicago",
-   "location": "New Orleans, LA",
-   "room": "East Courtroom",
-   "origin": "Civil · Northern District of Texas, Fort Worth",
-   "issue": null,
-   "notes": [
-    "20 min per side"
-   ],
-   "panel": "Ho, Engelhardt, Wilson",
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca5.uscourts.gov/court-calendars/sitting?d=2026-11-30",
-    "live": "https://www.ca5.uscourts.gov/live-streams",
-    "recording": "https://storage.courtlistener.com/mp3/2026/11/30/asbury_automotive_v._ftc_cl_1.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107837/asbury-automotive-v-ftc/"
-   },
-   "live_note": null
-  },
-  {
-   "id": "ca5-25-60553-2026-11-30",
-   "court": "ca5",
-   "docket": "25-60553",
-   "title": "Sealed Appellee v. Seal Appellant, Appellant.",
-   "date": "2026-11-30",
-   "time_local": "14:00",
-   "tz": "America/Chicago",
-   "location": "New Orleans, LA",
-   "room": "East Courtroom",
-   "origin": "Criminal · Southern District of Mississippi, Jackson",
-   "issue": null,
-   "notes": [
-    "20 min per side"
-   ],
-   "panel": "Ho, Engelhardt, Wilson",
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca5.uscourts.gov/court-calendars/sitting?d=2026-11-30",
-    "live": "https://www.ca5.uscourts.gov/live-streams",
-    "recording": "https://storage.courtlistener.com/mp3/2026/11/30/sealed_v._sealed_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107839/sealed-v-sealed/"
-   },
-   "live_note": null
   },
   {
    "id": "ca9-26-4450-2026-11-30",
@@ -19375,27 +19325,6 @@
    "notes": null,
    "panel": "Bibas, Freeman, Bove",
    "no_argument": true,
-   "links": {
-    "calendar": "https://ca03portal.powerappsportals.us/Oral-Argument-Summary/?id=5edd89ef-cbe8-f111-84e7-001dd804bb46&hrngDt=2026-12-18",
-    "live": "https://www.youtube.com/channel/UCLSXp4JMYiFc7BHD_ln3d-w"
-   },
-   "live_note": "The 3rd Circuit streams argument audio live on YouTube."
-  },
-  {
-   "id": "ca3-25-3329-2026-12-18",
-   "court": "ca3",
-   "docket": "25-3329, 25-3413",
-   "title": "Stephen Snowdy et al v. Mercedes Benz USA LLC et al",
-   "date": "2026-12-18",
-   "time_local": "10:00",
-   "tz": "America/New_York",
-   "location": "Philadelphia, PA",
-   "room": "Maris Courtroom",
-   "origin": null,
-   "issue": null,
-   "notes": null,
-   "panel": "Bibas, Freeman, Bove",
-   "no_argument": false,
    "links": {
     "calendar": "https://ca03portal.powerappsportals.us/Oral-Argument-Summary/?id=5edd89ef-cbe8-f111-84e7-001dd804bb46&hrngDt=2026-12-18",
     "live": "https://www.youtube.com/channel/UCLSXp4JMYiFc7BHD_ln3d-w"
