@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T20:38:16+00:00",
+ "generated_at": "2026-12-01T02:16:15+00:00",
  "courts": [
   "ca1",
   "ca4",
@@ -16,1016 +16,6 @@
   "ca2"
  ],
  "cases": [
-  {
-   "id": "ca2-25-1212-2026-11-16",
-   "court": "ca2",
-   "docket": "25-1212",
-   "title": "Shixuan Luo v. AIK Renovation Inc., et al",
-   "date": "2026-11-16",
-   "time_local": "14:00",
-   "tz": "America/New_York",
-   "location": "New York, NY",
-   "room": null,
-   "origin": null,
-   "issue": null,
-   "notes": [
-    "5 min per side"
-   ],
-   "panel": "",
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2026&m=11&d=16&id=790791882",
-    "live": "https://ww2.ca2.uscourts.gov/court.html",
-    "recording": "https://storage.courtlistener.com/mp3/2026/11/16/luo_v._aik_renovation_inc._cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107592/luo-v-aik-renovation-inc/"
-   },
-   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
-  },
-  {
-   "id": "ca2-25-2209-2026-11-16",
-   "court": "ca2",
-   "docket": "25-2209",
-   "title": "Dalila Yeend, et al v. Akima Global Services, et al",
-   "date": "2026-11-16",
-   "time_local": "14:00",
-   "tz": "America/New_York",
-   "location": "New York, NY",
-   "room": null,
-   "origin": null,
-   "issue": null,
-   "notes": [
-    "10 min per side"
-   ],
-   "panel": "",
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2026&m=11&d=16&id=790791882",
-    "live": "https://ww2.ca2.uscourts.gov/court.html",
-    "recording": "https://storage.courtlistener.com/mp3/2026/11/16/yeend_v._akima_global_services_llc_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107590/yeend-v-akima-global-services-llc/"
-   },
-   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
-  },
-  {
-   "id": "ca2-25-629-2026-11-16",
-   "court": "ca2",
-   "docket": "25-629",
-   "title": "United States of America v. Devaughn Holmes",
-   "date": "2026-11-16",
-   "time_local": "14:00",
-   "tz": "America/New_York",
-   "location": "New York, NY",
-   "room": null,
-   "origin": null,
-   "issue": null,
-   "notes": null,
-   "panel": "",
-   "no_argument": true,
-   "links": {
-    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2026&m=11&d=16&id=790791882",
-    "live": "https://ww2.ca2.uscourts.gov/court.html"
-   },
-   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
-  },
-  {
-   "id": "ca2-26-2427-2026-11-16",
-   "court": "ca2",
-   "docket": "26-2427",
-   "title": "People of the State of New York v. Donald Trump",
-   "date": "2026-11-16",
-   "time_local": "14:00",
-   "tz": "America/New_York",
-   "location": "New York, NY",
-   "room": null,
-   "origin": null,
-   "issue": null,
-   "notes": [
-    "10 min per side"
-   ],
-   "panel": "",
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2026&m=11&d=16&id=790791882",
-    "live": "https://ww2.ca2.uscourts.gov/court.html",
-    "recording": "https://storage.courtlistener.com/mp3/2026/11/16/people_of_the_state_of_new_york_v._trump_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107591/people-of-the-state-of-new-york-v-trump/"
-   },
-   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
-  },
-  {
-   "id": "ca2-26-49-2026-11-16",
-   "court": "ca2",
-   "docket": "26-49",
-   "title": "In Re: GOL Linhas Aereas Inteligentes S.A.",
-   "date": "2026-11-16",
-   "time_local": "14:00",
-   "tz": "America/New_York",
-   "location": "New York, NY",
-   "room": null,
-   "origin": null,
-   "issue": null,
-   "notes": [
-    "10 min per side"
-   ],
-   "panel": "",
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2026&m=11&d=16&id=790791882",
-    "live": "https://ww2.ca2.uscourts.gov/court.html",
-    "recording": "https://storage.courtlistener.com/mp3/2026/11/16/in_re_gol_linhas_aereas_inteligentes_s.a._cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107593/in-re-gol-linhas-aereas-inteligentes-sa/"
-   },
-   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
-  },
-  {
-   "id": "ca2-26-870-2026-11-16",
-   "court": "ca2",
-   "docket": "26-870",
-   "title": "Charles Paul Amara v. Jonathan Hattenrath, et al",
-   "date": "2026-11-16",
-   "time_local": "14:00",
-   "tz": "America/New_York",
-   "location": "New York, NY",
-   "room": null,
-   "origin": null,
-   "issue": null,
-   "notes": null,
-   "panel": "",
-   "no_argument": true,
-   "links": {
-    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2026&m=11&d=16&id=790791882",
-    "live": "https://ww2.ca2.uscourts.gov/court.html"
-   },
-   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
-  },
-  {
-   "id": "ca8-25-2939-2026-11-16",
-   "court": "ca8",
-   "docket": "25-2939",
-   "title": "United States v. Robert Knapp",
-   "date": "2026-11-16",
-   "time_local": null,
-   "tz": "America/Chicago",
-   "location": "Omaha",
-   "room": null,
-   "origin": "SI",
-   "issue": null,
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://ecf.ca8.uscourts.gov/webcal/nov26kc.pdf",
-    "live": "https://www.ca8.uscourts.gov/news/"
-   },
-   "live_note": "The 8th Circuit posts a public listen-in phone number before each session."
-  },
-  {
-   "id": "ca8-25-2945-2026-11-16",
-   "court": "ca8",
-   "docket": "25-2945",
-   "title": "United States v. Robert Knapp",
-   "date": "2026-11-16",
-   "time_local": null,
-   "tz": "America/Chicago",
-   "location": "Omaha",
-   "room": null,
-   "origin": "SI",
-   "issue": null,
-   "notes": null,
-   "no_argument": true,
-   "links": {
-    "calendar": "https://ecf.ca8.uscourts.gov/webcal/nov26kc.pdf",
-    "live": "https://www.ca8.uscourts.gov/news/"
-   },
-   "live_note": "The 8th Circuit posts a public listen-in phone number before each session."
-  },
-  {
-   "id": "ca8-25-2965-2026-11-16",
-   "court": "ca8",
-   "docket": "25-2965",
-   "title": "United States v. Rodney Williams",
-   "date": "2026-11-16",
-   "time_local": null,
-   "tz": "America/Chicago",
-   "location": "Omaha",
-   "room": null,
-   "origin": "EM",
-   "issue": null,
-   "notes": null,
-   "no_argument": true,
-   "links": {
-    "calendar": "https://ecf.ca8.uscourts.gov/webcal/nov26kc.pdf",
-    "live": "https://www.ca8.uscourts.gov/news/"
-   },
-   "live_note": "The 8th Circuit posts a public listen-in phone number before each session."
-  },
-  {
-   "id": "ca8-25-3006-2026-11-16",
-   "court": "ca8",
-   "docket": "25-3006",
-   "title": "United States v. Sidney Hunt",
-   "date": "2026-11-16",
-   "time_local": null,
-   "tz": "America/Chicago",
-   "location": "Omaha",
-   "room": null,
-   "origin": "WA",
-   "issue": null,
-   "notes": null,
-   "no_argument": true,
-   "links": {
-    "calendar": "https://ecf.ca8.uscourts.gov/webcal/nov26kc.pdf",
-    "live": "https://www.ca8.uscourts.gov/news/"
-   },
-   "live_note": "The 8th Circuit posts a public listen-in phone number before each session."
-  },
-  {
-   "id": "ca8-25-3019-2026-11-16",
-   "court": "ca8",
-   "docket": "25-3019",
-   "title": "United States v. Freddie Summerville",
-   "date": "2026-11-16",
-   "time_local": null,
-   "tz": "America/Chicago",
-   "location": "Omaha",
-   "room": null,
-   "origin": "NI",
-   "issue": null,
-   "notes": null,
-   "no_argument": true,
-   "links": {
-    "calendar": "https://ecf.ca8.uscourts.gov/webcal/nov26kc.pdf",
-    "live": "https://www.ca8.uscourts.gov/news/"
-   },
-   "live_note": "The 8th Circuit posts a public listen-in phone number before each session."
-  },
-  {
-   "id": "ca8-25-3047-2026-11-16",
-   "court": "ca8",
-   "docket": "25-3047",
-   "title": "United States v. Shane McDowell",
-   "date": "2026-11-16",
-   "time_local": null,
-   "tz": "America/Chicago",
-   "location": "Omaha",
-   "room": null,
-   "origin": "NI",
-   "issue": null,
-   "notes": null,
-   "no_argument": true,
-   "links": {
-    "calendar": "https://ecf.ca8.uscourts.gov/webcal/nov26kc.pdf",
-    "live": "https://www.ca8.uscourts.gov/news/"
-   },
-   "live_note": "The 8th Circuit posts a public listen-in phone number before each session."
-  },
-  {
-   "id": "ca8-25-3049-2026-11-16",
-   "court": "ca8",
-   "docket": "25-3049",
-   "title": "United States v. Aaron Williams, Jr.",
-   "date": "2026-11-16",
-   "time_local": null,
-   "tz": "America/Chicago",
-   "location": "Omaha",
-   "room": null,
-   "origin": "SD",
-   "issue": null,
-   "notes": null,
-   "no_argument": true,
-   "links": {
-    "calendar": "https://ecf.ca8.uscourts.gov/webcal/nov26kc.pdf",
-    "live": "https://www.ca8.uscourts.gov/news/"
-   },
-   "live_note": "The 8th Circuit posts a public listen-in phone number before each session."
-  },
-  {
-   "id": "ca8-25-3077-2026-11-16",
-   "court": "ca8",
-   "docket": "25-3077",
-   "title": "United States v. Marvin Ford",
-   "date": "2026-11-16",
-   "time_local": null,
-   "tz": "America/Chicago",
-   "location": "Omaha",
-   "room": null,
-   "origin": "EA",
-   "issue": null,
-   "notes": null,
-   "no_argument": true,
-   "links": {
-    "calendar": "https://ecf.ca8.uscourts.gov/webcal/nov26stp.pdf",
-    "live": "https://www.ca8.uscourts.gov/news/"
-   },
-   "live_note": "The 8th Circuit posts a public listen-in phone number before each session."
-  },
-  {
-   "id": "ca8-25-3078-2026-11-16",
-   "court": "ca8",
-   "docket": "25-3078",
-   "title": "United States v. Jarkius Britton",
-   "date": "2026-11-16",
-   "time_local": null,
-   "tz": "America/Chicago",
-   "location": "Omaha",
-   "room": null,
-   "origin": "EA",
-   "issue": null,
-   "notes": null,
-   "no_argument": true,
-   "links": {
-    "calendar": "https://ecf.ca8.uscourts.gov/webcal/nov26stp.pdf",
-    "live": "https://www.ca8.uscourts.gov/news/"
-   },
-   "live_note": "The 8th Circuit posts a public listen-in phone number before each session."
-  },
-  {
-   "id": "ca8-25-3099-2026-11-16",
-   "court": "ca8",
-   "docket": "25-3099",
-   "title": "United States v. Cortez Jones",
-   "date": "2026-11-16",
-   "time_local": null,
-   "tz": "America/Chicago",
-   "location": "Omaha",
-   "room": null,
-   "origin": "EA",
-   "issue": null,
-   "notes": null,
-   "no_argument": true,
-   "links": {
-    "calendar": "https://ecf.ca8.uscourts.gov/webcal/nov26stp.pdf",
-    "live": "https://www.ca8.uscourts.gov/news/"
-   },
-   "live_note": "The 8th Circuit posts a public listen-in phone number before each session."
-  },
-  {
-   "id": "ca8-25-3160-2026-11-16",
-   "court": "ca8",
-   "docket": "25-3160",
-   "title": "United States v. Desean Yarber",
-   "date": "2026-11-16",
-   "time_local": null,
-   "tz": "America/Chicago",
-   "location": "Omaha",
-   "room": null,
-   "origin": "EM",
-   "issue": null,
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://ecf.ca8.uscourts.gov/webcal/nov26stp.pdf",
-    "live": "https://www.ca8.uscourts.gov/news/"
-   },
-   "live_note": "The 8th Circuit posts a public listen-in phone number before each session."
-  },
-  {
-   "id": "ca8-25-3162-2026-11-16",
-   "court": "ca8",
-   "docket": "25-3162",
-   "title": "United States v. Desean Yarber",
-   "date": "2026-11-16",
-   "time_local": null,
-   "tz": "America/Chicago",
-   "location": "Omaha",
-   "room": null,
-   "origin": "EM",
-   "issue": null,
-   "notes": null,
-   "no_argument": true,
-   "links": {
-    "calendar": "https://ecf.ca8.uscourts.gov/webcal/nov26stp.pdf",
-    "live": "https://www.ca8.uscourts.gov/news/"
-   },
-   "live_note": "The 8th Circuit posts a public listen-in phone number before each session."
-  },
-  {
-   "id": "ca8-25-3179-2026-11-16",
-   "court": "ca8",
-   "docket": "25-3179",
-   "title": "United States v. Brice Jackson",
-   "date": "2026-11-16",
-   "time_local": null,
-   "tz": "America/Chicago",
-   "location": "Omaha",
-   "room": null,
-   "origin": "WA",
-   "issue": null,
-   "notes": null,
-   "no_argument": true,
-   "links": {
-    "calendar": "https://ecf.ca8.uscourts.gov/webcal/nov26stp.pdf",
-    "live": "https://www.ca8.uscourts.gov/news/"
-   },
-   "live_note": "The 8th Circuit posts a public listen-in phone number before each session."
-  },
-  {
-   "id": "ca8-25-3199-2026-11-16",
-   "court": "ca8",
-   "docket": "25-3199",
-   "title": "United States v. Damon Foster",
-   "date": "2026-11-16",
-   "time_local": null,
-   "tz": "America/Chicago",
-   "location": "Omaha",
-   "room": null,
-   "origin": "EM",
-   "issue": null,
-   "notes": null,
-   "no_argument": true,
-   "links": {
-    "calendar": "https://ecf.ca8.uscourts.gov/webcal/nov26stp.pdf",
-    "live": "https://www.ca8.uscourts.gov/news/"
-   },
-   "live_note": "The 8th Circuit posts a public listen-in phone number before each session."
-  },
-  {
-   "id": "ca9-20-70898-2026-11-16",
-   "court": "ca9",
-   "docket": "20-70898",
-   "title": "Reyna Mendez-de Vasquez v. Todd Blanche",
-   "date": "2026-11-16",
-   "time_local": "09:00",
-   "tz": "America/Los_Angeles",
-   "location": "Seattle",
-   "room": "5th Floor Courtroom 3",
-   "origin": "Immigration · BIA",
-   "issue": null,
-   "notes": null,
-   "panel": null,
-   "no_argument": true,
-   "links": {
-    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-11-16&loc=SE",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
-   },
-   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
-  },
-  {
-   "id": "ca9-23-239-2026-11-16",
-   "court": "ca9",
-   "docket": "23-239",
-   "title": "Marquez Aguayo v. Blanche",
-   "date": "2026-11-16",
-   "time_local": "09:00",
-   "tz": "America/Los_Angeles",
-   "location": "San Francisco",
-   "room": "Courtroom 3, 3rd Floor Rm 307",
-   "origin": "Immigration · N. CA",
-   "issue": null,
-   "notes": [
-    "10 min per side"
-   ],
-   "panel": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-11-16&loc=SF",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
-   },
-   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
-  },
-  {
-   "id": "ca9-24-2999-2026-11-16",
-   "court": "ca9",
-   "docket": "24-2999",
-   "title": "Vaquiz-Rodriguez, et al. v. Blanche",
-   "date": "2026-11-16",
-   "time_local": "09:00",
-   "tz": "America/Los_Angeles",
-   "location": "San Francisco",
-   "room": "Courtroom 3, 3rd Floor Rm 307",
-   "origin": "Immigration · W. WA",
-   "issue": null,
-   "notes": [
-    "10 min per side"
-   ],
-   "panel": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-11-16&loc=SF",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
-   },
-   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
-  },
-  {
-   "id": "ca9-25-3721-2026-11-16",
-   "court": "ca9",
-   "docket": "25-3721",
-   "title": "USA v. Lund",
-   "date": "2026-11-16",
-   "time_local": "09:00",
-   "tz": "America/Los_Angeles",
-   "location": "San Francisco",
-   "room": "Courtroom 3, 3rd Floor Rm 307",
-   "origin": "Criminal · E. CA",
-   "issue": null,
-   "notes": [
-    "10 min per side"
-   ],
-   "panel": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-11-16&loc=SF",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
-   },
-   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
-  },
-  {
-   "id": "ca9-25-5118-2026-11-16",
-   "court": "ca9",
-   "docket": "25-5118",
-   "title": "Moonshadow Mobile, Inc. v. Labels and Lists, Inc.",
-   "date": "2026-11-16",
-   "time_local": "09:00",
-   "tz": "America/Los_Angeles",
-   "location": "Seattle",
-   "room": "5th Floor Courtroom 3",
-   "origin": "Civil · OR",
-   "issue": null,
-   "notes": [
-    "20 min per side"
-   ],
-   "panel": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-11-16&loc=SE",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
-   },
-   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
-  },
-  {
-   "id": "ca9-25-5275-2026-11-16",
-   "court": "ca9",
-   "docket": "25-5275",
-   "title": "USA v. Pasley",
-   "date": "2026-11-16",
-   "time_local": "09:00",
-   "tz": "America/Los_Angeles",
-   "location": "San Francisco",
-   "room": "Courtroom 3, 3rd Floor Rm 307",
-   "origin": "Criminal · E. CA",
-   "issue": null,
-   "notes": null,
-   "panel": null,
-   "no_argument": true,
-   "links": {
-    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-11-16&loc=SF",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
-   },
-   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
-  },
-  {
-   "id": "ca9-25-540-2026-11-16",
-   "court": "ca9",
-   "docket": "25-540",
-   "title": "Moonshadow Mobile, Inc. v. Labels and Lists, Inc.",
-   "date": "2026-11-16",
-   "time_local": "09:00",
-   "tz": "America/Los_Angeles",
-   "location": "Seattle",
-   "room": "5th Floor Courtroom 3",
-   "origin": "Civil · OR",
-   "issue": null,
-   "notes": [
-    "20 min per side"
-   ],
-   "panel": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-11-16&loc=SE",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
-   },
-   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
-  },
-  {
-   "id": "ca9-25-569-2026-11-16",
-   "court": "ca9",
-   "docket": "25-569",
-   "title": "Andrikos, et al. v. SSA Terminals, LLC, et al.",
-   "date": "2026-11-16",
-   "time_local": "09:00",
-   "tz": "America/Los_Angeles",
-   "location": "Pasadena",
-   "room": "Courtroom 3",
-   "origin": "Civil · C. CA",
-   "issue": null,
-   "notes": [
-    "20 min per side"
-   ],
-   "panel": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-11-16&loc=PAS",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
-   },
-   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
-  },
-  {
-   "id": "ca9-25-6228-2026-11-16",
-   "court": "ca9",
-   "docket": "25-6228",
-   "title": "Barrientos de Recinos, et al. v. Blanche",
-   "date": "2026-11-16",
-   "time_local": "09:00",
-   "tz": "America/Los_Angeles",
-   "location": "Pasadena",
-   "room": "Courtroom 3",
-   "origin": "Immigration · C. CA",
-   "issue": null,
-   "notes": null,
-   "panel": null,
-   "no_argument": true,
-   "links": {
-    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-11-16&loc=PAS",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
-   },
-   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
-  },
-  {
-   "id": "ca9-25-638-2026-11-16",
-   "court": "ca9",
-   "docket": "25-638",
-   "title": "Andrikos, et al. v. SSA Terminals, LLC, et al.",
-   "date": "2026-11-16",
-   "time_local": "09:00",
-   "tz": "America/Los_Angeles",
-   "location": "Pasadena",
-   "room": "Courtroom 3",
-   "origin": "Civil · C. CA",
-   "issue": null,
-   "notes": [
-    "20 min per side"
-   ],
-   "panel": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-11-16&loc=PAS",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
-   },
-   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
-  },
-  {
-   "id": "ca9-25-6522-2026-11-16",
-   "court": "ca9",
-   "docket": "25-6522",
-   "title": "Vaquiz-Rodriguez, et al. v. Blanche",
-   "date": "2026-11-16",
-   "time_local": "09:00",
-   "tz": "America/Los_Angeles",
-   "location": "San Francisco",
-   "room": "Courtroom 3, 3rd Floor Rm 307",
-   "origin": "Immigration · W. WA",
-   "issue": null,
-   "notes": [
-    "10 min per side"
-   ],
-   "panel": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-11-16&loc=SF",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
-   },
-   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
-  },
-  {
-   "id": "ca9-25-7657-2026-11-16",
-   "court": "ca9",
-   "docket": "25-7657",
-   "title": "DZ Reserve, et al. v. Meta Platforms, Inc.",
-   "date": "2026-11-16",
-   "time_local": "09:00",
-   "tz": "America/Los_Angeles",
-   "location": "San Francisco",
-   "room": "Courtroom 3, 3rd Floor Rm 307",
-   "origin": "Civil · N. CA",
-   "issue": null,
-   "notes": [
-    "20 min per side"
-   ],
-   "panel": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-11-16&loc=SF",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
-   },
-   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
-  },
-  {
-   "id": "ca9-26-1020-2026-11-16",
-   "court": "ca9",
-   "docket": "26-1020",
-   "title": "Guevara v. LaRose, et al.",
-   "date": "2026-11-16",
-   "time_local": "09:00",
-   "tz": "America/Los_Angeles",
-   "location": "Pasadena",
-   "room": "Courtroom 3",
-   "origin": "Habeas · S. CA",
-   "issue": null,
-   "notes": [
-    "15 min per side"
-   ],
-   "panel": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-11-16&loc=PAS",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
-   },
-   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
-  },
-  {
-   "id": "ca9-26-1495-2026-11-16",
-   "court": "ca9",
-   "docket": "26-1495",
-   "title": "Medina Escobar v. Blanche, et al.",
-   "date": "2026-11-16",
-   "time_local": "09:00",
-   "tz": "America/Los_Angeles",
-   "location": "Pasadena",
-   "room": "Courtroom 3",
-   "origin": "Habeas · S. CA",
-   "issue": null,
-   "notes": [
-    "15 min per side"
-   ],
-   "panel": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-11-16&loc=PAS",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
-   },
-   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
-  },
-  {
-   "id": "ca9-26-2297-2026-11-16",
-   "court": "ca9",
-   "docket": "26-2297",
-   "title": "Trujillo-Hernandez v. Warden of the Golden State Annex ICE Detention Facility, et al.",
-   "date": "2026-11-16",
-   "time_local": "09:00",
-   "tz": "America/Los_Angeles",
-   "location": "Pasadena",
-   "room": "Courtroom 3",
-   "origin": "Habeas · E. CA",
-   "issue": null,
-   "notes": [
-    "15 min per side"
-   ],
-   "panel": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-11-16&loc=PAS",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
-   },
-   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
-  },
-  {
-   "id": "ca9-26-2495-2026-11-16",
-   "court": "ca9",
-   "docket": "26-2495",
-   "title": "Frank's Landing Indian Community, et al. v. Enlow",
-   "date": "2026-11-16",
-   "time_local": "09:00",
-   "tz": "America/Los_Angeles",
-   "location": "Seattle",
-   "room": "5th Floor Courtroom 3",
-   "origin": "Civil · W. WA",
-   "issue": null,
-   "notes": [
-    "15 min per side"
-   ],
-   "panel": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-11-16&loc=SE",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
-   },
-   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
-  },
-  {
-   "id": "ca9-26-910-2026-11-16",
-   "court": "ca9",
-   "docket": "26-910",
-   "title": "Zavala Garcia v. Blanche",
-   "date": "2026-11-16",
-   "time_local": "09:00",
-   "tz": "America/Los_Angeles",
-   "location": "San Francisco",
-   "room": "Courtroom 3, 3rd Floor Rm 307",
-   "origin": "Immigration · NV",
-   "issue": null,
-   "notes": [
-    "15 min per side"
-   ],
-   "panel": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-11-16&loc=SF",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
-   },
-   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
-  },
-  {
-   "id": "ca9-25-5856-2026-11-16",
-   "court": "ca9",
-   "docket": "25-5856",
-   "title": "Moss v. Cleo AI, Inc.",
-   "date": "2026-11-16",
-   "time_local": "09:30",
-   "tz": "America/Los_Angeles",
-   "location": "San Francisco",
-   "room": "Courtroom 1, 3rd Floor Rm 338",
-   "origin": "Civil · W. WA",
-   "issue": null,
-   "notes": [
-    "15 min per side"
-   ],
-   "panel": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-11-16&loc=SF",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
-   },
-   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
-  },
-  {
-   "id": "ca9-25-6377-2026-11-16",
-   "court": "ca9",
-   "docket": "25-6377",
-   "title": "Vickery, et al. v. Empower Finance, Inc., et al.",
-   "date": "2026-11-16",
-   "time_local": "09:30",
-   "tz": "America/Los_Angeles",
-   "location": "San Francisco",
-   "room": "Courtroom 1, 3rd Floor Rm 338",
-   "origin": "Civil · N. CA",
-   "issue": null,
-   "notes": [
-    "15 min per side"
-   ],
-   "panel": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-11-16&loc=SF",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
-   },
-   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
-  },
-  {
-   "id": "ca9-25-7035-2026-11-16",
-   "court": "ca9",
-   "docket": "25-7035",
-   "title": "Revell v. Grant Money, LLC, et al.",
-   "date": "2026-11-16",
-   "time_local": "09:30",
-   "tz": "America/Los_Angeles",
-   "location": "San Francisco",
-   "room": "Courtroom 1, 3rd Floor Rm 338",
-   "origin": "Civil · N. CA",
-   "issue": null,
-   "notes": [
-    "15 min per side"
-   ],
-   "panel": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-11-16&loc=SF",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
-   },
-   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
-  },
-  {
-   "id": "ca9-25-7278-2026-11-16",
-   "court": "ca9",
-   "docket": "25-7278",
-   "title": "Felix-Garcia v. Blanche",
-   "date": "2026-11-16",
-   "time_local": "09:30",
-   "tz": "America/Los_Angeles",
-   "location": "Pasadena",
-   "room": "Courtroom 1",
-   "origin": "Immigration · C. CA",
-   "issue": null,
-   "notes": null,
-   "panel": null,
-   "no_argument": true,
-   "links": {
-    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-11-16&loc=PAS",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
-   },
-   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
-  },
-  {
-   "id": "ca9-26-1039-2026-11-16",
-   "court": "ca9",
-   "docket": "26-1039",
-   "title": "Felix-Garcia v. Blanche",
-   "date": "2026-11-16",
-   "time_local": "09:30",
-   "tz": "America/Los_Angeles",
-   "location": "Pasadena",
-   "room": "Courtroom 1",
-   "origin": "Immigration · C. CA",
-   "issue": null,
-   "notes": null,
-   "panel": null,
-   "no_argument": true,
-   "links": {
-    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-11-16&loc=PAS",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
-   },
-   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
-  },
-  {
-   "id": "ca9-26-12-2026-11-16",
-   "court": "ca9",
-   "docket": "26-12",
-   "title": "Russell, et al. v. Dave Inc., et al.",
-   "date": "2026-11-16",
-   "time_local": "09:30",
-   "tz": "America/Los_Angeles",
-   "location": "San Francisco",
-   "room": "Courtroom 1, 3rd Floor Rm 338",
-   "origin": "Civil · C. CA",
-   "issue": null,
-   "notes": [
-    "15 min per side"
-   ],
-   "panel": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-11-16&loc=SF",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
-   },
-   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
-  },
-  {
-   "id": "cadc-25-1119-2026-11-16",
-   "court": "cadc",
-   "docket": "25-1119",
-   "title": "Service Employees International Union v. NLRB",
-   "date": "2026-11-16",
-   "time_local": "09:30",
-   "tz": "America/New_York",
-   "location": "Washington, DC",
-   "room": "USCA Courtroom 31",
-   "origin": null,
-   "issue": null,
-   "notes": null,
-   "panel": "Henderson, Millett, Rogers",
-   "no_argument": false,
-   "links": {
-    "calendar": "https://media.cadc.uscourts.gov/calendar/calendar.php?cal=FutureDates",
-    "live": "https://media.cadc.uscourts.gov/calendar/calendar.php?cal=TodaysSitting",
-    "recording": "https://storage.courtlistener.com/mp3/2026/11/16/service_employees_international_union_v._nlrb_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107574/service-employees-international-union-v-nlrb/"
-   },
-   "live_note": "Live audio from the court's Today's Sitting page (also on its YouTube channel)."
-  },
-  {
-   "id": "cadc-26-5113-2026-11-16",
-   "court": "cadc",
-   "docket": "26-5113",
-   "title": "New York Times Company v. DOD",
-   "date": "2026-11-16",
-   "time_local": "09:30",
-   "tz": "America/New_York",
-   "location": "Washington, DC",
-   "room": "USCA Courtroom 31",
-   "origin": null,
-   "issue": null,
-   "notes": null,
-   "panel": "Henderson, Millett, Rogers",
-   "no_argument": false,
-   "links": {
-    "calendar": "https://media.cadc.uscourts.gov/calendar/calendar.php?cal=FutureDates",
-    "live": "https://media.cadc.uscourts.gov/calendar/calendar.php?cal=TodaysSitting",
-    "recording": "https://storage.courtlistener.com/mp3/2026/11/16/new_york_times_company_v._dod_cl_1.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107576/new-york-times-company-v-dod/"
-   },
-   "live_note": "Live audio from the court's Today's Sitting page (also on its YouTube channel)."
-  },
-  {
-   "id": "cadc-26-5253-2026-11-16",
-   "court": "cadc",
-   "docket": "26-5253",
-   "title": "New York Times Company v. DOD",
-   "date": "2026-11-16",
-   "time_local": "09:30",
-   "tz": "America/New_York",
-   "location": "Washington, DC",
-   "room": "USCA Courtroom 31",
-   "origin": null,
-   "issue": null,
-   "notes": null,
-   "panel": "Henderson, Millett, Rogers",
-   "no_argument": false,
-   "links": {
-    "calendar": "https://media.cadc.uscourts.gov/calendar/calendar.php?cal=FutureDates",
-    "live": "https://media.cadc.uscourts.gov/calendar/calendar.php?cal=TodaysSitting",
-    "recording": "https://storage.courtlistener.com/mp3/2026/11/16/new_york_times_company_v._dod_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107575/new-york-times-company-v-dod/"
-   },
-   "live_note": "Live audio from the court's Today's Sitting page (also on its YouTube channel)."
-  },
   {
    "id": "ca2-25-1965-2026-11-17",
    "court": "ca2",
@@ -3382,9 +2372,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://ecf.ca8.uscourts.gov/webcal/nov26kc.pdf",
-    "live": "https://www.ca8.uscourts.gov/news/",
-    "recording": "https://storage.courtlistener.com/mp3/2026/11/19/united_states_v._anthony_jordan_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107769/united-states-v-anthony-jordan/"
+    "live": "https://www.ca8.uscourts.gov/news/"
    },
    "live_note": "The 8th Circuit posts a public listen-in phone number before each session."
   },
@@ -3424,9 +2412,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://ecf.ca8.uscourts.gov/webcal/nov26stp.pdf",
-    "live": "https://www.ca8.uscourts.gov/news/",
-    "recording": "https://storage.courtlistener.com/mp3/2026/11/19/speed_rmg_partners_llc_v._arctic_cat_sales_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107770/speed-rmg-partners-llc-v-arctic-cat-sales/"
+    "live": "https://www.ca8.uscourts.gov/news/"
    },
    "live_note": "The 8th Circuit posts a public listen-in phone number before each session."
   },
@@ -3486,9 +2472,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://ecf.ca8.uscourts.gov/webcal/nov26stp.pdf",
-    "live": "https://www.ca8.uscourts.gov/news/",
-    "recording": "https://storage.courtlistener.com/mp3/2026/11/19/united_states_v._anthony_sorensen_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107768/united-states-v-anthony-sorensen/"
+    "live": "https://www.ca8.uscourts.gov/news/"
    },
    "live_note": "The 8th Circuit posts a public listen-in phone number before each session."
   },
@@ -3528,9 +2512,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://ecf.ca8.uscourts.gov/webcal/nov26kc.pdf",
-    "live": "https://www.ca8.uscourts.gov/news/",
-    "recording": "https://storage.courtlistener.com/mp3/2026/11/19/d.l._v._omaha_public_schools_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107772/dl-v-omaha-public-schools/"
+    "live": "https://www.ca8.uscourts.gov/news/"
    },
    "live_note": "The 8th Circuit posts a public listen-in phone number before each session."
   },
@@ -3550,9 +2532,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://ecf.ca8.uscourts.gov/webcal/nov26kc.pdf",
-    "live": "https://www.ca8.uscourts.gov/news/",
-    "recording": "https://storage.courtlistener.com/mp3/2026/11/19/ice_zone_partners_llc_v._chicago_title_insurance_company_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107771/ice-zone-partners-llc-v-chicago-title-insurance-company/"
+    "live": "https://www.ca8.uscourts.gov/news/"
    },
    "live_note": "The 8th Circuit posts a public listen-in phone number before each session."
   },
@@ -3572,9 +2552,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://ecf.ca8.uscourts.gov/webcal/nov26kc.pdf",
-    "live": "https://www.ca8.uscourts.gov/news/",
-    "recording": "https://storage.courtlistener.com/mp3/2026/11/19/united_states_v._david_becker_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107758/united-states-v-david-becker/"
+    "live": "https://www.ca8.uscourts.gov/news/"
    },
    "live_note": "The 8th Circuit posts a public listen-in phone number before each session."
   },
@@ -3614,9 +2592,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://ecf.ca8.uscourts.gov/webcal/nov26stp.pdf",
-    "live": "https://www.ca8.uscourts.gov/news/",
-    "recording": "https://storage.courtlistener.com/mp3/2026/11/19/united_states_v._chad_anderson_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107767/united-states-v-chad-anderson/"
+    "live": "https://www.ca8.uscourts.gov/news/"
    },
    "live_note": "The 8th Circuit posts a public listen-in phone number before each session."
   },
@@ -3636,9 +2612,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://ecf.ca8.uscourts.gov/webcal/nov26stp.pdf",
-    "live": "https://www.ca8.uscourts.gov/news/",
-    "recording": "https://storage.courtlistener.com/mp3/2026/11/19/united_states_v._derrick_thompson_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107757/united-states-v-derrick-thompson/"
+    "live": "https://www.ca8.uscourts.gov/news/"
    },
    "live_note": "The 8th Circuit posts a public listen-in phone number before each session."
   },
@@ -3723,9 +2697,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-11-19&loc=PAS",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
-    "recording": "https://storage.courtlistener.com/mp3/2026/11/19/king_v._cavic_aviation_leasing_ireland_22_co._cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107788/king-v-cavic-aviation-leasing-ireland-22-co/"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -3748,9 +2720,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-11-19&loc=PAS",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
-    "recording": "https://storage.courtlistener.com/mp3/2026/11/19/castillo-cerda_v._blanche_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107787/castillo-cerda-v-blanche/"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -3773,9 +2743,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-11-19&loc=SF",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
-    "recording": "https://storage.courtlistener.com/mp3/2026/11/19/singh_v._blanche_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107765/singh-v-blanche/"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -3798,9 +2766,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-11-19&loc=SF",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
-    "recording": "https://storage.courtlistener.com/mp3/2026/11/19/maksimov_v._shriners_hospitals_for_children_inc._cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107764/maksimov-v-shriners-hospitals-for-children-inc/"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -3823,9 +2789,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-11-19&loc=SF",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
-    "recording": "https://storage.courtlistener.com/mp3/2026/11/19/fujishige_v._amazon.com_services_llc_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107763/fujishige-v-amazoncom-services-llc/"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -3848,9 +2812,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-11-19&loc=SF",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
-    "recording": "https://storage.courtlistener.com/mp3/2026/11/19/sundaram_v._freshworks_inc._cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107762/sundaram-et-al-v-freshworks-inc-et-al/"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -3873,9 +2835,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-11-19&loc=PAS",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
-    "recording": "https://storage.courtlistener.com/mp3/2026/11/19/miranda_argueta_v._blanche_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107786/miranda-argueta-et-al-v-bondi/"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -3898,9 +2858,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-11-19&loc=PAS",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
-    "recording": "https://storage.courtlistener.com/mp3/2026/11/19/smith_v._county_of_orange_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107785/smith-v-county-of-orange/"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -3923,9 +2881,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-11-19&loc=SF",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
-    "recording": "https://storage.courtlistener.com/mp3/2026/11/19/myers_v._sazerac_company_inc._cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107761/myers-et-al-v-sazerac-company-inc/"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -3969,9 +2925,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-11-19&loc=SF",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
-    "recording": "https://storage.courtlistener.com/mp3/2026/11/19/valencia_project_llc_v._commissioner_of_internal_revenue_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107760/valencia-project-llc-v-commissioner-of-internal-revenue/"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -3994,9 +2948,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-11-19&loc=SF",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
-    "recording": "https://storage.courtlistener.com/mp3/2026/11/19/alfaro-ramirez_v._blanche_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107766/alfaro-ramirez-v-blanche/"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -4019,9 +2971,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-11-19&loc=SE",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
-    "recording": "https://storage.courtlistener.com/mp3/2026/11/19/united_states_v._holt_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107778/united-states-v-holt/"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -4067,9 +3017,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-11-19&loc=SE",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
-    "recording": "https://storage.courtlistener.com/mp3/2026/11/19/campbell_v._bessent_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107777/campbell-v-bessent/"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -4113,9 +3061,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-11-19&loc=PAS",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
-    "recording": "https://storage.courtlistener.com/mp3/2026/11/19/harden_v._amazon.com_services_llc_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107783/harden-et-al-v-amazoncom-services-llc-et-al/"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -4138,9 +3084,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-11-19&loc=SE",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
-    "recording": "https://storage.courtlistener.com/mp3/2026/11/19/in_re_blackwell_v._porcel_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107776/in-re-blackwell-v-porcel/"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -4205,9 +3149,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-11-19&loc=SE",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
-    "recording": "https://storage.courtlistener.com/mp3/2026/11/19/united_states_v._hindman_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107775/united-states-v-hindman/"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -4230,9 +3172,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-11-19&loc=PAS",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
-    "recording": "https://storage.courtlistener.com/mp3/2026/11/19/kidd_v._mullin_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107784/kidd-et-al-v-mullin-et-al/"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -4255,9 +3195,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-11-19&loc=PHX",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
-    "recording": "https://storage.courtlistener.com/mp3/2026/11/19/melton_v._county_of_maricopa_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107774/melton-v-county-of-maricopa/"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -4303,9 +3241,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-11-19&loc=PHX",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
-    "recording": "https://storage.courtlistener.com/mp3/2026/11/19/kelly_ii_v._arizona_medical_board_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107773/kelly-ii-v-arizona-medical-board/"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -4328,9 +3264,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-11-19&loc=SF",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
-    "recording": "https://storage.courtlistener.com/mp3/2026/11/19/rodriguez-meza_v._blanche_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107759/rodriguez-meza-v-blanche-et-al/"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -4353,9 +3287,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-11-19&loc=SE",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
-    "recording": "https://storage.courtlistener.com/mp3/2026/11/19/longworth_v._trump_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107782/longworth-et-al-v-trump-et-al/"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -4561,9 +3493,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://ecf.ca8.uscourts.gov/webcal/nov26stp.pdf",
-    "live": "https://www.ca8.uscourts.gov/news/",
-    "recording": "https://storage.courtlistener.com/mp3/2026/11/20/united_states_v._jesse_white_bull_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107806/united-states-v-jesse-white-bull/"
+    "live": "https://www.ca8.uscourts.gov/news/"
    },
    "live_note": "The 8th Circuit posts a public listen-in phone number before each session."
   },
@@ -4583,9 +3513,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://ecf.ca8.uscourts.gov/webcal/nov26stp.pdf",
-    "live": "https://www.ca8.uscourts.gov/news/",
-    "recording": "https://storage.courtlistener.com/mp3/2026/11/20/united_states_v._kirk_hollow_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107805/united-states-v-kirk-hollow/"
+    "live": "https://www.ca8.uscourts.gov/news/"
    },
    "live_note": "The 8th Circuit posts a public listen-in phone number before each session."
   },
@@ -4625,9 +3553,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://ecf.ca8.uscourts.gov/webcal/nov26kc.pdf",
-    "live": "https://www.ca8.uscourts.gov/news/",
-    "recording": "https://storage.courtlistener.com/mp3/2026/11/20/united_states_v._april_adams_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107810/united-states-v-april-adams/"
+    "live": "https://www.ca8.uscourts.gov/news/"
    },
    "live_note": "The 8th Circuit posts a public listen-in phone number before each session."
   },
@@ -4647,9 +3573,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://ecf.ca8.uscourts.gov/webcal/nov26kc.pdf",
-    "live": "https://www.ca8.uscourts.gov/news/",
-    "recording": "https://storage.courtlistener.com/mp3/2026/11/20/united_states_v._carlan_penney_jr._cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107809/united-states-v-carlan-penney-jr/"
+    "live": "https://www.ca8.uscourts.gov/news/"
    },
    "live_note": "The 8th Circuit posts a public listen-in phone number before each session."
   },
@@ -4709,9 +3633,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://ecf.ca8.uscourts.gov/webcal/nov26stp.pdf",
-    "live": "https://www.ca8.uscourts.gov/news/",
-    "recording": "https://storage.courtlistener.com/mp3/2026/11/20/united_states_v._jacob_barba_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107807/united-states-v-jacob-barba/"
+    "live": "https://www.ca8.uscourts.gov/news/"
    },
    "live_note": "The 8th Circuit posts a public listen-in phone number before each session."
   },
@@ -4731,9 +3653,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://ecf.ca8.uscourts.gov/webcal/nov26kc.pdf",
-    "live": "https://www.ca8.uscourts.gov/news/",
-    "recording": "https://storage.courtlistener.com/mp3/2026/11/20/united_states_v._dameon_christian_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107808/united-states-v-dameon-christian/"
+    "live": "https://www.ca8.uscourts.gov/news/"
    },
    "live_note": "The 8th Circuit posts a public listen-in phone number before each session."
   },
@@ -4776,9 +3696,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-11-20&loc=SE",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
-    "recording": "https://storage.courtlistener.com/mp3/2026/11/20/siren_retail_corporation_dba_starbucks_v._national_labor_relations_board_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107792/siren-retail-corporation-dba-starbucks-v-national-labor-relations-board/"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -4824,9 +3742,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-11-20&loc=SE",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
-    "recording": "https://storage.courtlistener.com/mp3/2026/11/20/cottonwood_environmental_law_center_v._big_sky_water_and_sewer_district_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107791/cottonwood-environmental-law-center-v-big-sky-water-and-sewer-district/"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -4870,9 +3786,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-11-20&loc=SE",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
-    "recording": "https://storage.courtlistener.com/mp3/2026/11/20/cottonwood_environmental_law_center_v._yellowstone_mountain_club_llc_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107793/cottonwood-environmental-law-center-v-yellowstone-mountain-club-llc/"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -4895,9 +3809,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-11-20&loc=PAS",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
-    "recording": "https://storage.courtlistener.com/mp3/2026/11/20/oswaldo_moreno_v._todd_blanche_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107820/oswaldo-moreno-v-todd-blanche/"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -4964,9 +3876,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-11-20&loc=SF",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
-    "recording": "https://storage.courtlistener.com/mp3/2026/11/20/ramirez-herrera_v._blanche_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107804/ramirez-herrera-v-bondi/"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -5031,9 +3941,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-11-20&loc=PAS",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
-    "recording": "https://storage.courtlistener.com/mp3/2026/11/20/united_states_v._white_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107819/united-states-of-america-v-white/"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -5077,9 +3985,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-11-20&loc=PAS",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
-    "recording": "https://storage.courtlistener.com/mp3/2026/11/20/ho_v._marathon_patent_group_inc._cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107817/ho-v-marathon-patent-group-inc/"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -5125,9 +4031,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-11-20&loc=PAS",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
-    "recording": "https://storage.courtlistener.com/mp3/2026/11/20/hernandez_v._county_of_san_bernardino_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107816/hernandez-v-county-of-san-bernardino-et-al/"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -5150,9 +4054,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-11-20&loc=SF",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
-    "recording": "https://storage.courtlistener.com/mp3/2026/11/20/hanible_v._county_of_solano_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107801/hanible-v-county-of-solano/"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -5175,9 +4077,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-11-20&loc=SF",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
-    "recording": "https://storage.courtlistener.com/mp3/2026/11/20/man_v._blanche_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107800/man-v-blanche/"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -5200,9 +4100,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-11-20&loc=SF",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
-    "recording": "https://storage.courtlistener.com/mp3/2026/11/20/cespedes-rincon_v._blanche_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107799/cespedes-rincon-v-blanche/"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -5267,9 +4165,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-11-20&loc=PAS",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
-    "recording": "https://storage.courtlistener.com/mp3/2026/11/20/united_states_v._smeltzer_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107818/united-states-v-smeltzer/"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -5292,9 +4188,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-11-20&loc=SF",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
-    "recording": "https://storage.courtlistener.com/mp3/2026/11/20/ecohub_llc_v._recology_inc._cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107803/ecohub-llc-v-recology-inc-et-al/"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -5317,9 +4211,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-11-20&loc=SF",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
-    "recording": "https://storage.courtlistener.com/mp3/2026/11/20/dickerson_v._macmillan_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107802/dickerson-v-macmillan/"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -5342,9 +4234,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-11-20&loc=PAS",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
-    "recording": "https://storage.courtlistener.com/mp3/2026/11/20/muthoka_v._the_regents_of_the_university_of_california_irvine_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107815/muthoka-v-the-regents-of-the-university-of-california-irvine/"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -5367,9 +4257,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-11-20&loc=PAS",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
-    "recording": "https://storage.courtlistener.com/mp3/2026/11/20/medina_v._bisignano_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107814/medina-v-dudek/"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -5392,9 +4280,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-11-20&loc=PAS",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
-    "recording": "https://storage.courtlistener.com/mp3/2026/11/20/valor_systems_inc._v._transx_systems_inc._cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107813/valor-systems-inc-et-al-v-transx-systems-inc-et-al/"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -5417,9 +4303,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-11-20&loc=PAS",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
-    "recording": "https://storage.courtlistener.com/mp3/2026/11/20/garcia_v._blanche_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107811/garcia-v-blanche/"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -5442,9 +4326,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-11-20&loc=SF",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
-    "recording": "https://storage.courtlistener.com/mp3/2026/11/20/huerta_sanchez_i_v._blanche_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107798/huerta-sanchez-i-v-blanche/"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -5467,9 +4349,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-11-20&loc=SF",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
-    "recording": "https://storage.courtlistener.com/mp3/2026/11/20/cirkunovs_v._zuffa_llc_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107797/cirkunovs-v-zuffa-llc-et-al/"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -5916,7 +4796,9 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2026&m=11&d=30&id=790785007",
-    "live": "https://ww2.ca2.uscourts.gov/court.html"
+    "live": "https://ww2.ca2.uscourts.gov/court.html",
+    "recording": "https://storage.courtlistener.com/mp3/2026/11/30/united_states_v._goetze_cl.mp3",
+    "recording_page": "https://www.courtlistener.com/audio/107832/united-states-v-goetze/"
    },
    "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
   },
@@ -5939,7 +4821,9 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2026&m=11&d=30&id=790785007",
-    "live": "https://ww2.ca2.uscourts.gov/court.html"
+    "live": "https://ww2.ca2.uscourts.gov/court.html",
+    "recording": "https://storage.courtlistener.com/mp3/2026/11/30/crespo_v._aviles-ramos_cl.mp3",
+    "recording_page": "https://www.courtlistener.com/audio/107834/crespo-v-aviles-ramos/"
    },
    "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
   },
@@ -5962,7 +4846,9 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2026&m=11&d=30&id=790785007",
-    "live": "https://ww2.ca2.uscourts.gov/court.html"
+    "live": "https://ww2.ca2.uscourts.gov/court.html",
+    "recording": "https://storage.courtlistener.com/mp3/2026/11/30/in_re_wythe_berry_fee_owner_llc_cl.mp3",
+    "recording_page": "https://www.courtlistener.com/audio/107833/in-re-wythe-berry-fee-owner-llc/"
    },
    "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
   },
@@ -6006,7 +4892,9 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca5.uscourts.gov/court-calendars/sitting?d=2026-11-30",
-    "live": "https://www.ca5.uscourts.gov/live-streams"
+    "live": "https://www.ca5.uscourts.gov/live-streams",
+    "recording": "https://storage.courtlistener.com/mp3/2026/11/30/asbury_automotive_v._ftc_cl_1.mp3",
+    "recording_page": "https://www.courtlistener.com/audio/107837/asbury-automotive-v-ftc/"
    },
    "live_note": null
   },
@@ -6029,7 +4917,9 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca5.uscourts.gov/court-calendars/sitting?d=2026-11-30",
-    "live": "https://www.ca5.uscourts.gov/live-streams"
+    "live": "https://www.ca5.uscourts.gov/live-streams",
+    "recording": "https://storage.courtlistener.com/mp3/2026/11/30/sealed_v._sealed_cl.mp3",
+    "recording_page": "https://www.courtlistener.com/audio/107839/sealed-v-sealed/"
    },
    "live_note": null
   },
@@ -6052,7 +4942,9 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-11-30&loc=SF",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
+    "recording": "https://storage.courtlistener.com/mp3/2026/11/30/washington_department_of_health_v._the_geo_group_inc._cl.mp3",
+    "recording_page": "https://www.courtlistener.com/audio/107838/washington-department-of-health-v-the-geo-group-inc/"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -8101,6 +6993,106 @@
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
   {
+   "id": "ca1-25-1346-2026-12-07",
+   "court": "ca1",
+   "docket": "25-1346",
+   "title": "United States v. Santo Rafael Franco Andujar",
+   "date": "2026-12-07",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Boston, MA",
+   "room": "Panel Courtroom",
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca1.uscourts.gov/sites/ca1/files/calendar.pdf",
+    "live": "https://www.ca1.uscourts.gov/courtlivestream"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca1-25-1728-2026-12-07",
+   "court": "ca1",
+   "docket": "25-1728",
+   "title": "Joseph J. Rizzuti, et al. v. Michael Cappabianca, Jr., et al.",
+   "date": "2026-12-07",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Boston, MA",
+   "room": "Panel Courtroom",
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca1.uscourts.gov/sites/ca1/files/calendar.pdf",
+    "live": "https://www.ca1.uscourts.gov/courtlivestream"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca1-25-2228-2026-12-07",
+   "court": "ca1",
+   "docket": "25-2228",
+   "title": "Kizza Verian Ssegirinya v. Todd Blanche",
+   "date": "2026-12-07",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Boston, MA",
+   "room": "Panel Courtroom",
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca1.uscourts.gov/sites/ca1/files/calendar.pdf",
+    "live": "https://www.ca1.uscourts.gov/courtlivestream"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca1-26-1006-2026-12-07",
+   "court": "ca1",
+   "docket": "26-1006",
+   "title": "Kevin S. Francis v. Kenneth Lizotte",
+   "date": "2026-12-07",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Boston, MA",
+   "room": "Panel Courtroom",
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca1.uscourts.gov/sites/ca1/files/calendar.pdf",
+    "live": "https://www.ca1.uscourts.gov/courtlivestream"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca1-26-1151-2026-12-07",
+   "court": "ca1",
+   "docket": "26-1151",
+   "title": "Scarlett Pavlovich v. Amanda Palmer",
+   "date": "2026-12-07",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Boston, MA",
+   "room": "Panel Courtroom",
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca1.uscourts.gov/sites/ca1/files/calendar.pdf",
+    "live": "https://www.ca1.uscourts.gov/courtlivestream"
+   },
+   "live_note": null
+  },
+  {
    "id": "ca2-23-7094-2026-12-07",
    "court": "ca2",
    "docket": "23-7094",
@@ -9760,6 +8752,86 @@
    "live_note": null
   },
   {
+   "id": "ca1-24-1606-2026-12-08",
+   "court": "ca1",
+   "docket": "24-1606",
+   "title": "United States v. Doyal Kalita",
+   "date": "2026-12-08",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Boston, MA",
+   "room": "Panel Courtroom",
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca1.uscourts.gov/sites/ca1/files/calendar.pdf",
+    "live": "https://www.ca1.uscourts.gov/courtlivestream"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca1-24-2089-2026-12-08",
+   "court": "ca1",
+   "docket": "24-2089",
+   "title": "United States v. Basilio Matías-Fajardo",
+   "date": "2026-12-08",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Boston, MA",
+   "room": "Panel Courtroom",
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca1.uscourts.gov/sites/ca1/files/calendar.pdf",
+    "live": "https://www.ca1.uscourts.gov/courtlivestream"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca1-26-1161-2026-12-08",
+   "court": "ca1",
+   "docket": "26-1161",
+   "title": "Seamus Thomas Culleton v. Todd Blanche, et al.",
+   "date": "2026-12-08",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Boston, MA",
+   "room": "Panel Courtroom",
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca1.uscourts.gov/sites/ca1/files/calendar.pdf",
+    "live": "https://www.ca1.uscourts.gov/courtlivestream"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca1-26-1264-2026-12-08",
+   "court": "ca1",
+   "docket": "26-1264",
+   "title": "A Woman's Concern, Inc. v. Maura T. Healey, et al.",
+   "date": "2026-12-08",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Boston, MA",
+   "room": "Panel Courtroom",
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca1.uscourts.gov/sites/ca1/files/calendar.pdf",
+    "live": "https://www.ca1.uscourts.gov/courtlivestream"
+   },
+   "live_note": null
+  },
+  {
    "id": "ca2-24-1860-2026-12-08",
    "court": "ca2",
    "docket": "24-1860",
@@ -10114,7 +9186,7 @@
    "location": "Montgomery",
    "room": "Panel 3 · Blue Courtroom (Room 339)",
    "origin": null,
-   "issue": "Labor: Whether district court erred in granting summary judgment for defendants employer and union",
+   "issue": "Constitutional Law: Whether Maryland law prohibiting out-of-state beer manufacturers from transporting beer directly to consumers in Maryland violates dormant Commerce Clause.",
    "notes": null,
    "no_argument": false,
    "links": {
@@ -10164,46 +9236,6 @@
    "live_note": null
   },
   {
-   "id": "ca4-25-2445-2026-12-08",
-   "court": "ca4",
-   "docket": "25-2445",
-   "title": "In re: Gary Williams",
-   "date": "2026-12-08",
-   "time_local": "09:30",
-   "tz": "America/Chicago",
-   "location": "Montgomery",
-   "room": "Panel 4 · Gold Courtroom (Room 348)",
-   "origin": null,
-   "issue": "Mandamus: Whether South Carolina v. Moore, 447 F.2d 1067 (4th Cir. 1971), applies to petitioners",
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalDec82026.pdf",
-    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
-   },
-   "live_note": null
-  },
-  {
-   "id": "ca4-25-2470-2026-12-08",
-   "court": "ca4",
-   "docket": "25-2470",
-   "title": "North Avenue Capital, LLC v. Ranger Scientific LLC",
-   "date": "2026-12-08",
-   "time_local": "09:30",
-   "tz": "America/Chicago",
-   "location": "Montgomery",
-   "room": "Panel 3 · Blue Courtroom (Room 339)",
-   "origin": null,
-   "issue": "Civil: Whether district court erred in reversing jury verdict in favor of plaintiff in breach of contract",
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalDec82026.pdf",
-    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
-   },
-   "live_note": null
-  },
-  {
    "id": "ca4-25-6975-2026-12-08",
    "court": "ca4",
    "docket": "25-6975",
@@ -10215,26 +9247,6 @@
    "room": "Panel 5 · Tweed Courtroom",
    "origin": null,
    "issue": "Postconviction: Whether district court may rely on judge-found drug quantities when recalculating",
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalDec82026.pdf",
-    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
-   },
-   "live_note": null
-  },
-  {
-   "id": "ca4-26-1044-2026-12-08",
-   "court": "ca4",
-   "docket": "26-1044",
-   "title": "Sierra Club v. North Carolina Department of Environmental Quality",
-   "date": "2026-12-08",
-   "time_local": "09:30",
-   "tz": "America/Chicago",
-   "location": "Montgomery",
-   "room": "Panel 4 · Gold Courtroom (Room 348)",
-   "origin": null,
-   "issue": null,
    "notes": null,
    "no_argument": false,
    "links": {
@@ -10354,7 +9366,7 @@
    "location": "Montgomery",
    "room": "Panel 3 · Blue Courtroom (Room 339)",
    "origin": null,
-   "issue": "Constitutional Law: Whether Maryland law prohibiting out-of-state beer manufacturers from transporting beer directly to consumers in Maryland violates dormant Commerce Clause.",
+   "issue": "Labor: Whether district court erred in granting summary judgment for defendants employer and union",
    "notes": null,
    "no_argument": false,
    "links": {
@@ -11920,6 +10932,29 @@
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
   {
+   "id": "ca9-25-1675-2026-12-08",
+   "court": "ca9",
+   "docket": "25-1675",
+   "title": "Robinson v. Smith",
+   "date": "2026-12-08",
+   "time_local": "13:00",
+   "tz": "America/Los_Angeles",
+   "location": "San Francisco",
+   "room": "Courtroom 1, 3rd Floor Rm 338",
+   "origin": "Habeas · E. CA",
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-12-08&loc=SF",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
    "id": "ca9-25-2455-2026-12-08",
    "court": "ca9",
    "docket": "25-2455",
@@ -12262,6 +11297,106 @@
    "links": {
     "calendar": "https://www.cafc.uscourts.gov/wp-content/uploads/OralArguments/PublicCalendar-December2026.pdf",
     "live": "https://www.cafc.uscourts.gov/home/oral-argument/listen-to-oral-arguments/"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca1-25-1250-2026-12-09",
+   "court": "ca1",
+   "docket": "25-1250",
+   "title": "Jeong Hoon Kim v. Susan Lo, et al.",
+   "date": "2026-12-09",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Boston, MA",
+   "room": "Panel Courtroom",
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca1.uscourts.gov/sites/ca1/files/calendar.pdf",
+    "live": "https://www.ca1.uscourts.gov/courtlivestream"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca1-25-1786-2026-12-09",
+   "court": "ca1",
+   "docket": "25-1786",
+   "title": "Denorah Reynoso v. Kyle Endres, et al.",
+   "date": "2026-12-09",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Boston, MA",
+   "room": "Panel Courtroom",
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca1.uscourts.gov/sites/ca1/files/calendar.pdf",
+    "live": "https://www.ca1.uscourts.gov/courtlivestream"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca1-25-1956-2026-12-09",
+   "court": "ca1",
+   "docket": "25-1956",
+   "title": "Ray Peltier v. Lepage Bakeries Park Street, LLC, et al.",
+   "date": "2026-12-09",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Boston, MA",
+   "room": "Panel Courtroom",
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca1.uscourts.gov/sites/ca1/files/calendar.pdf",
+    "live": "https://www.ca1.uscourts.gov/courtlivestream"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca1-26-1238-2026-12-09",
+   "court": "ca1",
+   "docket": "26-1238",
+   "title": "Outer Cape Lobstermen's Association v. Atlantic States Marine Fisheries Commission, et al.",
+   "date": "2026-12-09",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Boston, MA",
+   "room": "Panel Courtroom",
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca1.uscourts.gov/sites/ca1/files/calendar.pdf",
+    "live": "https://www.ca1.uscourts.gov/courtlivestream"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca1-26-1421-2026-12-09",
+   "court": "ca1",
+   "docket": "26-1421",
+   "title": "Byron Olsen v. Agenus Inc., et al.",
+   "date": "2026-12-09",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Boston, MA",
+   "room": "Panel Courtroom",
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca1.uscourts.gov/sites/ca1/files/calendar.pdf",
+    "live": "https://www.ca1.uscourts.gov/courtlivestream"
    },
    "live_note": null
   },
@@ -14157,6 +13292,126 @@
    "live_note": null
   },
   {
+   "id": "ca1-25-2012-2026-12-10",
+   "court": "ca1",
+   "docket": "25-2012",
+   "title": "Mitra Das, et al. v. The Lowell Five Cents Savings Bank, et al.",
+   "date": "2026-12-10",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Boston, MA",
+   "room": "En Banc Courtroom",
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca1.uscourts.gov/sites/ca1/files/calendar.pdf",
+    "live": "https://www.ca1.uscourts.gov/courtlivestream"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca1-26-1425-2026-12-10",
+   "court": "ca1",
+   "docket": "26-1425",
+   "title": "United States v. Kevin Hassan Prósperes-Sosa",
+   "date": "2026-12-10",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Boston, MA",
+   "room": "En Banc Courtroom",
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca1.uscourts.gov/sites/ca1/files/calendar.pdf",
+    "live": "https://www.ca1.uscourts.gov/courtlivestream"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca1-26-1657-2026-12-10",
+   "court": "ca1",
+   "docket": "26-1657",
+   "title": "United States v. William F. Galvin, et al.",
+   "date": "2026-12-10",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Boston, MA",
+   "room": "En Banc Courtroom",
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca1.uscourts.gov/sites/ca1/files/calendar.pdf",
+    "live": "https://www.ca1.uscourts.gov/courtlivestream"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca1-26-1665-2026-12-10",
+   "court": "ca1",
+   "docket": "26-1665",
+   "title": "United States v. Gregg Amore, et al.",
+   "date": "2026-12-10",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Boston, MA",
+   "room": "En Banc Courtroom",
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca1.uscourts.gov/sites/ca1/files/calendar.pdf",
+    "live": "https://www.ca1.uscourts.gov/courtlivestream"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca1-26-1676-2026-12-10",
+   "court": "ca1",
+   "docket": "26-1676",
+   "title": "United States v. Shenna Bellows, et al.",
+   "date": "2026-12-10",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Boston, MA",
+   "room": "En Banc Courtroom",
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca1.uscourts.gov/sites/ca1/files/calendar.pdf",
+    "live": "https://www.ca1.uscourts.gov/courtlivestream"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca1-26-1783-2026-12-10",
+   "court": "ca1",
+   "docket": "26-1783",
+   "title": "United States v. David M. Scanlan, et a1.",
+   "date": "2026-12-10",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Boston, MA",
+   "room": "En Banc Courtroom",
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca1.uscourts.gov/sites/ca1/files/calendar.pdf",
+    "live": "https://www.ca1.uscourts.gov/courtlivestream"
+   },
+   "live_note": null
+  },
+  {
    "id": "ca2-24-3302-2026-12-10",
    "court": "ca2",
    "docket": "24-3302",
@@ -14650,26 +13905,6 @@
    "live_note": null
   },
   {
-   "id": "ca4-25-4067-2026-12-10",
-   "court": "ca4",
-   "docket": "25-4067",
-   "title": "US v. Ronzel Dixie",
-   "date": "2026-12-10",
-   "time_local": "09:30",
-   "tz": "America/Chicago",
-   "location": "Montgomery",
-   "room": "Panel 3 · Blue Courtroom (Room 339)",
-   "origin": null,
-   "issue": "Criminal: Whether failure to sever resulted in unfair prejudice to defendants that could not be cured by jury instruction; sufficiency of evidence; other issues. Associations: 25-4123, 25-4128",
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalDec82026.pdf",
-    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
-   },
-   "live_note": null
-  },
-  {
    "id": "ca4-25-6888-2026-12-10",
    "court": "ca4",
    "docket": "25-6888",
@@ -14701,26 +13936,6 @@
    "room": "Panel 5 · Tweed Courtroom",
    "origin": null,
    "issue": null,
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalDec82026.pdf",
-    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
-   },
-   "live_note": null
-  },
-  {
-   "id": "ca4-26-1029-2026-12-10",
-   "court": "ca4",
-   "docket": "26-1029",
-   "title": "The Jewish Federation of Greater Washington, Inc. v. The Cincinnati Insurance Company",
-   "date": "2026-12-10",
-   "time_local": "09:30",
-   "tz": "America/Chicago",
-   "location": "Montgomery",
-   "room": "Panel 3 · Blue Courtroom (Room 339)",
-   "origin": null,
-   "issue": "Insurance: Whether district court erred in granting summary judgment in favor of defendant",
    "notes": null,
    "no_argument": false,
    "links": {
@@ -14821,26 +14036,6 @@
    "room": "Panel 3 · Blue Courtroom (Room 339)",
    "origin": null,
    "issue": "Tort: Whether district court erred in concluding statements lacked defamatory meaning, dismissing",
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalDec82026.pdf",
-    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
-   },
-   "live_note": null
-  },
-  {
-   "id": "ca4-26-1520-2026-12-10",
-   "court": "ca4",
-   "docket": "26-1520",
-   "title": "Nechelle Lemagne v. Kenyatta Momon",
-   "date": "2026-12-10",
-   "time_local": "09:30",
-   "tz": "America/Chicago",
-   "location": "Montgomery",
-   "room": "Panel 3 · Blue Courtroom (Room 339)",
-   "origin": null,
-   "issue": "Constitutional Law: Whether district court erred in granting qualified immunity to law enforcement",
    "notes": null,
    "no_argument": false,
    "links": {
@@ -15334,29 +14529,6 @@
    "notes": null,
    "panel": null,
    "no_argument": true,
-   "links": {
-    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-12-10&loc=SF",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
-   },
-   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
-  },
-  {
-   "id": "ca9-25-1675-2026-12-10",
-   "court": "ca9",
-   "docket": "25-1675",
-   "title": "Robinson v. Smith",
-   "date": "2026-12-10",
-   "time_local": "09:00",
-   "tz": "America/Los_Angeles",
-   "location": "San Francisco",
-   "room": "Courtroom 1, 3rd Floor Rm 338",
-   "origin": "Habeas · E. CA",
-   "issue": null,
-   "notes": [
-    "10 min per side"
-   ],
-   "panel": null,
-   "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-12-10&loc=SF",
     "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
@@ -19658,6 +18830,69 @@
     "live": "https://www.youtube.com/channel/UCLSXp4JMYiFc7BHD_ln3d-w"
    },
    "live_note": "The 3rd Circuit streams argument audio live on YouTube."
+  },
+  {
+   "id": "ca6-24-0230-2026-12-17",
+   "court": "ca6",
+   "docket": "24-0230",
+   "title": "bla Benefits Review Board benefits. (To Be Submitted On Briefs) Kevin Faddis, et al. v. City of Knoxville, TN26-5344",
+   "date": "2026-12-17",
+   "time_local": "09:00",
+   "tz": "America/New_York",
+   "location": "Cincinnati, OH",
+   "room": "Courtroom",
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": null,
+   "no_argument": true,
+   "links": {
+    "calendar": "https://www.ca6.uscourts.gov/sites/ca6/files/documents/oral_argument_calendars/12.14.26_arg.pdf",
+    "live": "https://www.ca6.uscourts.gov/live-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca6-25-0013-2026-12-17",
+   "court": "ca6",
+   "docket": "25-0013",
+   "title": "bla Benefits Review Board Arch of Kentucky, Inc., et al. v. OWCP, et al.26-3024",
+   "date": "2026-12-17",
+   "time_local": "09:00",
+   "tz": "America/New_York",
+   "location": "Cincinnati, OH",
+   "room": "Courtroom",
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca6.uscourts.gov/sites/ca6/files/documents/oral_argument_calendars/12.14.26_arg.pdf",
+    "live": "https://www.ca6.uscourts.gov/live-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca6-24-0456-2026-12-17",
+   "court": "ca6",
+   "docket": "24-0456",
+   "title": "bla Benefits Review Board benefits. (To Be Submitted On Briefs) Rogers Flynn v. Jennifer Ogden, et al.26-1260",
+   "date": "2026-12-17",
+   "time_local": "12:30",
+   "tz": "America/New_York",
+   "location": "Cincinnati, OH",
+   "room": "Floor Courtroom",
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": null,
+   "no_argument": true,
+   "links": {
+    "calendar": "https://www.ca6.uscourts.gov/sites/ca6/files/documents/oral_argument_calendars/12.14.26_arg.pdf",
+    "live": "https://www.ca6.uscourts.gov/live-arguments"
+   },
+   "live_note": null
   },
   {
    "id": "ca8-25-3088-2026-12-17",
@@ -24126,7 +23361,7 @@
    "notes": null,
    "no_argument": false,
    "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar.pdf",
+    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar_0.pdf",
     "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
    },
    "live_note": null
@@ -24148,7 +23383,7 @@
    ],
    "no_argument": false,
    "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar.pdf",
+    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar_0.pdf",
     "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
    },
    "live_note": null
@@ -24168,7 +23403,7 @@
    "notes": null,
    "no_argument": false,
    "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar.pdf",
+    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar_0.pdf",
     "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
    },
    "live_note": null
@@ -24190,7 +23425,7 @@
    ],
    "no_argument": false,
    "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar.pdf",
+    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar_0.pdf",
     "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
    },
    "live_note": null
@@ -24210,7 +23445,7 @@
    "notes": null,
    "no_argument": false,
    "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar.pdf",
+    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar_0.pdf",
     "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
    },
    "live_note": null
@@ -24230,7 +23465,7 @@
    "notes": null,
    "no_argument": false,
    "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar.pdf",
+    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar_0.pdf",
     "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
    },
    "live_note": null
@@ -24250,7 +23485,7 @@
    "notes": null,
    "no_argument": false,
    "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar.pdf",
+    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar_0.pdf",
     "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
    },
    "live_note": null
@@ -24270,7 +23505,7 @@
    "notes": null,
    "no_argument": false,
    "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar.pdf",
+    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar_0.pdf",
     "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
    },
    "live_note": null
@@ -24290,7 +23525,7 @@
    "notes": null,
    "no_argument": false,
    "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar.pdf",
+    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar_0.pdf",
     "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
    },
    "live_note": null
@@ -24310,7 +23545,7 @@
    "notes": null,
    "no_argument": false,
    "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar.pdf",
+    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar_0.pdf",
     "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
    },
    "live_note": null
@@ -24330,7 +23565,7 @@
    "notes": null,
    "no_argument": false,
    "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar.pdf",
+    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar_0.pdf",
     "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
    },
    "live_note": null
@@ -24350,7 +23585,7 @@
    "notes": null,
    "no_argument": false,
    "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar.pdf",
+    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar_0.pdf",
     "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
    },
    "live_note": null
@@ -24370,7 +23605,7 @@
    "notes": null,
    "no_argument": false,
    "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar.pdf",
+    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar_0.pdf",
     "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
    },
    "live_note": null
@@ -24390,7 +23625,7 @@
    "notes": null,
    "no_argument": false,
    "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar.pdf",
+    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar_0.pdf",
     "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
    },
    "live_note": null
@@ -24410,7 +23645,7 @@
    "notes": null,
    "no_argument": false,
    "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar.pdf",
+    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar_0.pdf",
     "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
    },
    "live_note": null
@@ -24430,7 +23665,7 @@
    "notes": null,
    "no_argument": false,
    "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar.pdf",
+    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar_0.pdf",
     "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
    },
    "live_note": null
@@ -24450,7 +23685,7 @@
    "notes": null,
    "no_argument": false,
    "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar.pdf",
+    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar_0.pdf",
     "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
    },
    "live_note": null
@@ -24470,7 +23705,7 @@
    "notes": null,
    "no_argument": false,
    "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar.pdf",
+    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar_0.pdf",
     "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
    },
    "live_note": null
@@ -24490,7 +23725,7 @@
    "notes": null,
    "no_argument": false,
    "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar.pdf",
+    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar_0.pdf",
     "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
    },
    "live_note": null
@@ -24510,7 +23745,7 @@
    "notes": null,
    "no_argument": false,
    "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar.pdf",
+    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar_0.pdf",
     "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
    },
    "live_note": null
@@ -24530,7 +23765,7 @@
    "notes": null,
    "no_argument": false,
    "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar.pdf",
+    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar_0.pdf",
     "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
    },
    "live_note": null
@@ -24550,7 +23785,7 @@
    "notes": null,
    "no_argument": false,
    "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar.pdf",
+    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar_0.pdf",
     "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
    },
    "live_note": null
@@ -24570,7 +23805,7 @@
    "notes": null,
    "no_argument": false,
    "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar.pdf",
+    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar_0.pdf",
     "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
    },
    "live_note": null
@@ -24590,7 +23825,7 @@
    "notes": null,
    "no_argument": false,
    "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar.pdf",
+    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar_0.pdf",
     "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
    },
    "live_note": null
@@ -24610,7 +23845,7 @@
    "notes": null,
    "no_argument": false,
    "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar.pdf",
+    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar_0.pdf",
     "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
    },
    "live_note": null
@@ -24630,27 +23865,7 @@
    "notes": null,
    "no_argument": false,
    "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar.pdf",
-    "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
-   },
-   "live_note": null
-  },
-  {
-   "id": "ca10-26-1126-2027-01-20",
-   "court": "ca10",
-   "docket": "26-1126",
-   "title": "Thompson, Appellant v. Ford Motor Company",
-   "date": "2027-01-20",
-   "time_local": "09:00",
-   "tz": "America/Denver",
-   "location": "Albuquerque",
-   "room": "Courtroom III",
-   "origin": "CO",
-   "issue": null,
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar.pdf",
+    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar_0.pdf",
     "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
    },
    "live_note": null
@@ -24670,7 +23885,7 @@
    "notes": null,
    "no_argument": false,
    "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar.pdf",
+    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar_0.pdf",
     "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
    },
    "live_note": null
@@ -24692,7 +23907,27 @@
    ],
    "no_argument": true,
    "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar.pdf",
+    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar_0.pdf",
+    "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca10-26-1196-2027-01-20",
+   "court": "ca10",
+   "docket": "26-1196",
+   "title": "Taylor, Appellant v. Denver Health and Hospital",
+   "date": "2027-01-20",
+   "time_local": "09:00",
+   "tz": "America/Denver",
+   "location": "Albuquerque",
+   "room": "Courtroom III",
+   "origin": "CO",
+   "issue": null,
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar_0.pdf",
     "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
    },
    "live_note": null
@@ -24712,7 +23947,7 @@
    "notes": null,
    "no_argument": false,
    "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar.pdf",
+    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar_0.pdf",
     "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
    },
    "live_note": null
@@ -24732,7 +23967,7 @@
    "notes": null,
    "no_argument": false,
    "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar.pdf",
+    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar_0.pdf",
     "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
    },
    "live_note": null
@@ -24754,7 +23989,7 @@
    ],
    "no_argument": true,
    "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar.pdf",
+    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar_0.pdf",
     "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
    },
    "live_note": null
@@ -24774,7 +24009,7 @@
    "notes": null,
    "no_argument": false,
    "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar.pdf",
+    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar_0.pdf",
     "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
    },
    "live_note": null
@@ -24794,7 +24029,7 @@
    "notes": null,
    "no_argument": false,
    "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar.pdf",
+    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar_0.pdf",
     "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
    },
    "live_note": null
@@ -24814,7 +24049,7 @@
    "notes": null,
    "no_argument": false,
    "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar.pdf",
+    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar_0.pdf",
     "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
    },
    "live_note": null
@@ -24834,7 +24069,7 @@
    "notes": null,
    "no_argument": false,
    "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar.pdf",
+    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar_0.pdf",
     "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
    },
    "live_note": null
@@ -24854,7 +24089,7 @@
    "notes": null,
    "no_argument": false,
    "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar.pdf",
+    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar_0.pdf",
     "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
    },
    "live_note": null
@@ -24874,7 +24109,7 @@
    "notes": null,
    "no_argument": false,
    "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar.pdf",
+    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar_0.pdf",
     "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
    },
    "live_note": null
@@ -24894,7 +24129,7 @@
    "notes": null,
    "no_argument": false,
    "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar.pdf",
+    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar_0.pdf",
     "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
    },
    "live_note": null
@@ -24962,7 +24197,7 @@
    ],
    "no_argument": true,
    "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar.pdf",
+    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar_0.pdf",
     "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
    },
    "live_note": null
@@ -24982,7 +24217,7 @@
    "notes": null,
    "no_argument": false,
    "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar.pdf",
+    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar_0.pdf",
     "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
    },
    "live_note": null
@@ -25002,7 +24237,7 @@
    "notes": null,
    "no_argument": false,
    "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar.pdf",
+    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar_0.pdf",
     "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
    },
    "live_note": null
@@ -25022,7 +24257,7 @@
    "notes": null,
    "no_argument": false,
    "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar.pdf",
+    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar_0.pdf",
     "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
    },
    "live_note": null
@@ -25042,7 +24277,7 @@
    "notes": null,
    "no_argument": false,
    "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar.pdf",
+    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar_0.pdf",
     "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
    },
    "live_note": null
@@ -25064,7 +24299,7 @@
    ],
    "no_argument": true,
    "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar.pdf",
+    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar_0.pdf",
     "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
    },
    "live_note": null
@@ -25084,7 +24319,7 @@
    "notes": null,
    "no_argument": false,
    "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar.pdf",
+    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar_0.pdf",
     "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
    },
    "live_note": null
@@ -25104,7 +24339,7 @@
    "notes": null,
    "no_argument": false,
    "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar.pdf",
+    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar_0.pdf",
     "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
    },
    "live_note": null
@@ -25124,7 +24359,7 @@
    "notes": null,
    "no_argument": false,
    "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar.pdf",
+    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar_0.pdf",
     "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
    },
    "live_note": null
@@ -25144,7 +24379,7 @@
    "notes": null,
    "no_argument": false,
    "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar.pdf",
+    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar_0.pdf",
     "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
    },
    "live_note": null
@@ -25164,7 +24399,7 @@
    "notes": null,
    "no_argument": false,
    "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar.pdf",
+    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar_0.pdf",
     "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
    },
    "live_note": null
@@ -25184,7 +24419,7 @@
    "notes": null,
    "no_argument": false,
    "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar.pdf",
+    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar_0.pdf",
     "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
    },
    "live_note": null
@@ -25204,7 +24439,7 @@
    "notes": null,
    "no_argument": false,
    "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar.pdf",
+    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar_0.pdf",
     "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
    },
    "live_note": null
@@ -25224,7 +24459,7 @@
    "notes": null,
    "no_argument": false,
    "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar.pdf",
+    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar_0.pdf",
     "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
    },
    "live_note": null
@@ -25244,7 +24479,7 @@
    "notes": null,
    "no_argument": false,
    "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar.pdf",
+    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar_0.pdf",
     "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
    },
    "live_note": null
@@ -25264,7 +24499,7 @@
    "notes": null,
    "no_argument": false,
    "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar.pdf",
+    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar_0.pdf",
     "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
    },
    "live_note": null
@@ -25284,7 +24519,7 @@
    "notes": null,
    "no_argument": false,
    "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar.pdf",
+    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar_0.pdf",
     "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
    },
    "live_note": null
@@ -25304,7 +24539,7 @@
    "notes": null,
    "no_argument": false,
    "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar.pdf",
+    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar_0.pdf",
     "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
    },
    "live_note": null
@@ -25324,7 +24559,7 @@
    "notes": null,
    "no_argument": false,
    "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar.pdf",
+    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar_0.pdf",
     "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
    },
    "live_note": null
@@ -25344,7 +24579,7 @@
    "notes": null,
    "no_argument": false,
    "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar.pdf",
+    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar_0.pdf",
     "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
    },
    "live_note": null
@@ -25364,7 +24599,7 @@
    "notes": null,
    "no_argument": false,
    "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar.pdf",
+    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar_0.pdf",
     "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
    },
    "live_note": null
@@ -25384,7 +24619,7 @@
    "notes": null,
    "no_argument": false,
    "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar.pdf",
+    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar_0.pdf",
     "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
    },
    "live_note": null
@@ -25406,7 +24641,7 @@
    ],
    "no_argument": true,
    "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar.pdf",
+    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar_0.pdf",
     "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
    },
    "live_note": null
@@ -25426,7 +24661,7 @@
    "notes": null,
    "no_argument": false,
    "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar.pdf",
+    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar_0.pdf",
     "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
    },
    "live_note": null
@@ -25448,7 +24683,7 @@
    ],
    "no_argument": true,
    "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar.pdf",
+    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar_0.pdf",
     "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
    },
    "live_note": null
@@ -25468,7 +24703,7 @@
    "notes": null,
    "no_argument": false,
    "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar.pdf",
+    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar_0.pdf",
     "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
    },
    "live_note": null
@@ -25488,7 +24723,7 @@
    "notes": null,
    "no_argument": false,
    "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar.pdf",
+    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar_0.pdf",
     "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
    },
    "live_note": null
@@ -25508,8 +24743,1608 @@
    "notes": null,
    "no_argument": false,
    "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar.pdf",
+    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_2027_-_Public_Calendar_0.pdf",
     "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca4-25-1989-2027-01-26",
+   "court": "ca4",
+   "docket": "25-1989",
+   "title": "Kurt Alexander v. Sterling Proctor",
+   "date": "2027-01-26",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Richmond, VA",
+   "room": "Panel 2 · Butzner Courtroom (Room 201)",
+   "origin": null,
+   "issue": "Constitutional Law: Whether district court erred in dismissing, granting summary judgment for defendants on various claims under Rehabilitation Act and related claims.",
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca4-25-1991-2027-01-26",
+   "court": "ca4",
+   "docket": "25-1991",
+   "title": "Kurt Alexander v. Jason Stack",
+   "date": "2027-01-26",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Richmond, VA",
+   "room": "Panel 2 · Butzner Courtroom (Room 201)",
+   "origin": null,
+   "issue": "Constitutional Law: Whether district court erred in dismissing complaint alleging Fourth",
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca4-25-2496-2027-01-26",
+   "court": "ca4",
+   "docket": "25-2496",
+   "title": "Yessenia Pleitez De Argueta v. Todd Blanche",
+   "date": "2027-01-26",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Richmond, VA",
+   "room": "Panel 1 · Red Courtroom (Room 412)",
+   "origin": null,
+   "issue": "Immigration: Propriety of agency's rulings as to cognizability of proposed social groups; whether substantial evidence supports adverse nexus ruling; evidentiary issues.",
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca4-25-4298-2027-01-26",
+   "court": "ca4",
+   "docket": "25-4298",
+   "title": "US v. Gary Brown, Jr.",
+   "date": "2027-01-26",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Richmond, VA",
+   "room": "Panel 5 · Tweed Courtroom",
+   "origin": null,
+   "issue": "Criminal: Whether under plain error review the Government breached the plea agreement by seeking additional enhancement at sentencing; other issues.",
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca4-26-1227-2027-01-26",
+   "court": "ca4",
+   "docket": "26-1227",
+   "title": "Lee Schmidt v. City of Norfolk",
+   "date": "2027-01-26",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Richmond, VA",
+   "room": "Panel 3 · Blue Courtroom (Room 339)",
+   "origin": null,
+   "issue": "Constitutional Law: Whether district court erred in concluding city's collection of data using Flock Camera network did not constitute a search under the Fourth Amendment.",
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca4-26-1254-2027-01-26",
+   "court": "ca4",
+   "docket": "26-1254",
+   "title": "Martin Marietta Materials, Incorporated v. ACE American Insurance Company",
+   "date": "2027-01-26",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Richmond, VA",
+   "room": "Panel 1 · Red Courtroom (Room 412)",
+   "origin": null,
+   "issue": "Insurance: Whether district court erred in granting summary judgment in favor of insurance company on claims for insurance bad faith, UDTPA violations, other claims. Associations: 26-1306, 26-1329",
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca4-26-1305-2027-01-26",
+   "court": "ca4",
+   "docket": "26-1305",
+   "title": "John Stana v. SAS Institute, Inc.",
+   "date": "2027-01-26",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Richmond, VA",
+   "room": "Panel 4 · Gold Courtroom (Room 348)",
+   "origin": null,
+   "issue": "Erisa: Whether district court erred in dismissing claims alleging breach of fiduciary duties of loyalty and prudence.",
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca4-26-1400-2027-01-26",
+   "court": "ca4",
+   "docket": "26-1400",
+   "title": "Ian Blumberg v. University System of Maryland",
+   "date": "2027-01-26",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Richmond, VA",
+   "room": "Panel 1 · Red Courtroom (Room 412)",
+   "origin": null,
+   "issue": "Civil Rights: Whether the district court erroneously dismissed claims premised on Defendant's handling of accommodations to Plaintiff's religion and medical conditions; other issues.",
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca4-26-1414-2027-01-26",
+   "court": "ca4",
+   "docket": "26-1414",
+   "title": "Adam Tincher v. Southern Energy Homes, Incorporated",
+   "date": "2027-01-26",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Richmond, VA",
+   "room": "Panel 4 · Gold Courtroom (Room 348)",
+   "origin": null,
+   "issue": "Arbitration: Whether district court erred in declining to compel arbitration on claims for breach of warranty, related claims.",
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca4-26-1534-2027-01-26",
+   "court": "ca4",
+   "docket": "26-1534",
+   "title": "Joseph Barpar v. Elanco Animal Health Incorporated",
+   "date": "2027-01-26",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Richmond, VA",
+   "room": "Panel 5 · Tweed Courtroom",
+   "origin": null,
+   "issue": "Securities Fraud: Whether district court erred in dismissing securities fraud claims related to artificially inflated common stock price for veterinary drug manufacturer.",
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca4-26-1555-2027-01-26",
+   "court": "ca4",
+   "docket": "26-1555",
+   "title": "Jordan Brown v. Southern Auto Finance Company, LLC",
+   "date": "2027-01-26",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Richmond, VA",
+   "room": "Panel 2 · Butzner Courtroom (Room 201)",
+   "origin": null,
+   "issue": "Civil: Whether district court erred in dismissing claims under Fair Debt Collection Practices Act related to self-help vehicle repossession.",
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca4-26-1663-2027-01-26",
+   "court": "ca4",
+   "docket": "26-1663",
+   "title": "Steven Bolch v. Josh Stein",
+   "date": "2027-01-26",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Richmond, VA",
+   "room": "Panel 1 · Red Courtroom (Room 412)",
+   "origin": null,
+   "issue": "Civil: Whether district court erred in dismissing for lack of subject matter jurisdiction claims brought on behalf of children in N.C. foster care.",
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca4-26-1699-2027-01-26",
+   "court": "ca4",
+   "docket": "26-1699",
+   "title": "Mary Bello v. Luminis Health, Inc.",
+   "date": "2027-01-26",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Richmond, VA",
+   "room": "Panel 4 · Gold Courtroom (Room 348)",
+   "origin": null,
+   "issue": "Civil: Whether district court erred in granting summary judgment to defendant on ADA discrimination, FMLA interference claims.",
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca4-26-1783-2027-01-26",
+   "court": "ca4",
+   "docket": "26-1783",
+   "title": "Design Gaps, Inc. v. Davide Olivieri",
+   "date": "2027-01-26",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Richmond, VA",
+   "room": "Panel 5 · Tweed Courtroom",
+   "origin": null,
+   "issue": "Civil: Whether district court erred in dismissing copyright infringement claims related to residential interior architecture plans.",
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca4-26-1878-2027-01-26",
+   "court": "ca4",
+   "docket": "26-1878",
+   "title": "US v. Jared DeMarinis",
+   "date": "2027-01-26",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Richmond, VA",
+   "room": "Panel 3 · Blue Courtroom (Room 339)",
+   "origin": null,
+   "issue": "Civil: Whether elections administrator's refusal to produce statewide voter registration list upon request by DOJ violates Section 303 of the CRA.",
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca4-26-2002-2027-01-26",
+   "court": "ca4",
+   "docket": "26-2002",
+   "title": "US v. Steven Koski",
+   "date": "2027-01-26",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Richmond, VA",
+   "room": "Panel 3 · Blue Courtroom (Room 339)",
+   "origin": null,
+   "issue": "Civil: Whether elections administrator's refusal to produce statewide voter registration list upon request by DOJ violates Section 303 of the CRA.",
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca4-26-2085-2027-01-26",
+   "court": "ca4",
+   "docket": "26-2085",
+   "title": "National Electronic Attachment, Inc. v. Henry Schein One, LLC",
+   "date": "2027-01-26",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Richmond, VA",
+   "room": "Panel 2 · Butzner Courtroom (Room 201)",
+   "origin": null,
+   "issue": "Civil: Whether district court erred in preliminarily enjoining the sale, distribution, or marketing of certain dental practice management software as violating CFAA. Associations: 26-2196",
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca4-26-2165-2027-01-26",
+   "court": "ca4",
+   "docket": "26-2165",
+   "title": "AstraZeneca Pharmaceuticals LP v. Robert Kennedy, Jr.",
+   "date": "2027-01-26",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Richmond, VA",
+   "room": "Panel 4 · Gold Courtroom (Room 348)",
+   "origin": null,
+   "issue": "Civil: Whether district court erred in granting summary judgment to agency related to definition of Qualifying Drug under IRA.",
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca4-26-4101-2027-01-26",
+   "court": "ca4",
+   "docket": "26-4101",
+   "title": "US v. David Traub",
+   "date": "2027-01-26",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Richmond, VA",
+   "room": "Panel 5 · Tweed Courtroom",
+   "origin": null,
+   "issue": "Criminal: Whether facts underlying possession of child pornography and receipt of child pornography overlapped such that convictions violated Double Jeopardy Clause; other issues.",
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca4-26-6541-2027-01-26",
+   "court": "ca4",
+   "docket": "26-6541",
+   "title": "James Hair v. Lt. Taylor",
+   "date": "2027-01-26",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Richmond, VA",
+   "room": "Panel 3 · Blue Courtroom (Room 339)",
+   "origin": null,
+   "issue": "Civil: Whether district court erred in dismissing as time-barred claims for excessive force, deliberate indifference, bystander liability, assault, battery, negligence.",
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca4-24-1750-2027-01-27",
+   "court": "ca4",
+   "docket": "24-1750",
+   "title": "Miriam Ortiz-Ortez v. Todd Blanche",
+   "date": "2027-01-27",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Richmond, VA",
+   "room": "Panel 4 · Gold Courtroom (Room 348)",
+   "origin": null,
+   "issue": "Immigration: Whether remand is warranted for Board's failure to consider country conditions evidence and minor children's ages in context of past or future persecution.",
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca4-24-1801-2027-01-27",
+   "court": "ca4",
+   "docket": "24-1801",
+   "title": "Adebanke Awe v. Todd Blanche",
+   "date": "2027-01-27",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Richmond, VA",
+   "room": "Panel 6 · Tan Courtroom (Room 223)",
+   "origin": null,
+   "issue": "Immigration: Whether the Board abused its discretion in denying motion for administrative closure under the factors outlined in Matter of Avetisyan.",
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca4-25-1038-2027-01-27",
+   "court": "ca4",
+   "docket": "25-1038",
+   "title": "Morag Polaski v. Ernie Lee",
+   "date": "2027-01-27",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Richmond, VA",
+   "room": "Panel 4 · Gold Courtroom (Room 348)",
+   "origin": null,
+   "issue": "Constitutional Law: Whether district court erred in dismissing complaint challenging constitutionality of North Carolina unauthorized practice of law statute on First Amendment grounds.",
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca4-25-1608-2027-01-27",
+   "court": "ca4",
+   "docket": "25-1608",
+   "title": "Edin Diaz-Gomez v. Todd Blanche",
+   "date": "2027-01-27",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Richmond, VA",
+   "room": "Panel 1 · Red Courtroom (Room 412)",
+   "origin": null,
+   "issue": "Immigration: Whether this Court has jurisdiction to review agency's application of In re Arreguin, 21 I. and N. Dec. 38 (B.I.A. 1995); other issues.",
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca4-25-2089-2027-01-27",
+   "court": "ca4",
+   "docket": "25-2089",
+   "title": "Legalforce RAPC Worldwide PC v. US Patent & Trademark Office",
+   "date": "2027-01-27",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Richmond, VA",
+   "room": "Panel 2 · Butzner Courtroom (Room 201)",
+   "origin": null,
+   "issue": "Criminal: Whether the district court abused its discretion in denying motion to withdraw guilty plea.25-4666",
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca4-25-2137-2027-01-27",
+   "court": "ca4",
+   "docket": "25-2137",
+   "title": "Defenders of Wildlife v. United States Fish and Wildlife Service",
+   "date": "2027-01-27",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Richmond, VA",
+   "room": "Panel 1 · Red Courtroom (Room 412)",
+   "origin": null,
+   "issue": "Civil: Whether district court erred in granting summary judgment in favor of plaintiffs on claims alleging violations of the Refuge Act, NEPA, and APA.",
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca4-25-2150-2027-01-27",
+   "court": "ca4",
+   "docket": "25-2150",
+   "title": "Lydia Hemingway v. The Kroger Company",
+   "date": "2027-01-27",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Richmond, VA",
+   "room": "Panel 2 · Butzner Courtroom (Room 201)",
+   "origin": null,
+   "issue": "Employment: Whether district court erred in granting summary judgment for defendant employer on claims alleging race-discrimination, retaliation.",
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca4-25-2330-2027-01-27",
+   "court": "ca4",
+   "docket": "25-2330",
+   "title": "Douglas Ponce-Medina v. Todd Blanche",
+   "date": "2027-01-27",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Richmond, VA",
+   "room": "Panel 4 · Gold Courtroom (Room 348)",
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca4-25-4246-2027-01-27",
+   "court": "ca4",
+   "docket": "25-4246",
+   "title": "US v. Jalen Kelley",
+   "date": "2027-01-27",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Richmond, VA",
+   "room": "Panel 2 · Butzner Courtroom (Room 201)",
+   "origin": null,
+   "issue": "Criminal: Whether offense occurred on the high seas and whether government proved defendant's last known residence to establish venue under 18 U.S.C. section 3238.",
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca4-25-4460-2027-01-27",
+   "court": "ca4",
+   "docket": "25-4460",
+   "title": "US v. Darreon Porterfield",
+   "date": "2027-01-27",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Richmond, VA",
+   "room": "Panel 3 · Blue Courtroom (Room 339)",
+   "origin": null,
+   "issue": "Criminal: Timeliness of recusal claim; whether being U.S. Attorney during pendency of investigation creates per se bar to serving as judge overseeing subsequent prosecution.",
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca4-25-4563-2027-01-27",
+   "court": "ca4",
+   "docket": "25-4563",
+   "title": "US v. Malachi Anthony",
+   "date": "2027-01-27",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Richmond, VA",
+   "room": "Panel 3 · Blue Courtroom (Room 339)",
+   "origin": null,
+   "issue": "Criminal: Whether use of GPS monitoring to track state post-release supervisee's location violated the Fourth Amendment.",
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca4-25-4591-2027-01-27",
+   "court": "ca4",
+   "docket": "25-4591",
+   "title": "US v. Muhammad Pahlawan",
+   "date": "2027-01-27",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Richmond, VA",
+   "room": "Panel 6 · Tan Courtroom (Room 223)",
+   "origin": null,
+   "issue": "Criminal: Multi-issue appeal from conviction and sentence for crimes related to the transportation of weapons and provision of support to terrorists.",
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca4-25-6833-2027-01-27",
+   "court": "ca4",
+   "docket": "25-6833",
+   "title": "US v. Monroe Smith",
+   "date": "2027-01-27",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Richmond, VA",
+   "room": "Panel 6 · Tan Courtroom (Room 223)",
+   "origin": null,
+   "issue": "Criminal: Whether district court abused its discretion in granting coram nobis relief on 20-year-old firearm conviction based on claimed Rehaif error.",
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca4-26-1003-2027-01-27",
+   "court": "ca4",
+   "docket": "26-1003",
+   "title": "Timothy Duerr v. Richland County",
+   "date": "2027-01-27",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Richmond, VA",
+   "room": "Panel 5 · Tweed Courtroom",
+   "origin": null,
+   "issue": "Employment: Multi-issue cross-appeal from orders granting in part judgment as a matter of law, granting attorney's fees and costs, in suit alleging discrimination and retaliation. Associations: 26-1004, 26-1202",
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca4-26-1031-2027-01-27",
+   "court": "ca4",
+   "docket": "26-1031",
+   "title": "Potomac Falls Health & Rehab Center v. HHS",
+   "date": "2027-01-27",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Richmond, VA",
+   "room": "Panel 4 · Gold Courtroom (Room 348)",
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca4-26-1150-2027-01-27",
+   "court": "ca4",
+   "docket": "26-1150",
+   "title": "Christopher Ayash v. David Barnette",
+   "date": "2027-01-27",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Richmond, VA",
+   "room": "Panel 5 · Tweed Courtroom",
+   "origin": null,
+   "issue": "Civil: Whether district court erred in granting summary judgment to trustees in action by beneficiary to enforce rights under the trust.",
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca4-26-1383-2027-01-27",
+   "court": "ca4",
+   "docket": "26-1383",
+   "title": "Kara McMurray v. Prince George's County, Maryland",
+   "date": "2027-01-27",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Richmond, VA",
+   "room": "Panel 5 · Tweed Courtroom",
+   "origin": null,
+   "issue": "Civil: Whether district court erred in denying motion to compel full payment of judgment after former employer withheld taxes on damages paid following successful Title VII action.",
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca4-26-1437-2027-01-27",
+   "court": "ca4",
+   "docket": "26-1437",
+   "title": "Cameron Johnson v. A. Fleming",
+   "date": "2027-01-27",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Richmond, VA",
+   "room": "Panel 1 · Red Courtroom (Room 412)",
+   "origin": null,
+   "issue": "Constitutional Law: Whether district court erred in denying a preliminary injunction as to Appellants' Virginia National Guard State Tuition Assistance Program (VANGSTAP) claims.",
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca4-26-1603-2027-01-27",
+   "court": "ca4",
+   "docket": "26-1603",
+   "title": "Forma AI, Inc. v. Twic, Inc.",
+   "date": "2027-01-27",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Richmond, VA",
+   "room": "Panel 3 · Blue Courtroom (Room 339)",
+   "origin": null,
+   "issue": "Trademark: Whether district court erred in granting summary judgment for defendant on Lanham Act and state-law unfair competition claims.",
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca4-26-1710-2027-01-27",
+   "court": "ca4",
+   "docket": "26-1710",
+   "title": "Mohammed Almasmari v. Markwayne Mullin",
+   "date": "2027-01-27",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Richmond, VA",
+   "room": "Panel 5 · Tweed Courtroom",
+   "origin": null,
+   "issue": "Immigration: Whether district court erred in dismissing action challenging denial of I-130 visa under APA, Equal Protection Clause; related issues.",
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca4-26-1762-2027-01-27",
+   "court": "ca4",
+   "docket": "26-1762",
+   "title": "Lakeldra Elmore v. Dorchester County",
+   "date": "2027-01-27",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Richmond, VA",
+   "room": "Panel 6 · Tan Courtroom (Room 223)",
+   "origin": null,
+   "issue": "Civil: Whether plaintiff lacked standing to bring claims as next friend of her adult son related to use of force against him during a mental health episode.",
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca4-26-4074-2027-01-27",
+   "court": "ca4",
+   "docket": "26-4074",
+   "title": "US v. Richard Jacobs",
+   "date": "2027-01-27",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Richmond, VA",
+   "room": "Panel 3 · Blue Courtroom (Room 339)",
+   "origin": null,
+   "issue": "Criminal: Whether trial evidence established defendant's knowledge that firearm he possessed had characteristics of machinegun.",
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca4-26-7116-2027-01-27",
+   "court": "ca4",
+   "docket": "26-7116",
+   "title": "US v. Kevin Garner",
+   "date": "2027-01-27",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Richmond, VA",
+   "room": "Panel 1 · Red Courtroom (Room 412)",
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca4-24-2251-2027-01-28",
+   "court": "ca4",
+   "docket": "24-2251",
+   "title": "Alan Vara v. NPA Equity Investments, LLC",
+   "date": "2027-01-28",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Richmond, VA",
+   "room": "Panel 3 · Blue Courtroom (Room 339)",
+   "origin": null,
+   "issue": "Civil: Whether parties implicitly consented to magistrate judge's jurisdiction to decide postjudgment motion; if not, whether this Court has jurisdiction to review magistrate judge's order.",
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca4-24-4679-2027-01-28",
+   "court": "ca4",
+   "docket": "24-4679",
+   "title": "US v. Reuben Dauntez Donald",
+   "date": "2027-01-28",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Richmond, VA",
+   "room": "Panel 5 · Tweed Courtroom",
+   "origin": null,
+   "issue": "Criminal: Whether factual basis existed to support guilty plea to offense of selling drugs within 1,000 feet of a protected location, specifically, a playground, when there was no evidence of \"playground\" element; other issues.",
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca4-25-1320-2027-01-28",
+   "court": "ca4",
+   "docket": "25-1320",
+   "title": "Bersabe Baires-De Castillo v. Todd Blanche",
+   "date": "2027-01-28",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Richmond, VA",
+   "room": "Panel 2 · Butzner Courtroom (Room 201)",
+   "origin": null,
+   "issue": "Immigration: Whether substitute IJ improperly overturned first IJ's credibility determination without holding a new evidentiary hearing; other issues.",
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca4-25-1718-2027-01-28",
+   "court": "ca4",
+   "docket": "25-1718",
+   "title": "Frank Black v. SEC",
+   "date": "2027-01-28",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Richmond, VA",
+   "room": "Panel 4 · Gold Courtroom (Room 348)",
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca4-25-1929-2027-01-28",
+   "court": "ca4",
+   "docket": "25-1929",
+   "title": "Ezequiel Hernandez Diaz v. Todd Blanche",
+   "date": "2027-01-28",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Richmond, VA",
+   "room": "Panel 2 · Butzner Courtroom (Room 201)",
+   "origin": null,
+   "issue": "Immigration: Whether agency employed overly narrow standard in ruling that petitioner's familial relationship to grandfather was not \"one central reason\" he was targeted; other issues.",
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca4-25-2190-2027-01-28",
+   "court": "ca4",
+   "docket": "25-2190",
+   "title": "Steven Bradley v. Gannett Co. Inc.",
+   "date": "2027-01-28",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Richmond, VA",
+   "room": "Panel 5 · Tweed Courtroom",
+   "origin": null,
+   "issue": "Civil Rights: Whether the district court erroneously dismissed Plaintiffs' reverse race discrimination claims pursuant to Fed. R. Civ. P. 12(b)(6); other issues.",
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca4-25-4031-2027-01-28",
+   "court": "ca4",
+   "docket": "25-4031",
+   "title": "US v. Tamrik Hamer",
+   "date": "2027-01-28",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Richmond, VA",
+   "room": "Panel 1 · Red Courtroom (Room 412)",
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca4-25-4059-2027-01-28",
+   "court": "ca4",
+   "docket": "25-4059",
+   "title": "US v. Matthew Bonnes",
+   "date": "2027-01-28",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Richmond, VA",
+   "room": "Panel 3 · Blue Courtroom (Room 339)",
+   "origin": null,
+   "issue": "Criminal: Whether statute prohibiting firearm possession by person previously convicted of domestic violence misdemeanor, 18 U.S.C. section 922(g)(9), is constitutional as-applied to defendant.",
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca4-25-4341-2027-01-28",
+   "court": "ca4",
+   "docket": "25-4341",
+   "title": "US v. Adalberto Rivas Machado",
+   "date": "2027-01-28",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Richmond, VA",
+   "room": "Panel 1 · Red Courtroom (Room 412)",
+   "origin": null,
+   "issue": "Criminal: Whether prohibitions of firearm possession by person addicted to controlled substances and noncitizen illegally in United States, 18 U.S.C. sections 922(g)(3), (5), are constitutional.",
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca4-25-4626-2027-01-28",
+   "court": "ca4",
+   "docket": "25-4626",
+   "title": "US v. Matthew Morrison",
+   "date": "2027-01-28",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Richmond, VA",
+   "room": "Panel 3 · Blue Courtroom (Room 339)",
+   "origin": null,
+   "issue": "Criminal: Whether officer had probable cause to search Morrison's vehicle based on alleged observation of marijuana residue on vehicle's steering wheel during traffic stop.",
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca4-25-4683-2027-01-28",
+   "court": "ca4",
+   "docket": "25-4683",
+   "title": "US v. Johnny Banks",
+   "date": "2027-01-28",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Richmond, VA",
+   "room": "Panel 2 · Butzner Courtroom (Room 201)",
+   "origin": null,
+   "issue": "Criminal: Whether the district court properly excluded evidence under Rule 412 and correctly applied enhancement under section 2G1.3(b)(2)(B); other issues.",
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca4-26-1241-2027-01-28",
+   "court": "ca4",
+   "docket": "26-1241",
+   "title": "James Yates v. FranConnect, LLC",
+   "date": "2027-01-28",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Richmond, VA",
+   "room": "Panel 1 · Red Courtroom (Room 412)",
+   "origin": null,
+   "issue": "Employment: Whether district court erred in granting summary judgment in favor of employer on race discrimination, pay discrimination, retaliation, and whistleblower protection claims.",
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca4-26-1309-2027-01-28",
+   "court": "ca4",
+   "docket": "26-1309",
+   "title": "Sandoz Inc. v. Amgen Inc.",
+   "date": "2027-01-28",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Richmond, VA",
+   "room": "Panel 4 · Gold Courtroom (Room 348)",
+   "origin": null,
+   "issue": "Civil: Whether district court erred in dismissing antitrust claim related to alleged prescription drug monopoly.",
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca4-26-1357-2027-01-28",
+   "court": "ca4",
+   "docket": "26-1357",
+   "title": "Frank Black v. SEC",
+   "date": "2027-01-28",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Richmond, VA",
+   "room": "Panel 4 · Gold Courtroom (Room 348)",
+   "origin": null,
+   "issue": "Jurisdiction: Whether district court erred in dismissing for lack of jurisdiction claims seeking retrospective relief related to allegedly unconstitutional FINRA/SEC proceedings.",
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca4-26-1448-2027-01-28",
+   "court": "ca4",
+   "docket": "26-1448",
+   "title": "Xunxian Liu v. Robert Kennedy, Jr.",
+   "date": "2027-01-28",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Richmond, VA",
+   "room": "Panel 5 · Tweed Courtroom",
+   "origin": null,
+   "issue": "Employment: Whether district court erred in dismissing discrimination, retaliation, other claims related to repeated non-selection for employment.",
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca4-26-1473-2027-01-28",
+   "court": "ca4",
+   "docket": "26-1473",
+   "title": "Carefirst of Maryland, Inc. v. Amgen Inc.",
+   "date": "2027-01-28",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Richmond, VA",
+   "room": "Panel 4 · Gold Courtroom (Room 348)",
+   "origin": null,
+   "issue": "Civil: Whether district court erred in denying motion to dismiss federal antitrust claims and related state law claims.",
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca4-26-1519-2027-01-28",
+   "court": "ca4",
+   "docket": "26-1519",
+   "title": "Allstate Vehicle and Property Ins. Co. v. Rodger W.",
+   "date": "2027-01-28",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Richmond, VA",
+   "room": "Panel 2 · Butzner Courtroom (Room 201)",
+   "origin": null,
+   "issue": "Insurance: Whether district court erred in granting summary judgment for insurance company in declaratory judgment action to determine coverage.",
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca4-26-1695-2027-01-28",
+   "court": "ca4",
+   "docket": "26-1695",
+   "title": "Peter Barker v. Dream Yacht Charter",
+   "date": "2027-01-28",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Richmond, VA",
+   "room": "Panel 1 · Red Courtroom (Room 412)",
+   "origin": null,
+   "issue": "Admiralty: Whether district court erred in dismissing maritime personal injury action for forum non conveniens based on forum selection clause in bareboat charter.",
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca4-26-2403-2027-01-28",
+   "court": "ca4",
+   "docket": "26-2403",
+   "title": "In re: Aqueous Film-Forming Foams Products",
+   "date": "2027-01-28",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Richmond, VA",
+   "room": "Panel 5 · Tweed Courtroom",
+   "origin": null,
+   "issue": "Civil: Whether district court erred in declining to grant TRO and asset-freezing preliminary injunction in MDL related to PFAS liabilities.",
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca4-24-6218-2027-01-29",
+   "court": "ca4",
+   "docket": "24-6218",
+   "title": "Timothy Bork v. Joseph Brisco, Jr.",
+   "date": "2027-01-29",
+   "time_local": "08:30",
+   "tz": "America/New_York",
+   "location": "Richmond, VA",
+   "room": "Panel 1 · Red Courtroom (Room 412)",
+   "origin": null,
+   "issue": "Constitutional Law: Whether a retired servicemember may be subject to court martial for post- retirement offenses.",
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca4-25-1321-2027-01-29",
+   "court": "ca4",
+   "docket": "25-1321",
+   "title": "Transito Sorto v. Todd Blanche",
+   "date": "2027-01-29",
+   "time_local": "08:30",
+   "tz": "America/New_York",
+   "location": "Richmond, VA",
+   "room": "Panel 1 · Red Courtroom (Room 412)",
+   "origin": null,
+   "issue": "Immigration: Whether phone call threatening to make petitioner \"disappear,\" after disappearance of petitioner's domestic partner, rose to level of persecution.",
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca4-25-1428-2027-01-29",
+   "court": "ca4",
+   "docket": "25-1428",
+   "title": "Sara Conner v. Cleveland County",
+   "date": "2027-01-29",
+   "time_local": "08:30",
+   "tz": "America/New_York",
+   "location": "Richmond, VA",
+   "room": "Panel 2 · Butzner Courtroom (Room 201)",
+   "origin": null,
+   "issue": "Civil: Multi-issue appeal from district court's partial grant of summary judgment in favor of defendants on FLSA and breach of contract claims, award of $0 in damages for FLSA violation. Associations: 25-1488",
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca4-25-1906-2027-01-29",
+   "court": "ca4",
+   "docket": "25-1906",
+   "title": "Miguel Arevalo Quintero v. Todd Blanche",
+   "date": "2027-01-29",
+   "time_local": "08:30",
+   "tz": "America/New_York",
+   "location": "Richmond, VA",
+   "room": "Panel 2 · Butzner Courtroom (Room 201)",
+   "origin": null,
+   "issue": "Immigration: Whether substantial evidence supports dispositive adverse credibility finding; propriety of agency's rejection of claim under the Convention Against Torture, given multiple sources of risk.",
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca4-25-2514-2027-01-29",
+   "court": "ca4",
+   "docket": "25-2514",
+   "title": "Estate of Jada Johnson v. Timothy Rugg",
+   "date": "2027-01-29",
+   "time_local": "08:30",
+   "tz": "America/New_York",
+   "location": "Richmond, VA",
+   "room": "Panel 3 · Blue Courtroom (Room 339)",
+   "origin": null,
+   "issue": "Civil: Whether district court erred in granting summary judgment for defendant officers on claims related to shooting death of decedent.",
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca4-25-4088-2027-01-29",
+   "court": "ca4",
+   "docket": "25-4088",
+   "title": "US v. Kojo Dartey",
+   "date": "2027-01-29",
+   "time_local": "08:30",
+   "tz": "America/New_York",
+   "location": "Richmond, VA",
+   "room": "Panel 5 · Tweed Courtroom",
+   "origin": null,
+   "issue": "Criminal: Materiality of false statements in marriage fraud investigation; whether government proved existence of firearms involved in unlawful export charges; other issues.",
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca4-25-6569-2027-01-29",
+   "court": "ca4",
+   "docket": "25-6569",
+   "title": "US v. Theodore Carrington, Jr.",
+   "date": "2027-01-29",
+   "time_local": "08:30",
+   "tz": "America/New_York",
+   "location": "Richmond, VA",
+   "room": "Panel 4 · Gold Courtroom (Room 348)",
+   "origin": null,
+   "issue": "Civil Commitment: Whether the district court erred by denying post-appeal Rule 60(b) motion predicated on alleged ineffective assistance of civil-commitment counsel.",
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca4-26-1135-2027-01-29",
+   "court": "ca4",
+   "docket": "26-1135",
+   "title": "Jerome Sandberg v. Markwayne Mullin",
+   "date": "2027-01-29",
+   "time_local": "08:30",
+   "tz": "America/New_York",
+   "location": "Richmond, VA",
+   "room": "Panel 2 · Butzner Courtroom (Room 201)",
+   "origin": null,
+   "issue": "Civil: Whether district court erred in dismissing religious discrimination claim under Title VII alleging failure to accommodate employees need to observe Sabbath.",
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca4-26-1248-2027-01-29",
+   "court": "ca4",
+   "docket": "26-1248",
+   "title": "Carefirst of Maryland, Inc. v. Johnson & Johnson",
+   "date": "2027-01-29",
+   "time_local": "08:30",
+   "tz": "America/New_York",
+   "location": "Richmond, VA",
+   "room": "Panel 4 · Gold Courtroom (Room 348)",
+   "origin": null,
+   "issue": "Civil: Whether district court erred in denying plaintiff's motion for summary judgment, granting in part defendant's motion for summary judgment in suit alleging Sherman Act violations.",
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca4-26-1326-2027-01-29",
+   "court": "ca4",
+   "docket": "26-1326",
+   "title": "Universal Life Church Monastery Storehouse v. R. Steven Landes",
+   "date": "2027-01-29",
+   "time_local": "08:30",
+   "tz": "America/New_York",
+   "location": "Richmond, VA",
+   "room": "Panel 4 · Gold Courtroom (Room 348)",
+   "origin": null,
+   "issue": "Constitutional Law: Whether district court erred in dismissing First and Fourteenth Amendment claims of religious discrimination.",
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca4-26-1332-2027-01-29",
+   "court": "ca4",
+   "docket": "26-1332",
+   "title": "Elizabeth McIntyre v. Workiva, Inc.",
+   "date": "2027-01-29",
+   "time_local": "08:30",
+   "tz": "America/New_York",
+   "location": "Richmond, VA",
+   "room": "Panel 2 · Butzner Courtroom (Room 201)",
+   "origin": null,
+   "issue": "Employment Law: Whether district court erred in granting summary judgment for defendant employer in suit alleging retaliation.",
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca4-26-1389-2027-01-29",
+   "court": "ca4",
+   "docket": "26-1389",
+   "title": "Chris D'Antuono v. WireBarley America, Inc.",
+   "date": "2027-01-29",
+   "time_local": "08:30",
+   "tz": "America/New_York",
+   "location": "Richmond, VA",
+   "room": "Panel 5 · Tweed Courtroom",
+   "origin": null,
+   "issue": "Civil: Whether district court erred in granting summary judgment for plaintiff on claim for unpaid wages under the Virginia Wage Payment Act. Associations: 26-1559",
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca4-26-1490-2027-01-29",
+   "court": "ca4",
+   "docket": "26-1490",
+   "title": "Jesse Korman v. Free Beacon LLC",
+   "date": "2027-01-29",
+   "time_local": "08:30",
+   "tz": "America/New_York",
+   "location": "Richmond, VA",
+   "room": "Panel 1 · Red Courtroom (Room 412)",
+   "origin": null,
+   "issue": "Civil: Whether district court erred in dismissing claims of direct copyright infringement on fair use grounds.",
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca4-26-1502-2027-01-29",
+   "court": "ca4",
+   "docket": "26-1502",
+   "title": "Deshawn Fisher v. Pennsylvania National Mutual Casualty Insurance Co",
+   "date": "2027-01-29",
+   "time_local": "08:30",
+   "tz": "America/New_York",
+   "location": "Richmond, VA",
+   "room": "Panel 3 · Blue Courtroom (Room 339)",
+   "origin": null,
+   "issue": "Insurance: Whether district court erred in granting summary judgment for insurer in suit seeking indemnification of insured for damages arising from lead poisoning.",
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca4-26-1532-2027-01-29",
+   "court": "ca4",
+   "docket": "26-1532",
+   "title": "Democracy North Carolina v. Francis De Luca",
+   "date": "2027-01-29",
+   "time_local": "08:30",
+   "tz": "America/New_York",
+   "location": "Richmond, VA",
+   "room": "Panel 3 · Blue Courtroom (Room 339)",
+   "origin": null,
+   "issue": "Constitutional Law: Whether changes to same-day voter registration procedures violate First, Fourth, Twenty-Sixth Amendments.",
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca4-26-1692-2027-01-29",
+   "court": "ca4",
+   "docket": "26-1692",
+   "title": "Jeremy Osinski v. General Dynamics Information Technology, Inc.",
+   "date": "2027-01-29",
+   "time_local": "08:30",
+   "tz": "America/New_York",
+   "location": "Richmond, VA",
+   "room": "Panel 5 · Tweed Courtroom",
+   "origin": null,
+   "issue": "Civil: Whether district court erred in dismissing complaint alleging retaliation in violation of Whistleblower Protection Enhancement Act.",
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca4-26-1957-2027-01-29",
+   "court": "ca4",
+   "docket": "26-1957",
+   "title": "African Immigrant Rights Council v. Joseph Edlow",
+   "date": "2027-01-29",
+   "time_local": "08:30",
+   "tz": "America/New_York",
+   "location": "Richmond, VA",
+   "room": "Panel 4 · Gold Courtroom (Room 348)",
+   "origin": null,
+   "issue": "Civil: Whether district court erred in reducing successful plaintiff's attorney fee award related to FOIA request litigation against USCIS.",
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca4-26-4110-2027-01-29",
+   "court": "ca4",
+   "docket": "26-4110",
+   "title": "US v. Ramil Palafox",
+   "date": "2027-01-29",
+   "time_local": "08:30",
+   "tz": "America/New_York",
+   "location": "Richmond, VA",
+   "room": "Panel 5 · Tweed Courtroom",
+   "origin": null,
+   "issue": "Sentencing: Whether reversible Rogers error occurs when the written judgment imposes a supervised release condition that is less restrictive than the orally pronounced condition.",
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
    },
    "live_note": null
   },
@@ -33062,19 +33897,6 @@
    "id": "ca6-session-2026-12-16",
    "court": "ca6",
    "date": "2026-12-16",
-   "tz": "America/New_York",
-   "location": "Cincinnati, OH",
-   "note": "Court in session. The case list is posted about two weeks ahead.",
-   "links": {
-    "calendar": "https://www.ca6.uscourts.gov/oral-argument-calendars",
-    "schedule": "https://www.ca6.uscourts.gov/sites/ca6/files/documents/oral_argument_calendars/2026%20Public%20Master%20Sitting%20Schedule.pdf",
-    "live": "https://www.ca6.uscourts.gov/live-arguments"
-   }
-  },
-  {
-   "id": "ca6-session-2026-12-17",
-   "court": "ca6",
-   "date": "2026-12-17",
    "tz": "America/New_York",
    "location": "Cincinnati, OH",
    "note": "Court in session. The case list is posted about two weeks ahead.",

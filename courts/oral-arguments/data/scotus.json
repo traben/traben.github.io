@@ -2,7 +2,7 @@
   "court": "scotus",
   "name": "Supreme Court of the United States",
   "term": "October Term 2026",
-  "generated_at": "2026-11-29T20:35:50+00:00",
+  "generated_at": "2026-12-01T02:14:30+00:00",
   "sources": [
     "https://www.supremecourt.gov/oral_arguments/calendarsandlists.aspx",
     "https://www.supremecourt.gov/oral_arguments/argument_audio/2026",
@@ -673,9 +673,9 @@
       "summary_source": "editor",
       "summary_checked": "2026-10-29",
       "note": null,
-      "argued": false,
+      "argued": true,
       "links": {
-        "recording": null,
+        "recording": "https://www.supremecourt.gov/oral_arguments/audio/2026/25-183",
         "recording_expected": "https://www.supremecourt.gov/oral_arguments/audio/2026/25-183",
         "live": "https://www.supremecourt.gov/",
         "qp": "https://www.supremecourt.gov/qp/25-00183qp.pdf",
@@ -722,9 +722,9 @@
       "summary_source": "editor",
       "summary_checked": "2026-10-29",
       "note": null,
-      "argued": false,
+      "argued": true,
       "links": {
-        "recording": null,
+        "recording": "https://www.supremecourt.gov/oral_arguments/audio/2026/25-842",
         "recording_expected": "https://www.supremecourt.gov/oral_arguments/audio/2026/25-842",
         "live": "https://www.supremecourt.gov/",
         "qp": "https://www.supremecourt.gov/qp/25-00842qp.pdf",
@@ -791,7 +791,7 @@
       "order": 1,
       "lower_court": "United States Court of Appeals for the Seventh Circuit",
       "question": "Whether the Second and Fourteenth Amendments guarantee the right to possess AR-15 platform and similar semiautomatic rifles.",
-      "question_full": "25-238 VIRAMONTES V. COOK COUNTY, IL DECISION BELOW: 2025 WL 1553896 PETITIONS GRANTED AS TO THE QUESTION PRESENTED BY THE PETITION IN NO. 25-238. CONSOLIDATED WITH 25-566 FOR ONE HOUR ORAL ARGUMENT. CERT. GRANTED 6/30/2026 QUESTION PRESENTED: Whether the Second and Fourteenth Amendments guarantee the right to possess AR-15 platform and similar semiautomatic rifles. LOWER COURT CASE NUMBER: 24-1437",
+      "question_full": "25-238 KHAYA V. COOK COUNTY, IL DECISION BELOW: 2025 WL 1553896 PETITIONS GRANTED AS TO THE QUESTION PRESENTED BY THE PETITION IN NO. 25-238. CONSOLIDATED WITH 25-566 FOR ONE HOUR ORAL ARGUMENT. ORDER OF NOVEMBER 24, 2026: RESPONDENTS’ REQUEST THAT THE COURT DISMISS THE CASE AS MOOT IS DEFERRED PENDING ORAL ARGUMENT. SEE Acheson Hotels, LLC v. Laufer, 601 U. S. 1, 4 (2023). CERT. GRANTED 6/30/2026 QUESTION PRESENTED: Whether the Second and Fourteenth Amendments guarantee the right to possess AR-15 platform and similar semiautomatic rifles. LOWER COURT CASE NUMBER: 24-1437",
       "overview": "Cook County, Illinois, which includes Chicago, has banned more than 100 named semiautomatic rifles, including the AR-15, since 1993. Cutberto Viramontes challenges the ban. The Seventh Circuit upheld it, following its earlier ruling that AR-style rifles are not materially different from the military's M16. The Court is hearing this case together with Grant v. Higgins, a challenge to Connecticut's ban.",
       "question_plain": "Does the Second Amendment protect a right to own AR-15s and similar semiautomatic rifles?",
       "why_it_matters": [

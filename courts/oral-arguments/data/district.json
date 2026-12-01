@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T20:38:38+00:00",
+ "generated_at": "2026-12-01T02:16:19+00:00",
  "cases": [
   {
    "id": "dcd-26-cv-477",
@@ -311,7 +311,7 @@
     "through": "2026-10-30",
     "author": "Claude (AI)"
    },
-   "updated": "2026-11-29"
+   "updated": "2026-12-01"
   },
   {
    "id": "ilnd-25-cr-693",
@@ -332,23 +332,31 @@
     "source": "https://www.ilnd.uscourts.gov/",
     "source_label": "Court's site"
    },
-   "hearings": [
-    {
-     "date": "2026-11-16",
-     "type": "Evidentiary Hearing",
-     "time": "09:00",
-     "room": "Courtroom 1725",
-     "status": "scheduled",
-     "public_line": false,
-     "noticed": "2026-11-02"
-    }
-   ],
+   "hearings": [],
    "deadlines": [],
    "recent": [
     {
+     "date": "2026-11-30",
+     "entry": 328,
+     "text": "RESPONSE by William Baude to response 285, order on motion for leave,,,,,,,, order on motion for miscellaneous relief,,,,,,,,,,,,,,,,,,,,,,,, order on motion for exparte,,,,,,,,,,,,,,,, motion hearing,,,,,,,, set deadlines,,,,,,, 270 Amicus Brief on the Constitutionality of Rule 42 (Baude, William) (Entered: 11/30/2026)",
+     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488593/gov.uscourts.ilnd.488593.328.0.pdf"
+    },
+    {
+     "date": "2026-11-27",
+     "entry": 327,
+     "text": "MINUTE entry before the Honorable April M. Perry: The Court has received testimonial proffers from the three intervenors regarding matters over which the Government asserts privilege. The Court has also received three letters from the Government explaining its claims of privilege. The Court will issue a written ruling on privilege on 12/2/2026 by 8:00 a.m. Prior to commencing the testimonial portion of the hearing, the Court will meet separately with each of the intervenors, their counsel, and the Government to discuss whether there are any questions regarding the Court's ruling and what speci…",
+     "doc": null
+    },
+    {
+     "date": "2026-11-25",
+     "entry": 326,
+     "text": "NOTICE of in Camera Responses Regarding Privilege Assertions by USA as to Michael Rabbitt, Katherine Marie Abughazaleh, Andre Martin, Catherine Sharp, Brian Straw, Joselyn Walsh (Carneiro, Henrique) (Entered: 11/25/2026)",
+     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488593/gov.uscourts.ilnd.488593.326.0.pdf"
+    },
+    {
      "date": "2026-11-23",
      "entry": 324,
-     "text": "MINUTE entry before the Honorable Heather K. McShain: The parties' request (communicated via joint email to chambers on 11/23/2026) to reset the deadline for settlement proposals and the in-person settlement conference on Hyde Amendment fees is granted. The prior schedule 303 is stricken and reset as follows. In-person settlement conference is reset to 12/14/2026 at 12:30 p.m. in Courtroom 1025. Settlement position submissions are due by 12/08/2026, and should be emailed to the Court at Settlement_Correspondence_McShain@ilnd.uscourts.gov. (pk, ) (Entered: 11/23/2026)",
+     "text": "MINUTE entry before the Honorable Heather K. McShain as to Michael Rabbitt (1), Katherine Marie Abughazaleh (2), Andre Martin (3), and Brian Straw (5) : The parties' request (communicated via joint email to chambers on 11/23/2026) to reset the deadline for settlement proposals and the in-person settlement conference on Hyde Amendment fees is granted. The prior schedule 303 is stricken and reset as follows. In-person settlement conference is reset to 12/14/2026 at 12:30 p.m. in Courtroom 1025. Settlement position submissions are due by 12/08/2026, and should be emailed to the Court at Settlemen…",
      "doc": "https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488593/gov.uscourts.ilnd.488593.324.0.pdf"
     },
     {
@@ -386,24 +394,6 @@
      "entry": 318,
      "text": "MOTION by USA for protective order as to Michael Rabbitt, Katherine Marie Abughazaleh, Andre Martin, Catherine Sharp, Brian Straw, Joselyn Walsh Presented before District Judge (Attachments: # 1 Exhibit Proposed Protective Order)(Carneiro, Henrique) (Entered: 11/16/2026)",
      "doc": "https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488593/gov.uscourts.ilnd.488593.318.0.pdf"
-    },
-    {
-     "date": "2026-11-16",
-     "entry": 317,
-     "text": "MINUTE entry before the Honorable April M. Perry: Status hearing held 11/16/2026. For the reasons stated on the record in open court, the Government's motion \"for protective order\" 315 is denied, and the Court strikes the motion presentment date. If after meeting and conferring regarding the Intervenors' proposed testimony the parties are at an impasse regarding the scope of applicable privileges as applied to any Intervenor's testimony, the Intervenor should email the Courtroom Deputy by 11/20/2026 an in camera submission regarding the relevant portion of the proffered testimony and why any p…",
-     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488593/gov.uscourts.ilnd.488593.317.0.pdf"
-    },
-    {
-     "date": "2026-11-15",
-     "entry": 316,
-     "text": "NOTICE of Motion by Henrique N Carneiro for presentment of motion for protective order 315 before Honorable April M. Perry on 12/2/2026 at 09:00 AM. (Carneiro, Henrique) (Entered: 11/15/2026)",
-     "doc": null
-    },
-    {
-     "date": "2026-11-15",
-     "entry": 315,
-     "text": "MOTION by USA for protective order as to Michael Rabbitt, Katherine Marie Abughazaleh, Andre Martin, Catherine Sharp, Brian Straw, Joselyn Walsh Presented before District Judge (Carneiro, Henrique) (Entered: 11/15/2026)",
-     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488593/gov.uscourts.ilnd.488593.315.0.pdf"
     }
    ],
    "brief": {
@@ -524,7 +514,7 @@
     "through": "2026-11-09",
     "author": "Claude (AI)"
    },
-   "updated": "2026-11-29"
+   "updated": "2026-12-01"
   },
   {
    "id": "dcd-26-cv-544",
