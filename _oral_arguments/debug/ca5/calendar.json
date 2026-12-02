@@ -332,56 +332,6 @@
     },
     {
      "city": "New Orleans, LA",
-     "room": "En Banc Courtroom",
-     "building": "John Minor Wisdom United States Court of Appeals Building",
-     "amPm": "p",
-     "judges": [
-      "Ho",
-      "Engelhardt",
-      "Wilson"
-     ],
-     "chief": null,
-     "notes": [],
-     "now": null,
-     "streamUrl": "https://5thcircuit.streamguys1.com/enbanc",
-     "cases": [
-      {
-       "time": "13:00",
-       "docket": "26-20028",
-       "caption": "SandRidge, Appellant v. Beazley Insurance Company, Et Al.",
-       "nature": "Bankruptcy",
-       "natureClass": "bkr",
-       "origin": "Southern District of Texas, Houston",
-       "perSide": 20,
-       "submitted": false,
-       "specialNote": null
-      },
-      {
-       "time": "13:00",
-       "docket": "25-30513",
-       "caption": "Latrice Walker, Et Al. v. Blake Hines, Et Al., Appellants.",
-       "nature": "Civil Rights",
-       "natureClass": "cr",
-       "origin": "Western District of Louisiana, Shreveport",
-       "perSide": 20,
-       "submitted": false,
-       "specialNote": null
-      },
-      {
-       "time": "13:00",
-       "docket": "26-60222",
-       "caption": "Toria Neal, Et Al. v. Derek Henderson, Appellant.",
-       "nature": "Bankruptcy",
-       "natureClass": "bkr",
-       "origin": "Northern District of Mississippi, Aberdeen",
-       "perSide": 20,
-       "submitted": false,
-       "specialNote": null
-      }
-     ]
-    },
-    {
-     "city": "New Orleans, LA",
      "room": "West Courtroom",
      "building": "John Minor Wisdom United States Court of Appeals Building",
      "amPm": "a",
