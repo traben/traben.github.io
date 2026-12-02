@@ -1,8 +1,178 @@
 {
-  "generated_at": "2026-12-01T09:58:03+00:00",
+  "generated_at": "2026-12-02T10:56:42+00:00",
   "window_days": 10,
   "source": "CourtListener oral argument search (Free Law Project)",
   "cases": [
+    {
+      "id": "cl-107842",
+      "court": "ca2",
+      "docket": "25-1534",
+      "title": "United States v. Paul (Antoine)",
+      "date": "2026-12-01",
+      "duration_sec": 1094,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/01/united_states_v._paul_antoine_cl.mp3",
+      "page": "https://www.courtlistener.com/audio/107842/united-states-v-paul-antoine/"
+    },
+    {
+      "id": "cl-107841",
+      "court": "ca2",
+      "docket": "26-521",
+      "title": "Wang v. Keeper Holdings, Inc.",
+      "date": "2026-12-01",
+      "duration_sec": 1273,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/01/wang_v._keeper_holdings_inc._cl.mp3",
+      "page": "https://www.courtlistener.com/audio/107841/wang-v-keeper-holdings-inc/"
+    },
+    {
+      "id": "cl-107840",
+      "court": "ca2",
+      "docket": "25-3177",
+      "title": "Wilson v. Department of Health",
+      "date": "2026-12-01",
+      "duration_sec": 260,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/01/wilson_v._department_of_health_cl.mp3",
+      "page": "https://www.courtlistener.com/audio/107840/wilson-v-department-of-health/"
+    },
+    {
+      "id": "cl-107850",
+      "court": "ca5",
+      "docket": "26-20159",
+      "title": "Canada Hockey v. Marquardt",
+      "date": "2026-12-01",
+      "duration_sec": 2477,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/01/canada_hockey_v._marquardt_cl.mp3",
+      "page": "https://www.courtlistener.com/audio/107850/canada-hockey-v-marquardt/"
+    },
+    {
+      "id": "cl-107858",
+      "court": "ca5",
+      "docket": "26-20568",
+      "title": "In re: BMI OLDCO",
+      "date": "2026-12-01",
+      "duration_sec": 2561,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/01/in_re_bmi_oldco_cl.mp3",
+      "page": "https://www.courtlistener.com/audio/107858/in-re-bmi-oldco/"
+    },
+    {
+      "id": "cl-107849",
+      "court": "ca5",
+      "docket": "25-30653",
+      "title": "Pelnor v. First State Ins",
+      "date": "2026-12-01",
+      "duration_sec": 2970,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/01/pelnor_v._first_state_ins_cl.mp3",
+      "page": "https://www.courtlistener.com/audio/107849/pelnor-v-first-state-ins/"
+    },
+    {
+      "id": "cl-107848",
+      "court": "ca5",
+      "docket": "25-50964",
+      "title": "United States v. Tobias",
+      "date": "2026-12-01",
+      "duration_sec": 2229,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/01/united_states_v._tobias_cl.mp3",
+      "page": "https://www.courtlistener.com/audio/107848/united-states-v-tobias/"
+    },
+    {
+      "id": "cl-107847",
+      "court": "ca5",
+      "docket": "25-60694",
+      "title": "Vapor Technology v. Graham",
+      "date": "2026-12-01",
+      "duration_sec": 1968,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/01/vapor_technology_v._graham_cl.mp3",
+      "page": "https://www.courtlistener.com/audio/107847/vapor-technology-v-graham/"
+    },
+    {
+      "id": "cl-107857",
+      "court": "ca5",
+      "docket": "26-40132",
+      "title": "Vertical Bridge v. Town of Westlake",
+      "date": "2026-12-01",
+      "duration_sec": 2494,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/01/vertical_bridge_v._town_of_westlake_cl_1.mp3",
+      "page": "https://www.courtlistener.com/audio/107857/vertical-bridge-v-town-of-westlake/"
+    },
+    {
+      "id": "cl-107846",
+      "court": "ca5",
+      "docket": "25-51040",
+      "title": "Wallace v. Lively",
+      "date": "2026-12-01",
+      "duration_sec": 2766,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/01/wallace_v._lively_cl.mp3",
+      "page": "https://www.courtlistener.com/audio/107846/wallace-v-lively/"
+    },
+    {
+      "id": "cl-107845",
+      "court": "ca5",
+      "docket": "26-10302",
+      "title": "Ziegenfuss v. Martin",
+      "date": "2026-12-01",
+      "duration_sec": 2683,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/01/ziegenfuss_v._martin_cl.mp3",
+      "page": "https://www.courtlistener.com/audio/107845/ziegenfuss-v-martin/"
+    },
+    {
+      "id": "cl-107859",
+      "court": "ca9",
+      "docket": "26-3709",
+      "title": "AbbVie Inc. v. Brown",
+      "date": "2026-12-01",
+      "duration_sec": 4820,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/01/abbvie_inc._v._brown_cl.mp3",
+      "page": "https://www.courtlistener.com/audio/107859/abbvie-inc-et-al-v-brown-et-al/"
+    },
+    {
+      "id": "cl-107860",
+      "court": "ca9",
+      "docket": "26-1172",
+      "title": "AstraZeneca Pharmaceuticals, LP v. Lopez",
+      "date": "2026-12-01",
+      "duration_sec": 2852,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/01/astrazeneca_pharmaceuticals_lp_v._lopez_cl.mp3",
+      "page": "https://www.courtlistener.com/audio/107860/astrazeneca-pharmaceuticals-lp-v-lopez/"
+    },
+    {
+      "id": "cl-107861",
+      "court": "ca9",
+      "docket": "25-6237",
+      "title": "Cooper v. Vigor Marine, LLC",
+      "date": "2026-12-01",
+      "duration_sec": 1783,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/01/cooper_v._vigor_marine_llc_cl.mp3",
+      "page": "https://www.courtlistener.com/audio/107861/cooper-v-vigor-marine-llc/"
+    },
+    {
+      "id": "cl-107854",
+      "court": "cadc",
+      "docket": "24-1053",
+      "title": "Atlantic Veal and Lamb, LLC v. NLRB",
+      "date": "2026-12-01",
+      "duration_sec": 1604,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/01/atlantic_veal_and_lamb_llc_v._nlrb_cl.mp3",
+      "page": "https://www.courtlistener.com/audio/107854/atlantic-veal-and-lamb-llc-v-nlrb/"
+    },
+    {
+      "id": "cl-107853",
+      "court": "cadc",
+      "docket": "25-3027",
+      "title": "In re: Orlando Bell",
+      "date": "2026-12-01",
+      "duration_sec": 3794,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/01/in_re_orlando_bell_cl.mp3",
+      "page": "https://www.courtlistener.com/audio/107853/in-re-orlando-bell/"
+    },
+    {
+      "id": "cl-107852",
+      "court": "cadc",
+      "docket": "26-5306",
+      "title": "Tohono O'odham Nation v. Markwayne Mullin",
+      "date": "2026-12-01",
+      "duration_sec": 7546,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/01/tohono_oodham_nation_v._markwayne_mullin_cl.mp3",
+      "page": "https://www.courtlistener.com/audio/107852/tohono-oodham-nation-v-markwayne-mullin/"
+    },
     {
       "id": "cl-107834",
       "court": "ca2",
