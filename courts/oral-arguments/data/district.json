@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T16:52:40+00:00",
+ "generated_at": "2026-12-03T15:10:09+00:00",
  "cases": [
   {
    "id": "dcd-26-cv-477",
@@ -85,10 +85,16 @@
    ],
    "recent": [
     {
+     "date": "2026-12-02",
+     "entry": 178,
+     "text": "MOTION for Leave to File Amicus Brief by DISTRICT OF COLUMBIA. (Attachments: # 1 Amicus Brief, # 2 Text of Proposed Order)(Van Zile, Caroline) (Entered: 12/02/2026)",
+     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289401/gov.uscourts.dcd.289401.178.0.pdf"
+    },
+    {
      "date": "2026-12-01",
      "entry": 176,
-     "text": "MOTION for Preliminary Injunction or, Alternatively, a Stay Under 5 U.S.C. § 705 Against Closure Of East Potomac Park by DC PRESERVATION LEAGUE, ALEX DICKSON, DAVE ROBERTS. (Attachments: # 1 Memorandum in Support, # 2 Text of Proposed Order, # 3 Exhibit A (Declaration of Alex Dickson), # 4 Exhibit B (SAM.gov Notice), # 5 Exhibit C (NAMA 326209), # 6 Exhibit D (Map), # 7 Exhibit E (Declaration of Kevin Friedl))(Bardwell, Will) (Entered: 12/01/2026)",
-     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289401/gov.uscourts.dcd.289401.176.1.pdf"
+     "text": "MOTION for Preliminary Injunction or, Alternatively, a Stay Under 5 U.S.C. § 705 Against Closure Of East Potomac Park by DC PRESERVATION LEAGUE, ALEX DICKSON, DAVE ROBERTS. (Attachments: # 1 Memorandum in Support, # 2 Text of Proposed Order, # 3 Exhibit A (Declaration of Alex Dickson), # 4 Exhibit B (SAM.gov Notice), # 5 Exhibit C (NAMA 326209), # 6 Exhibit D (Map), # 7 Exhibit E (Declaration of Kevin Friedl))(Bardwell, Will). Added MOTION to Stay on 12/2/2026 (znmw). (Entered: 12/01/2026)",
+     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289401/gov.uscourts.dcd.289401.176.0.pdf"
     },
     {
      "date": "2026-11-25",
@@ -137,12 +143,6 @@
      "entry": 173,
      "text": "Memorandum in opposition to re 166 MOTION for Discovery filed by JESSICA BOWRON, DOUG BURGUM, DEPARTMENT OF INTERIOR, NATIONAL PARK SERVICE. (Robertson, Michael) (Entered: 11/20/2026)",
      "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289401/gov.uscourts.dcd.289401.173.0.pdf"
-    },
-    {
-     "date": "2026-11-19",
-     "entry": null,
-     "text": "USCA Case Number 26-5390 for 168 Notice of Appeal to DC Circuit Court, filed by DEPARTMENT OF INTERIOR, DOUG BURGUM, NATIONAL PARK SERVICE, JESSICA BOWRON. (znmw)",
-     "doc": null
     }
    ],
    "brief": {
@@ -303,7 +303,7 @@
     "through": "2026-10-30",
     "author": "Claude (AI)"
    },
-   "updated": "2026-12-02"
+   "updated": "2026-12-03"
   },
   {
    "id": "ilnd-25-cr-693",
@@ -506,7 +506,7 @@
     "through": "2026-11-09",
     "author": "Claude (AI)"
    },
-   "updated": "2026-12-02"
+   "updated": "2026-12-03"
   },
   {
    "id": "dcd-26-cv-544",

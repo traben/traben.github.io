@@ -1,5 +1,5 @@
 {
- "today": "2026-12-02",
+ "today": "2026-12-03",
  "days": [
   {
    "date": "2026-12-01",
@@ -1100,6 +1100,79 @@
        "natureClass": "imm",
        "origin": "Board of Immigration Appeals",
        "perSide": 20,
+       "submitted": false,
+       "specialNote": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-20",
+   "notes": [],
+   "panelVisible": false,
+   "panels": [
+    {
+     "city": "New Orleans, LA",
+     "room": "En Banc Courtroom",
+     "building": "John Minor Wisdom United States Court of Appeals Building",
+     "amPm": "a",
+     "judges": [],
+     "chief": null,
+     "notes": [],
+     "now": null,
+     "streamUrl": "https://5thcircuit.streamguys1.com/enbanc",
+     "cases": [
+      {
+       "time": "09:00",
+       "docket": "25-30324",
+       "caption": "USA v. Curtis Squire, Appellant.",
+       "nature": "Criminal",
+       "natureClass": "crim",
+       "origin": "Eastern District of Louisiana, New Orleans",
+       "perSide": 30,
+       "submitted": false,
+       "specialNote": null
+      },
+      {
+       "time": "09:00",
+       "docket": "24-50564",
+       "caption": "USA v. Peter Villa Cordova, Appellant.",
+       "nature": "Criminal",
+       "natureClass": "crim",
+       "origin": "Western District of Texas, Midland Odessa",
+       "perSide": 30,
+       "submitted": false,
+       "specialNote": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-21",
+   "notes": [],
+   "panelVisible": false,
+   "panels": [
+    {
+     "city": "New Orleans, LA",
+     "room": "En Banc Courtroom",
+     "building": "John Minor Wisdom United States Court of Appeals Building",
+     "amPm": "a",
+     "judges": [],
+     "chief": null,
+     "notes": [],
+     "now": null,
+     "streamUrl": "https://5thcircuit.streamguys1.com/enbanc",
+     "cases": [
+      {
+       "time": "09:00",
+       "docket": "24-50721",
+       "caption": "Computer & Communications Industry Association, Et Al. v. Ken Paxton, Appellant. (Cons. w/ No. 25-50096, Students Engaged in Advancing Texas, Et Al. v. Ken Paxton, Appellant.)",
+       "nature": "Civil Rights",
+       "natureClass": "cr",
+       "origin": "Western District of Texas, Austin",
+       "perSide": 30,
        "submitted": false,
        "specialNote": null
       }
