@@ -4286,116 +4286,6 @@
    {
     "courtrooms": [
      {
-      "courtroom": "Courtroom 1",
-      "times": [
-       {
-        "cases": [
-         {
-          "argument_time": "10 min",
-          "case_num": "20-72818",
-          "case_title": "Anna Mnatsakanyan v. Todd Blanche",
-          "case_type": "Immigration",
-          "originating_district": "BIA"
-         },
-         {
-          "argument_time": "15 min",
-          "case_num": "25-3810",
-          "case_title": "USA v. Avenatti",
-          "case_type": "Criminal",
-          "originating_district": "C. CA"
-         },
-         {
-          "argument_time": "15 min",
-          "case_num": "25-739",
-          "case_title": "USA v. Wilson",
-          "case_type": "Criminal",
-          "originating_district": "C. CA"
-         },
-         {
-          "argument_time": "10 min",
-          "case_num": "21-70586",
-          "case_title": "Kely Villatoro-Rivas v. Todd Blanche",
-          "case_type": "Immigration",
-          "originating_district": "BIA"
-         },
-         {
-          "argument_time": "10 min",
-          "case_num": "26-4233",
-          "case_title": "Nuno v. Boschini, et al.",
-          "case_type": "Civil",
-          "originating_district": "C. CA"
-         },
-         {
-          "argument_time": "15 min",
-          "case_num": "25-5201",
-          "case_title": "USA v. Soto",
-          "case_type": "Criminal",
-          "originating_district": "C. CA"
-         }
-        ],
-        "time": "9:30 am"
-       }
-      ]
-     },
-     {
-      "courtroom": "Courtroom 3",
-      "times": [
-       {
-        "cases": [
-         {
-          "argument_time": "15 min",
-          "case_num": "24-1798",
-          "case_title": "Smith v. Matteson",
-          "case_type": "Habeas",
-          "originating_district": "C. CA"
-         },
-         {
-          "argument_time": "10 min",
-          "case_num": "25-5625",
-          "case_title": "Frankel, et al. v. Regents of the University of California, et al.",
-          "case_type": "Civil",
-          "originating_district": "C. CA"
-         },
-         {
-          "argument_time": "10 min",
-          "case_num": "25-7261",
-          "case_title": "USA v. Blandon-Saavedra",
-          "case_type": "Criminal",
-          "originating_district": "C. CA"
-         },
-         {
-          "argument_time": "15 min",
-          "case_num": "25-5170",
-          "case_title": "Pape v. Matteson",
-          "case_type": "Habeas",
-          "originating_district": "C. CA"
-         },
-         {
-          "argument_time": "15 min",
-          "case_num": "25-5326",
-          "case_title": "Krieger, et al. v. Banks, et al.",
-          "case_type": "Civil",
-          "originating_district": "C. CA"
-         },
-         {
-          "argument_time": "10 min",
-          "case_num": "18-73525",
-          "case_title": "Sergio Ochoa-Tellez v. Todd Blanche",
-          "case_type": "Immigration",
-          "originating_district": "BIA"
-         }
-        ],
-        "time": "9:00 am"
-       }
-      ]
-     }
-    ],
-    "hl_code": "PAS",
-    "location_display_name": "Pasadena"
-   },
-   {
-    "courtrooms": [
-     {
       "courtroom": "Ceremonial Courtroom",
       "times": [
        {
@@ -4464,6 +4354,116 @@
     ],
     "hl_code": "PHX",
     "location_display_name": "Phoenix"
+   },
+   {
+    "courtrooms": [
+     {
+      "courtroom": "Courtroom 1",
+      "times": [
+       {
+        "cases": [
+         {
+          "argument_time": "10 min",
+          "case_num": "26-4233",
+          "case_title": "Nuno v. Boschini, et al.",
+          "case_type": "Civil",
+          "originating_district": "C. CA"
+         },
+         {
+          "argument_time": "10 min",
+          "case_num": "20-72818",
+          "case_title": "Anna Mnatsakanyan v. Todd Blanche",
+          "case_type": "Immigration",
+          "originating_district": "BIA"
+         },
+         {
+          "argument_time": "15 min",
+          "case_num": "25-739",
+          "case_title": "USA v. Wilson",
+          "case_type": "Criminal",
+          "originating_district": "C. CA"
+         },
+         {
+          "argument_time": "15 min",
+          "case_num": "25-5201",
+          "case_title": "USA v. Soto",
+          "case_type": "Criminal",
+          "originating_district": "C. CA"
+         },
+         {
+          "argument_time": "15 min",
+          "case_num": "25-3810",
+          "case_title": "USA v. Avenatti",
+          "case_type": "Criminal",
+          "originating_district": "C. CA"
+         },
+         {
+          "argument_time": "10 min",
+          "case_num": "21-70586",
+          "case_title": "Kely Villatoro-Rivas v. Todd Blanche",
+          "case_type": "Immigration",
+          "originating_district": "BIA"
+         }
+        ],
+        "time": "9:30 am"
+       }
+      ]
+     },
+     {
+      "courtroom": "Courtroom 3",
+      "times": [
+       {
+        "cases": [
+         {
+          "argument_time": "15 min",
+          "case_num": "24-1798",
+          "case_title": "Smith v. Matteson",
+          "case_type": "Habeas",
+          "originating_district": "C. CA"
+         },
+         {
+          "argument_time": "10 min",
+          "case_num": "25-5625",
+          "case_title": "Frankel, et al. v. Regents of the University of California, et al.",
+          "case_type": "Civil",
+          "originating_district": "C. CA"
+         },
+         {
+          "argument_time": "10 min",
+          "case_num": "25-7261",
+          "case_title": "USA v. Blandon-Saavedra",
+          "case_type": "Criminal",
+          "originating_district": "C. CA"
+         },
+         {
+          "argument_time": "15 min",
+          "case_num": "25-5326",
+          "case_title": "Krieger, et al. v. Banks, et al.",
+          "case_type": "Civil",
+          "originating_district": "C. CA"
+         },
+         {
+          "argument_time": "10 min",
+          "case_num": "18-73525",
+          "case_title": "Sergio Ochoa-Tellez v. Todd Blanche",
+          "case_type": "Immigration",
+          "originating_district": "BIA"
+         },
+         {
+          "argument_time": "15 min",
+          "case_num": "25-5170",
+          "case_title": "Pape v. Matteson",
+          "case_type": "Habeas",
+          "originating_district": "C. CA"
+         }
+        ],
+        "time": "9:00 am"
+       }
+      ]
+     }
+    ],
+    "hl_code": "PAS",
+    "location_display_name": "Pasadena"
    },
    {
     "courtrooms": [
@@ -4601,6 +4601,20 @@
        {
         "cases": [
          {
+          "argument_time": "10 min",
+          "case_num": "20-71612",
+          "case_title": "Michel Ewa v. Todd Blanche",
+          "case_type": "Immigration",
+          "originating_district": "BIA"
+         },
+         {
+          "argument_time": "10 min",
+          "case_num": "25-6864",
+          "case_title": "Avilez Barbaron, et al. v. Blanche",
+          "case_type": "Immigration",
+          "originating_district": "N. CA"
+         },
+         {
           "argument_time": "15 min",
           "case_num": "24-3918",
           "case_title": "Mgebrov v. Blanche",
@@ -4615,20 +4629,6 @@
           "originating_district": "C. CA"
          },
          {
-          "argument_time": "20 min",
-          "case_num": "25-6172",
-          "case_title": "Palmer, et al. v. Bonta, et al.",
-          "case_type": "Civil",
-          "originating_district": "C. CA"
-         },
-         {
-          "argument_time": "10 min",
-          "case_num": "25-6864",
-          "case_title": "Avilez Barbaron, et al. v. Blanche",
-          "case_type": "Immigration",
-          "originating_district": "N. CA"
-         },
-         {
           "argument_time": "10 min",
           "case_num": "25-5486",
           "case_title": "USA v. Aquino Yadao",
@@ -4636,11 +4636,11 @@
           "originating_district": "C. CA"
          },
          {
-          "argument_time": "10 min",
-          "case_num": "20-71612",
-          "case_title": "Michel Ewa v. Todd Blanche",
-          "case_type": "Immigration",
-          "originating_district": "BIA"
+          "argument_time": "20 min",
+          "case_num": "25-6172",
+          "case_title": "Palmer, et al. v. Bonta, et al.",
+          "case_type": "Civil",
+          "originating_district": "C. CA"
          }
         ],
         "time": "9:00 am"
@@ -4653,9 +4653,23 @@
        {
         "cases": [
          {
+          "argument_time": "15 min",
+          "case_num": "25-6099",
+          "case_title": "Akrabian v. Veripro Solutions, Inc., et al.",
+          "case_type": "Civil",
+          "originating_district": "C. CA"
+         },
+         {
           "argument_time": "10 min",
-          "case_num": "24-6727",
-          "case_title": "Escobar-Marroquin, et al. v. Blanche",
+          "case_num": "26-1316",
+          "case_title": "USA v. Smith",
+          "case_type": "Criminal",
+          "originating_district": "S. CA"
+         },
+         {
+          "argument_time": "10 min",
+          "case_num": "24-569",
+          "case_title": "Chan v. Blanche",
           "case_type": "Immigration",
           "originating_district": "C. CA"
          },
@@ -4668,23 +4682,9 @@
          },
          {
           "argument_time": "10 min",
-          "case_num": "24-569",
-          "case_title": "Chan v. Blanche",
+          "case_num": "24-6727",
+          "case_title": "Escobar-Marroquin, et al. v. Blanche",
           "case_type": "Immigration",
-          "originating_district": "C. CA"
-         },
-         {
-          "argument_time": "10 min",
-          "case_num": "26-1316",
-          "case_title": "USA v. Smith",
-          "case_type": "Criminal",
-          "originating_district": "S. CA"
-         },
-         {
-          "argument_time": "15 min",
-          "case_num": "25-6099",
-          "case_title": "Akrabian v. Veripro Solutions, Inc., et al.",
-          "case_type": "Civil",
           "originating_district": "C. CA"
          },
          {
@@ -4780,116 +4780,6 @@
  {
   "date": "2027-02-03",
   "locations": [
-   {
-    "courtrooms": [
-     {
-      "courtroom": "Courtroom 1",
-      "times": [
-       {
-        "cases": [
-         {
-          "argument_time": "10 min",
-          "case_num": "21-70576",
-          "case_title": "Domingo Avendano-Santos v. Todd Blanche",
-          "case_type": "Immigration",
-          "originating_district": "BIA"
-         },
-         {
-          "argument_time": "10 min",
-          "case_num": "21-70221",
-          "case_title": "Rogelio Santos Gutierrez v. Todd Blanche",
-          "case_type": "Immigration",
-          "originating_district": "BIA"
-         },
-         {
-          "argument_time": "10 min",
-          "case_num": "21-70642",
-          "case_title": "Edvin Silvestre v. Todd Blanche",
-          "case_type": "Immigration",
-          "originating_district": "BIA"
-         },
-         {
-          "argument_time": "10 min",
-          "case_num": "21-70506",
-          "case_title": "Nelson Morales-Esteban v. Todd Blanche",
-          "case_type": "Immigration",
-          "originating_district": "BIA"
-         },
-         {
-          "argument_time": "20 min",
-          "case_num": "25-7495",
-          "case_title": "Immigrant Defenders Law Center, et al. v. United States Department of Homeland Security, et al.",
-          "case_type": "Civil",
-          "originating_district": "C. CA"
-         },
-         {
-          "argument_time": "15 min",
-          "case_num": "25-7268",
-          "case_title": "Estate of Kaushal Niroula, et al. v. Riverside County Sheriff's Department, et al.",
-          "case_type": "Civil",
-          "originating_district": "C. CA"
-         }
-        ],
-        "time": "9:30 am"
-       }
-      ]
-     },
-     {
-      "courtroom": "Courtroom 3",
-      "times": [
-       {
-        "cases": [
-         {
-          "argument_time": "15 min",
-          "case_num": "26-3511",
-          "case_title": "Saldana Rivera v. Mullin, et al.",
-          "case_type": "Habeas",
-          "originating_district": "C. CA"
-         },
-         {
-          "argument_time": "10 min",
-          "case_num": "25-7386",
-          "case_title": "Hernandez Morales v. Blanche",
-          "case_type": "Immigration",
-          "originating_district": "S. CA"
-         },
-         {
-          "argument_time": "15 min",
-          "case_num": "20-70783",
-          "case_title": "Jose  Navarro-Nieves v. Todd Blanche",
-          "case_type": "Immigration",
-          "originating_district": "BIA"
-         },
-         {
-          "argument_time": "10 min",
-          "case_num": "20-71739",
-          "case_title": "Pamela Anariva-Delgado v. Todd Blanche",
-          "case_type": "Immigration",
-          "originating_district": "BIA"
-         },
-         {
-          "argument_time": "10 min",
-          "case_num": "25-6527",
-          "case_title": "Hernandez Morales v. Bondi, et al.",
-          "case_type": "Habeas",
-          "originating_district": "S. CA"
-         },
-         {
-          "argument_time": "15 min",
-          "case_num": "26-1640",
-          "case_title": "Estate of Rocky Romer, et al. v. Stanley, et al.",
-          "case_type": "Civil",
-          "originating_district": "C. CA"
-         }
-        ],
-        "time": "9:00 am"
-       }
-      ]
-     }
-    ],
-    "hl_code": "PAS",
-    "location_display_name": "Pasadena"
-   },
    {
     "courtrooms": [
      {
@@ -5012,6 +4902,116 @@
     ],
     "hl_code": "PO",
     "location_display_name": "Portland"
+   },
+   {
+    "courtrooms": [
+     {
+      "courtroom": "Courtroom 1",
+      "times": [
+       {
+        "cases": [
+         {
+          "argument_time": "10 min",
+          "case_num": "21-70576",
+          "case_title": "Domingo Avendano-Santos v. Todd Blanche",
+          "case_type": "Immigration",
+          "originating_district": "BIA"
+         },
+         {
+          "argument_time": "20 min",
+          "case_num": "25-7495",
+          "case_title": "Immigrant Defenders Law Center, et al. v. United States Department of Homeland Security, et al.",
+          "case_type": "Civil",
+          "originating_district": "C. CA"
+         },
+         {
+          "argument_time": "15 min",
+          "case_num": "25-7268",
+          "case_title": "Estate of Kaushal Niroula, et al. v. Riverside County Sheriff's Department, et al.",
+          "case_type": "Civil",
+          "originating_district": "C. CA"
+         },
+         {
+          "argument_time": "10 min",
+          "case_num": "21-70506",
+          "case_title": "Nelson Morales-Esteban v. Todd Blanche",
+          "case_type": "Immigration",
+          "originating_district": "BIA"
+         },
+         {
+          "argument_time": "10 min",
+          "case_num": "21-70221",
+          "case_title": "Rogelio Santos Gutierrez v. Todd Blanche",
+          "case_type": "Immigration",
+          "originating_district": "BIA"
+         },
+         {
+          "argument_time": "10 min",
+          "case_num": "21-70642",
+          "case_title": "Edvin Silvestre v. Todd Blanche",
+          "case_type": "Immigration",
+          "originating_district": "BIA"
+         }
+        ],
+        "time": "9:30 am"
+       }
+      ]
+     },
+     {
+      "courtroom": "Courtroom 3",
+      "times": [
+       {
+        "cases": [
+         {
+          "argument_time": "10 min",
+          "case_num": "25-6527",
+          "case_title": "Hernandez Morales v. Bondi, et al.",
+          "case_type": "Habeas",
+          "originating_district": "S. CA"
+         },
+         {
+          "argument_time": "10 min",
+          "case_num": "25-7386",
+          "case_title": "Hernandez Morales v. Blanche",
+          "case_type": "Immigration",
+          "originating_district": "S. CA"
+         },
+         {
+          "argument_time": "10 min",
+          "case_num": "20-71739",
+          "case_title": "Pamela Anariva-Delgado v. Todd Blanche",
+          "case_type": "Immigration",
+          "originating_district": "BIA"
+         },
+         {
+          "argument_time": "15 min",
+          "case_num": "26-1640",
+          "case_title": "Estate of Rocky Romer, et al. v. Stanley, et al.",
+          "case_type": "Civil",
+          "originating_district": "C. CA"
+         },
+         {
+          "argument_time": "15 min",
+          "case_num": "26-3511",
+          "case_title": "Saldana Rivera v. Mullin, et al.",
+          "case_type": "Habeas",
+          "originating_district": "C. CA"
+         },
+         {
+          "argument_time": "15 min",
+          "case_num": "20-70783",
+          "case_title": "Jose  Navarro-Nieves v. Todd Blanche",
+          "case_type": "Immigration",
+          "originating_district": "BIA"
+         }
+        ],
+        "time": "9:00 am"
+       }
+      ]
+     }
+    ],
+    "hl_code": "PAS",
+    "location_display_name": "Pasadena"
    }
   ]
  },
@@ -5033,9 +5033,23 @@
           "originating_district": "S. CA"
          },
          {
+          "argument_time": "15 min",
+          "case_num": "25-6971",
+          "case_title": "Pacific Surgical Institute of Pain Management, Inc. v. Kennedy",
+          "case_type": "Civil",
+          "originating_district": "S. CA"
+         },
+         {
           "argument_time": "10 min",
           "case_num": "25-6619",
           "case_title": "Cruz v. City of Hermosa Beach, et al.",
+          "case_type": "Civil",
+          "originating_district": "C. CA"
+         },
+         {
+          "argument_time": "15 min",
+          "case_num": "25-6127",
+          "case_title": "Estate of Miguel Chavez, et al. v. Santa Ana Police Department, et al.",
           "case_type": "Civil",
           "originating_district": "C. CA"
          },
@@ -5052,20 +5066,6 @@
           "case_title": "Phlaum, et al. v. Navy Federal Credit Union, et al.",
           "case_type": "Civil",
           "originating_district": "C. CA"
-         },
-         {
-          "argument_time": "15 min",
-          "case_num": "25-6971",
-          "case_title": "Pacific Surgical Institute of Pain Management, Inc. v. Kennedy",
-          "case_type": "Civil",
-          "originating_district": "S. CA"
-         },
-         {
-          "argument_time": "15 min",
-          "case_num": "25-6934",
-          "case_title": "Young America's Foundation, et al. v. Block, et al.",
-          "case_type": "Civil",
-          "originating_district": "C. CA"
          }
         ],
         "time": "9:30 am"
@@ -5077,6 +5077,13 @@
       "times": [
        {
         "cases": [
+         {
+          "argument_time": "15 min",
+          "case_num": "25-2218",
+          "case_title": "USA v. Hoffman",
+          "case_type": "Criminal",
+          "originating_district": "S. CA"
+         },
          {
           "argument_time": "10 min",
           "case_num": "25-7188",
@@ -5092,13 +5099,6 @@
           "originating_district": "C. CA"
          },
          {
-          "argument_time": "10 min",
-          "case_num": "20-73485",
-          "case_title": "Octavio Romero Martinez v. Todd Blanche",
-          "case_type": "Immigration",
-          "originating_district": "BIA"
-         },
-         {
           "argument_time": "15 min",
           "case_num": "25-2917",
           "case_title": "Ramos-Quirarte v. State of Nevada, et al.",
@@ -5107,17 +5107,17 @@
          },
          {
           "argument_time": "15 min",
-          "case_num": "25-2218",
-          "case_title": "USA v. Hoffman",
-          "case_type": "Criminal",
-          "originating_district": "S. CA"
-         },
-         {
-          "argument_time": "15 min",
           "case_num": "25-2712",
           "case_title": "Madrigal v. Ferguson Enterprises, LLC, et al.",
           "case_type": "Civil",
           "originating_district": "C. CA"
+         },
+         {
+          "argument_time": "10 min",
+          "case_num": "20-73485",
+          "case_title": "Octavio Romero Martinez v. Todd Blanche",
+          "case_type": "Immigration",
+          "originating_district": "BIA"
          }
         ],
         "time": "9:00 am"
@@ -5272,10 +5272,10 @@
          },
          {
           "argument_time": "10 min",
-          "case_num": "26-825",
-          "case_title": "Palacios-Montenegro v. Blanche",
+          "case_num": "26-710",
+          "case_title": "Tercero Briones v. Blanche",
           "case_type": "Immigration",
-          "originating_district": "C. CA"
+          "originating_district": "S. CA"
          },
          {
           "argument_time": "15 min",
@@ -5286,10 +5286,10 @@
          },
          {
           "argument_time": "10 min",
-          "case_num": "26-710",
-          "case_title": "Tercero Briones v. Blanche",
+          "case_num": "26-825",
+          "case_title": "Palacios-Montenegro v. Blanche",
           "case_type": "Immigration",
-          "originating_district": "S. CA"
+          "originating_district": "C. CA"
          },
          {
           "argument_time": "20 min",
@@ -5317,6 +5317,20 @@
         "cases": [
          {
           "argument_time": "15 min",
+          "case_num": "25-6159",
+          "case_title": "Gibson, et al. v. Advanced Bionics, LLC",
+          "case_type": "Civil",
+          "originating_district": "C. CA"
+         },
+         {
+          "argument_time": "10 min",
+          "case_num": "24-4598",
+          "case_title": "Villa-Henao, et al. v. Blanche",
+          "case_type": "Immigration",
+          "originating_district": "S. CA"
+         },
+         {
+          "argument_time": "15 min",
           "case_num": "25-6289",
           "case_title": "Elden v. Nirvana, LLC, et al.",
           "case_type": "Civil",
@@ -5330,13 +5344,6 @@
           "originating_district": "C. CA"
          },
          {
-          "argument_time": "10 min",
-          "case_num": "24-1826",
-          "case_title": "Velasco-Iraheta, et al. v. Blanche",
-          "case_type": "Immigration",
-          "originating_district": "C. CA"
-         },
-         {
           "argument_time": "15 min",
           "case_num": "25-6758",
           "case_title": "Nautilus Insurance Company v. Dreamworks Construction, Inc., et al.",
@@ -5345,16 +5352,9 @@
          },
          {
           "argument_time": "10 min",
-          "case_num": "24-4598",
-          "case_title": "Villa-Henao, et al. v. Blanche",
+          "case_num": "24-1826",
+          "case_title": "Velasco-Iraheta, et al. v. Blanche",
           "case_type": "Immigration",
-          "originating_district": "S. CA"
-         },
-         {
-          "argument_time": "15 min",
-          "case_num": "25-6159",
-          "case_title": "Gibson, et al. v. Advanced Bionics, LLC",
-          "case_type": "Civil",
           "originating_district": "C. CA"
          }
         ],
@@ -5504,6 +5504,116 @@
    {
     "courtrooms": [
      {
+      "courtroom": "Courtroom 1",
+      "times": [
+       {
+        "cases": [
+         {
+          "argument_time": "15 min",
+          "case_num": "25-5223",
+          "case_title": "James River Insurance Company v. Surefire, LLC",
+          "case_type": "Civil",
+          "originating_district": "C. CA"
+         },
+         {
+          "argument_time": "15 min",
+          "case_num": "25-682",
+          "case_title": "P T Multimedia Services, Ltd. v. Rethink Financial Inc., et al.",
+          "case_type": "Civil",
+          "originating_district": "C. CA"
+         },
+         {
+          "argument_time": "10 min",
+          "case_num": "20-73461",
+          "case_title": "Lisseth Chavez-Berrios v. Todd Blanche",
+          "case_type": "Immigration",
+          "originating_district": "BIA"
+         },
+         {
+          "argument_time": "10 min",
+          "case_num": "21-70376",
+          "case_title": "Yesenia Sarceno Gonzalez v. Todd Blanche",
+          "case_type": "Immigration",
+          "originating_district": "BIA"
+         },
+         {
+          "argument_time": "Subm.",
+          "case_num": "20-73391",
+          "case_title": "Erika Solis-Jeronimo v. Todd Blanche",
+          "case_type": "Immigration",
+          "originating_district": "BIA"
+         },
+         {
+          "argument_time": "15 min",
+          "case_num": "25-3284",
+          "case_title": "USA v. Mirabal",
+          "case_type": "Criminal",
+          "originating_district": "C. CA"
+         }
+        ],
+        "time": "9:30 am"
+       }
+      ]
+     },
+     {
+      "courtroom": "Courtroom 3",
+      "times": [
+       {
+        "cases": [
+         {
+          "argument_time": "15 min",
+          "case_num": "25-5378",
+          "case_title": "Padilla v. City of Redondo Beach, et al.",
+          "case_type": "Civil",
+          "originating_district": "C. CA"
+         },
+         {
+          "argument_time": "15 min",
+          "case_num": "25-5836",
+          "case_title": "Asherson Klein and Darbinian, et al. v. JPMorgan Chase Bank, N.A., et al.",
+          "case_type": "Civil",
+          "originating_district": "C. CA"
+         },
+         {
+          "argument_time": "10 min",
+          "case_num": "25-6021",
+          "case_title": "Melander v. Bisignano",
+          "case_type": "Social Security",
+          "originating_district": "C. CA"
+         },
+         {
+          "argument_time": "15 min",
+          "case_num": "25-5868",
+          "case_title": "Edwards v. TikTok, Inc.",
+          "case_type": "Civil",
+          "originating_district": "C. CA"
+         },
+         {
+          "argument_time": "10 min",
+          "case_num": "25-6426",
+          "case_title": "Luminosity Pictures, LLC v. Migunova-Dali, et al.",
+          "case_type": "Civil",
+          "originating_district": "C. CA"
+         },
+         {
+          "argument_time": "10 min",
+          "case_num": "25-6394",
+          "case_title": "Med-Legal Associates, Inc. v. Bruce E. Fishman, M.D., FICS, Inc., et al.",
+          "case_type": "Civil",
+          "originating_district": "C. CA"
+         }
+        ],
+        "time": "9:00 am"
+       }
+      ]
+     }
+    ],
+    "hl_code": "PAS",
+    "location_display_name": "Pasadena"
+   },
+   {
+    "courtrooms": [
+     {
       "courtroom": "7th Floor Courtroom 2",
       "times": [
        {
@@ -5586,116 +5696,6 @@
     ],
     "hl_code": "SE",
     "location_display_name": "Seattle"
-   },
-   {
-    "courtrooms": [
-     {
-      "courtroom": "Courtroom 1",
-      "times": [
-       {
-        "cases": [
-         {
-          "argument_time": "15 min",
-          "case_num": "25-682",
-          "case_title": "P T Multimedia Services, Ltd. v. Rethink Financial Inc., et al.",
-          "case_type": "Civil",
-          "originating_district": "C. CA"
-         },
-         {
-          "argument_time": "Subm.",
-          "case_num": "20-73391",
-          "case_title": "Erika Solis-Jeronimo v. Todd Blanche",
-          "case_type": "Immigration",
-          "originating_district": "BIA"
-         },
-         {
-          "argument_time": "15 min",
-          "case_num": "25-5223",
-          "case_title": "James River Insurance Company v. Surefire, LLC",
-          "case_type": "Civil",
-          "originating_district": "C. CA"
-         },
-         {
-          "argument_time": "10 min",
-          "case_num": "21-70376",
-          "case_title": "Yesenia Sarceno Gonzalez v. Todd Blanche",
-          "case_type": "Immigration",
-          "originating_district": "BIA"
-         },
-         {
-          "argument_time": "15 min",
-          "case_num": "25-3284",
-          "case_title": "USA v. Mirabal",
-          "case_type": "Criminal",
-          "originating_district": "C. CA"
-         },
-         {
-          "argument_time": "10 min",
-          "case_num": "20-73461",
-          "case_title": "Lisseth Chavez-Berrios v. Todd Blanche",
-          "case_type": "Immigration",
-          "originating_district": "BIA"
-         }
-        ],
-        "time": "9:30 am"
-       }
-      ]
-     },
-     {
-      "courtroom": "Courtroom 3",
-      "times": [
-       {
-        "cases": [
-         {
-          "argument_time": "15 min",
-          "case_num": "25-5868",
-          "case_title": "Edwards v. TikTok, Inc.",
-          "case_type": "Civil",
-          "originating_district": "C. CA"
-         },
-         {
-          "argument_time": "15 min",
-          "case_num": "25-5836",
-          "case_title": "Asherson Klein and Darbinian, et al. v. JPMorgan Chase Bank, N.A., et al.",
-          "case_type": "Civil",
-          "originating_district": "C. CA"
-         },
-         {
-          "argument_time": "10 min",
-          "case_num": "25-6021",
-          "case_title": "Melander v. Bisignano",
-          "case_type": "Social Security",
-          "originating_district": "C. CA"
-         },
-         {
-          "argument_time": "10 min",
-          "case_num": "25-6394",
-          "case_title": "Med-Legal Associates, Inc. v. Bruce E. Fishman, M.D., FICS, Inc., et al.",
-          "case_type": "Civil",
-          "originating_district": "C. CA"
-         },
-         {
-          "argument_time": "10 min",
-          "case_num": "25-6426",
-          "case_title": "Luminosity Pictures, LLC v. Migunova-Dali, et al.",
-          "case_type": "Civil",
-          "originating_district": "C. CA"
-         },
-         {
-          "argument_time": "15 min",
-          "case_num": "25-5378",
-          "case_title": "Padilla v. City of Redondo Beach, et al.",
-          "case_type": "Civil",
-          "originating_district": "C. CA"
-         }
-        ],
-        "time": "9:00 am"
-       }
-      ]
-     }
-    ],
-    "hl_code": "PAS",
-    "location_display_name": "Pasadena"
    },
    {
     "courtrooms": [
@@ -5951,8 +5951,8 @@
         "cases": [
          {
           "argument_time": "10 min",
-          "case_num": "18-72526",
-          "case_title": "Edgard Rivas-Mendoza v. Todd Blanche",
+          "case_num": "20-72951",
+          "case_title": "Jose Barahona-Diaz v. Todd Blanche",
           "case_type": "Immigration",
           "originating_district": "BIA"
          },
@@ -5961,6 +5961,27 @@
           "case_num": "25-2408",
           "case_title": "Biden v. Ziegler, et al.",
           "case_type": "Civil",
+          "originating_district": "C. CA"
+         },
+         {
+          "argument_time": "10 min",
+          "case_num": "25-73",
+          "case_title": "Nersisyan, et al. v. Blanche",
+          "case_type": "Immigration",
+          "originating_district": "C. CA"
+         },
+         {
+          "argument_time": "10 min",
+          "case_num": "18-72526",
+          "case_title": "Edgard Rivas-Mendoza v. Todd Blanche",
+          "case_type": "Immigration",
+          "originating_district": "BIA"
+         },
+         {
+          "argument_time": "10 min",
+          "case_num": "25-8157",
+          "case_title": "Medeiros v. Blanche",
+          "case_type": "Immigration",
           "originating_district": "C. CA"
          },
          {
@@ -5985,29 +6006,8 @@
           "originating_district": "C. CA"
          },
          {
-          "argument_time": "10 min",
-          "case_num": "25-8157",
-          "case_title": "Medeiros v. Blanche",
-          "case_type": "Immigration",
-          "originating_district": "C. CA"
-         },
-         {
           "argument_time": "15 min",
           "case_num": "25-5488",
-          "case_title": "USA v. Villar",
-          "case_type": "Criminal",
-          "originating_district": "C. CA"
-         },
-         {
-          "argument_time": "10 min",
-          "case_num": "25-73",
-          "case_title": "Nersisyan, et al. v. Blanche",
-          "case_type": "Immigration",
-          "originating_district": "C. CA"
-         },
-         {
-          "argument_time": "15 min",
-          "case_num": "25-5375",
           "case_title": "USA v. Villar",
           "case_type": "Criminal",
           "originating_district": "C. CA"
@@ -6020,11 +6020,11 @@
           "originating_district": "C. CA"
          },
          {
-          "argument_time": "10 min",
-          "case_num": "20-72951",
-          "case_title": "Jose Barahona-Diaz v. Todd Blanche",
-          "case_type": "Immigration",
-          "originating_district": "BIA"
+          "argument_time": "15 min",
+          "case_num": "25-5375",
+          "case_title": "USA v. Villar",
+          "case_type": "Criminal",
+          "originating_district": "C. CA"
          }
         ],
         "time": "9:00 am"
@@ -6038,10 +6038,24 @@
         "cases": [
          {
           "argument_time": "10 min",
+          "case_num": "21-70608",
+          "case_title": "Leslie Flores-Funez v. Todd Blanche",
+          "case_type": "Immigration",
+          "originating_district": "BIA"
+         },
+         {
+          "argument_time": "10 min",
           "case_num": "21-70934",
           "case_title": "Jose Puente-Moreno v. Todd Blanche",
           "case_type": "Immigration",
           "originating_district": "BIA"
+         },
+         {
+          "argument_time": "15 min",
+          "case_num": "26-575",
+          "case_title": "USA v. Wallin",
+          "case_type": "Criminal",
+          "originating_district": "C. CA"
          },
          {
           "argument_time": "15 min",
@@ -6051,11 +6065,11 @@
           "originating_district": "C. CA"
          },
          {
-          "argument_time": "10 min",
-          "case_num": "21-70608",
-          "case_title": "Leslie Flores-Funez v. Todd Blanche",
-          "case_type": "Immigration",
-          "originating_district": "BIA"
+          "argument_time": "15 min",
+          "case_num": "25-982",
+          "case_title": "USA v. Sui",
+          "case_type": "Criminal",
+          "originating_district": "C. CA"
          },
          {
           "argument_time": "15 min",
@@ -6069,20 +6083,6 @@
           "case_num": "21-302",
           "case_title": "Singh v. Blanche",
           "case_type": "Immigration",
-          "originating_district": "C. CA"
-         },
-         {
-          "argument_time": "15 min",
-          "case_num": "26-575",
-          "case_title": "USA v. Wallin",
-          "case_type": "Criminal",
-          "originating_district": "C. CA"
-         },
-         {
-          "argument_time": "15 min",
-          "case_num": "25-982",
-          "case_title": "USA v. Sui",
-          "case_type": "Criminal",
           "originating_district": "C. CA"
          }
         ],
@@ -6289,8 +6289,29 @@
        {
         "cases": [
          {
+          "argument_time": "10 min",
+          "case_num": "21-70657",
+          "case_title": "Gabriela Castillo-Nuila v. Todd Blanche",
+          "case_type": "Immigration",
+          "originating_district": "BIA"
+         },
+         {
           "argument_time": "20 min",
           "case_num": "25-4038",
+          "case_title": "Gutierrez v. Graphic Packaging International, LLC, et al.",
+          "case_type": "Civil",
+          "originating_district": "C. CA"
+         },
+         {
+          "argument_time": "10 min",
+          "case_num": "25-5613",
+          "case_title": "Berdiugin v. Blanche",
+          "case_type": "Immigration",
+          "originating_district": "S. CA"
+         },
+         {
+          "argument_time": "20 min",
+          "case_num": "25-7984",
           "case_title": "Gutierrez v. Graphic Packaging International, LLC, et al.",
           "case_type": "Civil",
           "originating_district": "C. CA"
@@ -6304,38 +6325,17 @@
          },
          {
           "argument_time": "10 min",
-          "case_num": "24-2827",
-          "case_title": "Owour v. Blanche",
-          "case_type": "Immigration",
-          "originating_district": "C. CA"
-         },
-         {
-          "argument_time": "20 min",
-          "case_num": "25-7984",
-          "case_title": "Gutierrez v. Graphic Packaging International, LLC, et al.",
-          "case_type": "Civil",
-          "originating_district": "C. CA"
-         },
-         {
-          "argument_time": "10 min",
-          "case_num": "25-5613",
-          "case_title": "Berdiugin v. Blanche",
-          "case_type": "Immigration",
-          "originating_district": "S. CA"
-         },
-         {
-          "argument_time": "10 min",
-          "case_num": "21-70657",
-          "case_title": "Gabriela Castillo-Nuila v. Todd Blanche",
-          "case_type": "Immigration",
-          "originating_district": "BIA"
-         },
-         {
-          "argument_time": "10 min",
           "case_num": "20-73536",
           "case_title": "Rocio Lopez Rivera v. Todd Blanche",
           "case_type": "Immigration",
           "originating_district": "BIA"
+         },
+         {
+          "argument_time": "10 min",
+          "case_num": "24-2827",
+          "case_title": "Owour v. Blanche",
+          "case_type": "Immigration",
+          "originating_district": "C. CA"
          }
         ],
         "time": "9:00 am"
@@ -6348,25 +6348,11 @@
        {
         "cases": [
          {
-          "argument_time": "10 min",
-          "case_num": "23-2486",
-          "case_title": "Cisneros-Corrales v. Blanche",
-          "case_type": "Immigration",
-          "originating_district": "C. CA"
-         },
-         {
           "argument_time": "15 min",
           "case_num": "25-5971",
           "case_title": "Abascal v. County of Los Angeles, et al.",
           "case_type": "Civil",
           "originating_district": "C. CA"
-         },
-         {
-          "argument_time": "10 min",
-          "case_num": "25-6517",
-          "case_title": "Fain v. Bisignano",
-          "case_type": "Social Security",
-          "originating_district": "S. CA"
          },
          {
           "argument_time": "15 min",
@@ -6384,9 +6370,23 @@
          },
          {
           "argument_time": "10 min",
+          "case_num": "23-2486",
+          "case_title": "Cisneros-Corrales v. Blanche",
+          "case_type": "Immigration",
+          "originating_district": "C. CA"
+         },
+         {
+          "argument_time": "10 min",
           "case_num": "24-6369",
           "case_title": "Juarez, et al. v. Blanche",
           "case_type": "Immigration",
+          "originating_district": "S. CA"
+         },
+         {
+          "argument_time": "10 min",
+          "case_num": "25-6517",
+          "case_title": "Fain v. Bisignano",
+          "case_type": "Social Security",
           "originating_district": "S. CA"
          }
         ],
@@ -6618,66 +6618,28 @@
    {
     "courtrooms": [
      {
-      "courtroom": "Courtroom 3",
-      "times": [
-       {
-        "cases": [
-         {
-          "argument_time": "15 min",
-          "case_num": "25-5235",
-          "case_title": "Ross, et al. v. County of San Diego, et al.",
-          "case_type": "Civil",
-          "originating_district": "S. CA"
-         },
-         {
-          "argument_time": "15 min",
-          "case_num": "26-602",
-          "case_title": "Rivera v. Jenkins, II",
-          "case_type": "Habeas",
-          "originating_district": "C. CA"
-         },
-         {
-          "argument_time": "15 min",
-          "case_num": "25-4725",
-          "case_title": "Pham, et al. v. Scott",
-          "case_type": "Civil",
-          "originating_district": "S. CA"
-         },
-         {
-          "argument_time": "10 min",
-          "case_num": "24-6937",
-          "case_title": "USA v. Horton",
-          "case_type": "Criminal",
-          "originating_district": "C. CA"
-         },
-         {
-          "argument_time": "10 min",
-          "case_num": "25-6865",
-          "case_title": "Solano-Quintanilla v. Blanche",
-          "case_type": "Immigration",
-          "originating_district": "C. CA"
-         },
-         {
-          "argument_time": "10 min",
-          "case_num": "21-70210",
-          "case_title": "Maria Quinteros De Rodriguez v. Todd Blanche",
-          "case_type": "Immigration",
-          "originating_district": "BIA"
-         }
-        ],
-        "time": "9:00 am"
-       }
-      ]
-     },
-     {
       "courtroom": "Courtroom 1",
       "times": [
        {
         "cases": [
          {
           "argument_time": "10 min",
-          "case_num": "24-3032",
-          "case_title": "Simeon Hernandez v. Blanche",
+          "case_num": "26-766",
+          "case_title": "Magana Adame, et al. v. Blanche",
+          "case_type": "Immigration",
+          "originating_district": "C. CA"
+         },
+         {
+          "argument_time": "10 min",
+          "case_num": "26-2947",
+          "case_title": "Jaspe-Franco, et al. v. Blanche",
+          "case_type": "Immigration",
+          "originating_district": "C. CA"
+         },
+         {
+          "argument_time": "10 min",
+          "case_num": "25-6893",
+          "case_title": "Barrios-Plaza v. Blanche",
           "case_type": "Immigration",
           "originating_district": "C. CA"
          },
@@ -6697,15 +6659,8 @@
          },
          {
           "argument_time": "10 min",
-          "case_num": "26-2947",
-          "case_title": "Jaspe-Franco, et al. v. Blanche",
-          "case_type": "Immigration",
-          "originating_district": "C. CA"
-         },
-         {
-          "argument_time": "10 min",
-          "case_num": "26-766",
-          "case_title": "Magana Adame, et al. v. Blanche",
+          "case_num": "24-2332",
+          "case_title": "Perez-Garcia v. Blanche",
           "case_type": "Immigration",
           "originating_district": "C. CA"
          },
@@ -6718,20 +6673,65 @@
          },
          {
           "argument_time": "10 min",
-          "case_num": "25-6893",
-          "case_title": "Barrios-Plaza v. Blanche",
-          "case_type": "Immigration",
-          "originating_district": "C. CA"
-         },
-         {
-          "argument_time": "10 min",
-          "case_num": "24-2332",
-          "case_title": "Perez-Garcia v. Blanche",
+          "case_num": "24-3032",
+          "case_title": "Simeon Hernandez v. Blanche",
           "case_type": "Immigration",
           "originating_district": "C. CA"
          }
         ],
         "time": "9:30 am"
+       }
+      ]
+     },
+     {
+      "courtroom": "Courtroom 3",
+      "times": [
+       {
+        "cases": [
+         {
+          "argument_time": "15 min",
+          "case_num": "25-5235",
+          "case_title": "Ross, et al. v. County of San Diego, et al.",
+          "case_type": "Civil",
+          "originating_district": "S. CA"
+         },
+         {
+          "argument_time": "15 min",
+          "case_num": "26-602",
+          "case_title": "Rivera v. Jenkins, II",
+          "case_type": "Habeas",
+          "originating_district": "C. CA"
+         },
+         {
+          "argument_time": "10 min",
+          "case_num": "25-6865",
+          "case_title": "Solano-Quintanilla v. Blanche",
+          "case_type": "Immigration",
+          "originating_district": "C. CA"
+         },
+         {
+          "argument_time": "15 min",
+          "case_num": "25-4725",
+          "case_title": "Pham, et al. v. Scott",
+          "case_type": "Civil",
+          "originating_district": "S. CA"
+         },
+         {
+          "argument_time": "10 min",
+          "case_num": "21-70210",
+          "case_title": "Maria Quinteros De Rodriguez v. Todd Blanche",
+          "case_type": "Immigration",
+          "originating_district": "BIA"
+         },
+         {
+          "argument_time": "10 min",
+          "case_num": "24-6937",
+          "case_title": "USA v. Horton",
+          "case_type": "Criminal",
+          "originating_district": "C. CA"
+         }
+        ],
+        "time": "9:00 am"
        }
       ]
      }
@@ -7040,41 +7040,6 @@
         "cases": [
          {
           "argument_time": "10 min",
-          "case_num": "20-73048",
-          "case_title": "Pascual Lucas v. Todd Blanche",
-          "case_type": "Immigration",
-          "originating_district": "BIA"
-         },
-         {
-          "argument_time": "10 min",
-          "case_num": "24-5613",
-          "case_title": "Castro v. Blanche",
-          "case_type": "Immigration",
-          "originating_district": "C. CA"
-         },
-         {
-          "argument_time": "10 min",
-          "case_num": "24-4508",
-          "case_title": "Kocharyan, et al. v. Blanche",
-          "case_type": "Immigration",
-          "originating_district": "C. CA"
-         },
-         {
-          "argument_time": "10 min",
-          "case_num": "24-5331",
-          "case_title": "Guox Calel, et al. v. Blanche",
-          "case_type": "Immigration",
-          "originating_district": "C. CA"
-         },
-         {
-          "argument_time": "10 min",
-          "case_num": "24-4979",
-          "case_title": "Gutierrez-Rueda v. Blanche",
-          "case_type": "Immigration",
-          "originating_district": "C. CA"
-         },
-         {
-          "argument_time": "10 min",
           "case_num": "21-1220",
           "case_title": "Rivas-Vasquez v. Blanche",
           "case_type": "Immigration",
@@ -7089,8 +7054,43 @@
          },
          {
           "argument_time": "10 min",
+          "case_num": "24-4979",
+          "case_title": "Gutierrez-Rueda v. Blanche",
+          "case_type": "Immigration",
+          "originating_district": "C. CA"
+         },
+         {
+          "argument_time": "10 min",
           "case_num": "25-3398",
           "case_title": "Lopez-Argueta, et al. v. Blanche",
+          "case_type": "Immigration",
+          "originating_district": "C. CA"
+         },
+         {
+          "argument_time": "10 min",
+          "case_num": "24-4508",
+          "case_title": "Kocharyan, et al. v. Blanche",
+          "case_type": "Immigration",
+          "originating_district": "C. CA"
+         },
+         {
+          "argument_time": "10 min",
+          "case_num": "24-5613",
+          "case_title": "Castro v. Blanche",
+          "case_type": "Immigration",
+          "originating_district": "C. CA"
+         },
+         {
+          "argument_time": "10 min",
+          "case_num": "20-73048",
+          "case_title": "Pascual Lucas v. Todd Blanche",
+          "case_type": "Immigration",
+          "originating_district": "BIA"
+         },
+         {
+          "argument_time": "10 min",
+          "case_num": "24-5331",
+          "case_title": "Guox Calel, et al. v. Blanche",
           "case_type": "Immigration",
           "originating_district": "C. CA"
          }
@@ -7105,27 +7105,6 @@
        {
         "cases": [
          {
-          "argument_time": "15 min",
-          "case_num": "25-5165",
-          "case_title": "Hereford, et al. v. City of Hemet, et al.",
-          "case_type": "Civil",
-          "originating_district": "C. CA"
-         },
-         {
-          "argument_time": "20 min",
-          "case_num": "25-6042",
-          "case_title": "Innovative Health, LLC v. Biosense Webster, Inc.",
-          "case_type": "Civil",
-          "originating_district": "C. CA"
-         },
-         {
-          "argument_time": "10 min",
-          "case_num": "26-3540",
-          "case_title": "USA v. Kazerouni",
-          "case_type": "Habeas",
-          "originating_district": "C. CA"
-         },
-         {
           "argument_time": "10 min",
           "case_num": "26-771",
           "case_title": "Rico Satoba, et al. v. Blanche",
@@ -7138,6 +7117,27 @@
           "case_title": "Hoyos Amado v. Blanche",
           "case_type": "Immigration",
           "originating_district": "S. CA"
+         },
+         {
+          "argument_time": "20 min",
+          "case_num": "25-6042",
+          "case_title": "Innovative Health, LLC v. Biosense Webster, Inc.",
+          "case_type": "Civil",
+          "originating_district": "C. CA"
+         },
+         {
+          "argument_time": "15 min",
+          "case_num": "25-5165",
+          "case_title": "Hereford, et al. v. City of Hemet, et al.",
+          "case_type": "Civil",
+          "originating_district": "C. CA"
+         },
+         {
+          "argument_time": "10 min",
+          "case_num": "26-3540",
+          "case_title": "USA v. Kazerouni",
+          "case_type": "Habeas",
+          "originating_district": "C. CA"
          },
          {
           "argument_time": "10 min",

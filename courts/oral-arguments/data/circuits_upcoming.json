@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T15:08:49+00:00",
+ "generated_at": "2026-12-03T21:03:31+00:00",
  "courts": [
   "ca1",
   "ca4",
@@ -25823,6 +25823,29 @@
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
   {
+   "id": "ca9-25-6127-2027-02-04",
+   "court": "ca9",
+   "docket": "25-6127",
+   "title": "Estate of Miguel Chavez, et al. v. Santa Ana Police Department, et al.",
+   "date": "2027-02-04",
+   "time_local": "09:30",
+   "tz": "America/Los_Angeles",
+   "location": "Pasadena",
+   "room": "Courtroom 1",
+   "origin": "Civil · C. CA",
+   "issue": null,
+   "notes": [
+    "15 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-02-04&loc=PAS",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
    "id": "ca9-25-6619-2027-02-04",
    "court": "ca9",
    "docket": "25-6619",
@@ -25836,29 +25859,6 @@
    "issue": null,
    "notes": [
     "10 min per side"
-   ],
-   "panel": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-02-04&loc=PAS",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
-   },
-   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
-  },
-  {
-   "id": "ca9-25-6934-2027-02-04",
-   "court": "ca9",
-   "docket": "25-6934",
-   "title": "Young America's Foundation, et al. v. Block, et al.",
-   "date": "2027-02-04",
-   "time_local": "09:30",
-   "tz": "America/Los_Angeles",
-   "location": "Pasadena",
-   "room": "Courtroom 1",
-   "origin": "Civil · C. CA",
-   "issue": null,
-   "notes": [
-    "15 min per side"
    ],
    "panel": null,
    "no_argument": false,
