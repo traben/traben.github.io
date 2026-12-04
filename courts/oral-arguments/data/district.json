@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T15:10:09+00:00",
+ "generated_at": "2026-12-04T10:41:50+00:00",
  "cases": [
   {
    "id": "dcd-26-cv-477",
@@ -85,6 +85,18 @@
    ],
    "recent": [
     {
+     "date": "2026-12-03",
+     "entry": 179,
+     "text": "AMICUS BRIEF by DISTRICT OF COLUMBIA. (Van Zile, Caroline) (Entered: 12/03/2026)",
+     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289401/gov.uscourts.dcd.289401.179.0.pdf"
+    },
+    {
+     "date": "2026-12-03",
+     "entry": null,
+     "text": "MINUTE ORDER granting 178 Motion for Leave to File Amicus Brief. The Court encourages the parties to find opportunities for young lawyers to present oral argument. If a young lawyer argues, amicus curiae District of Columbia will be given 10 minutes of argument time at the preliminary injunction hearing on December 8, 2026. Signed by Judge Ana C. Reyes on 12/3/2026. (lcacr3)",
+     "doc": null
+    },
+    {
      "date": "2026-12-02",
      "entry": 178,
      "text": "MOTION for Leave to File Amicus Brief by DISTRICT OF COLUMBIA. (Attachments: # 1 Amicus Brief, # 2 Text of Proposed Order)(Van Zile, Caroline) (Entered: 12/02/2026)",
@@ -122,27 +134,15 @@
     },
     {
      "date": "2026-11-20",
-     "entry": null,
-     "text": "MINUTE ORDER. Upon consideration of the 171 Joint Status Report, the Court ORDERS Defendants to submit a brief on whether an ethics investigation, including one conducted by a Special Master, is necessary in this case on or before 5:00 p.m. on December 10, 2026. Plaintiffs must inform the Court in a status report whether they intend to file a response to Defendants' brief by no later than 5:00 p.m. on December 12, 2026. Should Plaintiffs wish to file a response, that response is due by 5:00 p.m. on December 23, 2026. Signed by Judge Ana C. Reyes on 11/20/2026. (lcacr3)",
-     "doc": null
-    },
-    {
-     "date": "2026-11-20",
-     "entry": null,
-     "text": "MINUTE ORDER granting 172 Second Motion for Extension of Time. Good cause exists to grant the requested extension. The Court ORDERS that Plaintiffs shall respond to Defendants' 175 Motion for Summary Judgment on or before December 21, 2026. Signed by Judge Ana C. Reyes on 11/20/2026. (lcacr3)",
-     "doc": null
-    },
-    {
-     "date": "2026-11-20",
      "entry": 174,
      "text": "NOTICE by JESSICA BOWRON, DOUG BURGUM, DEPARTMENT OF INTERIOR, NATIONAL PARK SERVICE (Attachments: # 1 Declaration of Dr. Kevin Griess)(Robertson, Michael) (Entered: 11/20/2026)",
      "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289401/gov.uscourts.dcd.289401.174.0.pdf"
     },
     {
      "date": "2026-11-20",
-     "entry": 173,
-     "text": "Memorandum in opposition to re 166 MOTION for Discovery filed by JESSICA BOWRON, DOUG BURGUM, DEPARTMENT OF INTERIOR, NATIONAL PARK SERVICE. (Robertson, Michael) (Entered: 11/20/2026)",
-     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289401/gov.uscourts.dcd.289401.173.0.pdf"
+     "entry": null,
+     "text": "MINUTE ORDER. Upon consideration of the 171 Joint Status Report, the Court ORDERS Defendants to submit a brief on whether an ethics investigation, including one conducted by a Special Master, is necessary in this case on or before 5:00 p.m. on December 10, 2026. Plaintiffs must inform the Court in a status report whether they intend to file a response to Defendants' brief by no later than 5:00 p.m. on December 12, 2026. Should Plaintiffs wish to file a response, that response is due by 5:00 p.m. on December 23, 2026. Signed by Judge Ana C. Reyes on 11/20/2026. (lcacr3)",
+     "doc": null
     }
    ],
    "brief": {
@@ -303,7 +303,7 @@
     "through": "2026-10-30",
     "author": "Claude (AI)"
    },
-   "updated": "2026-12-03"
+   "updated": "2026-12-04"
   },
   {
    "id": "ilnd-25-cr-693",
@@ -699,7 +699,68 @@
    "listen": null,
    "hearings": [],
    "deadlines": [],
-   "recent": [],
+   "recent": [
+    {
+     "date": "2026-10-26",
+     "entry": null,
+     "text": "MINUTE ORDER: The Court ORDERS that former Amicus's 269 Motion for Leave to File is DENIED. The matter is currently in the Court of Appeals. So ORDERED by Chief Judge James E. Boasberg on 10/26/2026. (lcjeb1)",
+     "doc": null
+    },
+    {
+     "date": "2026-10-20",
+     "entry": null,
+     "text": "MINUTE ORDER: The Court ORDERS that proposed Amicus's 268 Motion for Leave to File is DENIED. There is currently no proceeding before this Court given the pending appeals. So ORDERED by Chief Judge James E. Boasberg on 10/20/2026. (lcjeb1)",
+     "doc": null
+    },
+    {
+     "date": "2026-10-15",
+     "entry": 269,
+     "text": "REQUEST FOR LEAVE TO FILE REVIEW. The attached document requires leave to file: Motion to Supplement - MEGHAN KELLY. Reason(s): Filer terminated from the case on 01/16/2026. (Attachments: # 1 Exhibit 1A) (zjm) (Entered: 10/22/2026)",
+     "doc": null
+    },
+    {
+     "date": "2026-10-14",
+     "entry": 268,
+     "text": "REQUEST FOR LEAVE TO FILE REVIEW. The attached document requires leave to file: Motion to Supplement - MEGHAN KELLY. Reason(s): Filer terminated from the case on 01/16/2026. (Attachments: # 1 Exhibit 1A, # 2 Exhibit 1B, # 3 Exhibit 2, # 4 Exhibit 3A, # 5 Exhibit 3B, # 6 Exhibit 4, # 7 Exhibit 5, # 8 Exhibit 6, # 9 Exhibit 7, # 10 Exhibit 8, # 11 Exhibit 9, # 12 Exhibit 10, # 13 Exhibit 11, # 14 Exhibit 12, # 15 Exhibit 13, # 16 Exhibit 14, # 17 Exhibit 15, # 18 Exhibit 16, # 19 Exhibit 17) (zjm) (Entered: 10/16/2026)",
+     "doc": null
+    },
+    {
+     "date": "2026-10-08",
+     "entry": 267,
+     "text": "NOTICE OF WITHDRAWAL OF APPEARANCE as to BRANDON GILL. Attorney Robert Andrew Crossin terminated. (Crossin, Robert) (Entered: 10/08/2026)",
+     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.278436/gov.uscourts.dcd.278436.267.0.pdf"
+    },
+    {
+     "date": "2026-06-26",
+     "entry": 265,
+     "text": "NOTICE OF SUBSTITUTION OF COUNSEL by Robert Andrew Crossin on behalf of BRANDON GILL Substituting for attorney Ryan Gianetti (Crossin, Robert) (Entered: 06/26/2026)",
+     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.278436/gov.uscourts.dcd.278436.265.0.pdf"
+    },
+    {
+     "date": "2026-06-12",
+     "entry": 264,
+     "text": "MANDATE of USCA as to 235 Notice of Appeal to DC Circuit Court, filed by BOREALIS S. HEDLING ; USCA Case Number 26-5040. (Attachments: # 1 USCA Order April 28, 2026)(zjm) (Entered: 06/17/2026)",
+     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.278436/gov.uscourts.dcd.278436.264.0.pdf"
+    },
+    {
+     "date": "2026-06-04",
+     "entry": 263,
+     "text": "DECLARATION of M. Kozak by D.A.R.H., G.F.F., J.A.V., J.G.G., J.G.O., M.M.A.A., M.Y.O.R., M.Z.V.V., DORYS MENDOZA, LIYANARA SANCHEZ, EYLAN SCHILMAN, W.G.H.. (zjm) (Entered: 06/04/2026)",
+     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.278436/gov.uscourts.dcd.278436.263.0.pdf"
+    },
+    {
+     "date": "2026-06-04",
+     "entry": null,
+     "text": "MINUTE ORDER: The Court ORDERS that the Joint 262 Motion to Unseal Document 141-2, Exh. 1, is GRANTED. The Clerk is directed to unseal the unredacted Kozak Declaration and place it on the public docket. So ORDERED by Chief Judge James E. Boasberg on June 4, 2026. (lcjeb1)",
+     "doc": null
+    },
+    {
+     "date": "2026-06-04",
+     "entry": null,
+     "text": "MINUTE ORDER: The Court ORDERS that the Joint 262 Motion to Unseal Document 141-2, Exh. 1, is GRANTED. The Clerk is directed to do a limited unsealing at 145-1 of the unredacted Kozak Declaration and place it on the public docket. So ORDERED by Chief Judge James E. Boasberg on June 4, 2026. (lcjeb1) Modified on 6/4/2026 (znbn).",
+     "doc": null
+    }
+   ],
    "brief": {
     "overview": "On March 15, 2025, the President invoked the Alien Enemies Act against alleged members of the Tren de Aragua gang. That day Chief Judge James Boasberg temporarily barred removals under the proclamation and told the government to return planes already in the air; two flights left during a break in the hearing and landed in El Salvador, where the men were held in the CECOT prison. In April 2025 he found probable cause that officials had committed criminal contempt. A divided D.C. Circuit panel set that aside in August 2025, but the inquiry resumed later that year. The government then named then–Homeland Security Secretary Kristi Noem as the official who decided not to turn the planes around, on legal advice from Justice Department leadership. In December 2025 Boasberg called her statement too thin and scheduled testimony from two Justice Department lawyers, and the government asked the D.C. Circuit to stop him. A panel ordered the inquiry ended in April 2026; the full court vacated that ruling, reheard the case on Sept. 29, 2026, and has not yet decided.",
     "question_plain": "Can Chief Judge Boasberg keep investigating whether officials deliberately defied his March 2025 order to turn around deportation flights to El Salvador, and refer anyone for criminal contempt?",
@@ -818,7 +879,7 @@
     "through": "2026-11-09",
     "author": "Claude (AI)"
    },
-   "updated": null
+   "updated": "2026-12-04"
   }
  ]
 }
