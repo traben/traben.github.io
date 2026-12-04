@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T17:26:55+00:00",
+ "generated_at": "2026-12-04T18:05:47+00:00",
  "cases": [
   {
    "id": "dcd-26-cv-477",
@@ -27,6 +27,24 @@
     "note": "The judge decides hearing by hearing whether to open the public line; the docket says so when it's available. Recording or rebroadcasting is prohibited."
    },
    "hearings": [
+    {
+     "date": "2026-11-13",
+     "type": "Motion Hearing",
+     "time": null,
+     "room": null,
+     "status": "held",
+     "public_line": false,
+     "noticed": "2026-11-13"
+    },
+    {
+     "date": "2026-11-13",
+     "type": "Reyes",
+     "time": null,
+     "room": null,
+     "status": "held",
+     "public_line": false,
+     "noticed": "2026-11-16"
+    },
     {
      "date": "2026-12-08",
      "type": "Preliminary Injunction Hearing",
@@ -140,9 +158,9 @@
     },
     {
      "date": "2026-11-20",
-     "entry": null,
-     "text": "MINUTE ORDER. Upon consideration of the 171 Joint Status Report, the Court ORDERS Defendants to submit a brief on whether an ethics investigation, including one conducted by a Special Master, is necessary in this case on or before 5:00 p.m. on December 10, 2026. Plaintiffs must inform the Court in a status report whether they intend to file a response to Defendants' brief by no later than 5:00 p.m. on December 12, 2026. Should Plaintiffs wish to file a response, that response is due by 5:00 p.m. on December 23, 2026. Signed by Judge Ana C. Reyes on 11/20/2026. (lcacr3)",
-     "doc": null
+     "entry": 173,
+     "text": "Memorandum in opposition to re 166 MOTION for Discovery filed by JESSICA BOWRON, DOUG BURGUM, DEPARTMENT OF INTERIOR, NATIONAL PARK SERVICE. (Robertson, Michael) (Entered: 11/20/2026)",
+     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289401/gov.uscourts.dcd.289401.173.0.pdf"
     }
    ],
    "brief": {
@@ -751,14 +769,14 @@
     {
      "date": "2026-06-04",
      "entry": null,
-     "text": "MINUTE ORDER: The Court ORDERS that the Joint 262 Motion to Unseal Document 141-2, Exh. 1, is GRANTED. The Clerk is directed to unseal the unredacted Kozak Declaration and place it on the public docket. So ORDERED by Chief Judge James E. Boasberg on June 4, 2026. (lcjeb1)",
+     "text": "MINUTE ORDER: The Court ORDERS that the Joint 262 Motion to Unseal Document 141-2, Exh. 1, is GRANTED. The Clerk is directed to do a limited unsealing at 145-1 of the unredacted Kozak Declaration and place it on the public docket. So ORDERED by Chief Judge James E. Boasberg on June 4, 2026. (lcjeb1) Modified on 6/4/2026 (znbn).",
      "doc": null
     },
     {
-     "date": "2026-06-04",
-     "entry": null,
-     "text": "MINUTE ORDER: The Court ORDERS that the Joint 262 Motion to Unseal Document 141-2, Exh. 1, is GRANTED. The Clerk is directed to do a limited unsealing at 145-1 of the unredacted Kozak Declaration and place it on the public docket. So ORDERED by Chief Judge James E. Boasberg on June 4, 2026. (lcjeb1) Modified on 6/4/2026 (znbn).",
-     "doc": null
+     "date": "2026-06-03",
+     "entry": 262,
+     "text": "Joint MOTION to Unseal Document 141 SEALED MOTION FOR LEAVE TO FILE DOCUMENT UNDER SEAL filed by D.A.R.H., G.F.F., J.A.V., J.G.G., J.G.O., M.M.A.A., M.Y.O.R., M.Z.V.V., DORYS MENDOZA, LIYANARA SANCHEZ, EYLAN SCHILMAN, W.G.H. (This document is SEALED and only available to authorized person filed by LIYANARA SANCHEZ, J.G.O., D.A.R.H., M.Y.O.R., W.G.H., M.Z.V.V., G.F.F., M.M.A.A., DORYS MENDOZA, J.G.G., EYLAN SCHILMAN, J.A.V. by D.A.R.H., G.F.F., J.A.V., J.G.G., J.G.O., M.M.A.A., M.Y.O.R., M.Z.V.V., DORYS MENDOZA, LIYANARA SANCHEZ, EYLAN SCHILMAN, W.G.H.. (Attachments: # 1 Text of Proposed Order)…",
+     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.278436/gov.uscourts.dcd.278436.262.0_1.pdf"
     }
    ],
    "brief": {

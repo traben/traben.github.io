@@ -1,8 +1,38 @@
 {
-  "generated_at": "2026-12-04T10:40:50+00:00",
+  "generated_at": "2026-12-04T18:02:36+00:00",
   "window_days": 10,
   "source": "CourtListener oral argument search (Free Law Project)",
   "cases": [
+    {
+      "id": "cl-107910",
+      "court": "ca2",
+      "docket": "25-2758",
+      "title": "Graham v. UMG Recordings, Inc.",
+      "date": "2026-12-04",
+      "duration_sec": 1473,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/04/graham_v._umg_recordings_inc._cl.mp3",
+      "page": "https://www.courtlistener.com/audio/107910/graham-v-umg-recordings-inc/"
+    },
+    {
+      "id": "cl-107909",
+      "court": "ca2",
+      "docket": "25-2232, 25-2287",
+      "title": "Gupte v. Uber Technology",
+      "date": "2026-12-04",
+      "duration_sec": 342,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/04/gupte_v._uber_technology_cl.mp3",
+      "page": "https://www.courtlistener.com/audio/107909/gupte-v-uber-technology/"
+    },
+    {
+      "id": "cl-107908",
+      "court": "ca2",
+      "docket": "26-261",
+      "title": "Levy v. Penn Mutual Life Insurance Company",
+      "date": "2026-12-04",
+      "duration_sec": 936,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/04/levy_v._penn_mutual_life_insurance_company_cl.mp3",
+      "page": "https://www.courtlistener.com/audio/107908/levy-v-penn-mutual-life-insurance-company/"
+    },
     {
       "id": "cl-107889",
       "court": "ca11",
@@ -120,7 +150,7 @@
       "title": "Pitchford v. Cain",
       "date": "2026-12-03",
       "duration_sec": 2797,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/03/pitchford_v._cain_cl_6.mp3",
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/03/pitchford_v._cain_cl_7.mp3",
       "page": "https://www.courtlistener.com/audio/107905/pitchford-v-cain/"
     },
     {
