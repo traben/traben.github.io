@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T18:02:36+00:00",
+  "generated_at": "2026-12-04T18:35:56+00:00",
   "window_days": 10,
   "source": "CourtListener oral argument search (Free Law Project)",
   "cases": [
@@ -19,8 +19,8 @@
       "docket": "25-2232, 25-2287",
       "title": "Gupte v. Uber Technology",
       "date": "2026-12-04",
-      "duration_sec": 342,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/04/gupte_v._uber_technology_cl.mp3",
+      "duration_sec": 398,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/04/gupte_v._uber_technology_cl_1.mp3",
       "page": "https://www.courtlistener.com/audio/107909/gupte-v-uber-technology/"
     },
     {
@@ -29,9 +29,19 @@
       "docket": "26-261",
       "title": "Levy v. Penn Mutual Life Insurance Company",
       "date": "2026-12-04",
-      "duration_sec": 936,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/04/levy_v._penn_mutual_life_insurance_company_cl.mp3",
+      "duration_sec": 1090,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/04/levy_v._penn_mutual_life_insurance_company_cl_1.mp3",
       "page": "https://www.courtlistener.com/audio/107908/levy-v-penn-mutual-life-insurance-company/"
+    },
+    {
+      "id": "cl-107907",
+      "court": "ca2",
+      "docket": "25-2926",
+      "title": "United States v. Mejia",
+      "date": "2026-12-04",
+      "duration_sec": 638,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/04/united_states_v._mejia_cl_1.mp3",
+      "page": "https://www.courtlistener.com/audio/107907/united-states-v-mejia/"
     },
     {
       "id": "cl-107889",
