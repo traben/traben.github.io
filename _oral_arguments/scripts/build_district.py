@@ -36,13 +36,23 @@ CL = "https://www.courtlistener.com"
 UA = "oral-argument-calendar-bot/1.0 (+https://traben.github.io/courts/oral-arguments/)"
 DCD_LINES = "https://www.dcd.uscourts.gov/public-access-teleconference-information"
 
+DATE = r"\d{1,2}/\d{1,2}/\d{4}"
+TIME = r"\d{1,2}(?::\d{2})?\s*[AaPp]\.?\s?[Mm]\.?"     # 9:00 AM, 9:00 a.m., 12 p.m.
+ROOM = r"Courtroom\s+\w+|[A-Z][\w ]{2,30}?(?=\s+(?:before|Judge)|\.|$)"
 HEARING_RE = re.compile(
-    r"(?P<type>[A-Z][A-Za-z/'\- ]{2,60}?)\s+(?:re)?set for\s+(?P<date>\d{1,2}/\d{1,2}/\d{4})\s+at\s+"
-    r"(?P<time>\d{1,2}:\d{2}\s*[AP]M)(?:\s+in\s+(?P<room>Courtroom\s+\w+|[A-Z][\w ]{2,30}?(?=\s+(?:before|Judge)|\.|$)))?", re.I)
-HELD_RE = re.compile(r"(?P<type>[A-Z][A-Za-z/'\- ]{2,60}?)\s+held on\s+(?P<date>\d{1,2}/\d{1,2}/\d{4})", re.I)
+    r"(?P<type>[A-Z][A-Za-z/'\- ]{2,60}?)\s+(?:(?:is|was|has been|is hereby)\s+)?(?:(?:re)?set for|(?:will|to) be held(?: on)?)\s+"
+    rf"(?P<date>{DATE})\s+at\s+(?P<time>{TIME})(?:\s+(?:in person\s+)?in\s+(?P<room>{ROOM}))?", re.I)
+# "the hearing set for 11/16/2026 is moved to 12/2/2026 at 9:00 a.m. in person in Courtroom 1725"
+RESCHEDULE_RE = re.compile(
+    r"(?P<type>[A-Za-z/'\- ]{0,60}?\b(?:hearing|conference|argument|trial))\s+(?:currently\s+)?(?:set|scheduled)\s+for\s+"
+    rf"(?P<old>{DATE})(?:\s+at\s+{TIME})?,?\s+(?:is|has been|will be)\s+(?:hereby\s+)?"
+    r"(?:moved|reset|rescheduled|continued|advanced|changed)\s+to\s+"
+    rf"(?P<date>{DATE})(?:\s+at\s+(?P<time>{TIME}))?(?P<rest>[^.;]*)", re.I)
+HELD_RE = re.compile(rf"(?P<type>[A-Z][A-Za-z/'\- ]{{2,60}}?)\s+held\s+(?:on\s+)?(?P<date>{DATE})", re.I)
 DUE_RE = re.compile(r"(?P<what>[A-Z][A-Za-z0-9/'\-,() ]{2,80}?)\s+due\s+(?:by|on)\s+(?P<date>\d{1,2}/\d{1,2}/\d{4})", re.I)
+NOT_PUBLIC_RE = re.compile(r"settlement conference|grand jury", re.I)   # closed proceedings: not listed as hearings
 SIGNIFICANT_RE = re.compile(r"MEMORANDUM|OPINION|NOTICE OF APPEAL|ORDER (?:granting|denying)|"
-                            r"held on|INJUNCTION|JUDGMENT|USCA|MOTION for (?:Preliminary|Summary|Temporary)", re.I)
+                            r"held (?:on )?\d|INJUNCTION|JUDGMENT|USCA|MOTION for (?:Preliminary|Summary|Temporary)", re.I)
 
 session = requests.Session()
 session.headers["User-Agent"] = UA
@@ -54,17 +64,28 @@ def mdY(s: str) -> str:
 
 
 def hhmm(s: str) -> str:
-    t = dt.datetime.strptime(re.sub(r"\s+", " ", s.upper().strip()).replace(" AM", "AM").replace(" PM", "PM"), "%I:%M%p")
-    return t.strftime("%H:%M")
+    t = re.sub(r"[\s.]", "", s.upper())                 # "9:00 a.m." -> "9:00AM", "12 p.m." -> "12PM"
+    return dt.datetime.strptime(t, "%I:%M%p" if ":" in t else "%I%p").strftime("%H:%M")
+
+
+def clean_type(t: str) -> str:
+    t = re.sub(r"^(?:NOTICE of Hearing:|Set/Reset (?:Deadlines/)?Hearings:)\s*", "", t.strip(), flags=re.I).strip()
+    t = re.sub(r"\s+(?:is|was|has been|will be|is hereby)$", "", t, flags=re.I).strip()   # "Evidentiary Hearing is set for"
+    t = re.sub(r"^(?:a|an|the)\s+", "", t, flags=re.I).strip()
+    return t[:1].upper() + t[1:]
 
 
 def load(p: Path, default):
     return json.loads(p.read_text()) if p.exists() else default
 
 
-def fetch_entries(docket_id: int, pages: int = 3) -> list[dict] | None:
+def _get(url: str, params: dict | None):
     token = os.environ.get("COURTLISTENER_TOKEN")
-    if not token:
+    return session.get(url, params=params, headers={"Authorization": f"Token {token}"}, timeout=40)
+
+
+def fetch_entries(docket_id: int, pages: int = 3) -> list[dict] | None:
+    if not os.environ.get("COURTLISTENER_TOKEN"):
         print("::warning title=District cases::COURTLISTENER_TOKEN is not set; district dockets can't be refreshed.")
         return None
     url = f"{CL}/api/rest/v4/docket-entries/"
@@ -72,7 +93,7 @@ def fetch_entries(docket_id: int, pages: int = 3) -> list[dict] | None:
               "fields": "entry_number,date_filed,description,recap_documents", "page_size": 100}
     out = []
     for _ in range(pages):
-        r = session.get(url, params=params, headers={"Authorization": f"Token {token}"}, timeout=40)
+        r = _get(url, params)
         if r.status_code != 200:
             print(f"::warning title=District cases::CourtListener returned HTTP {r.status_code} for docket {docket_id}")
             return out or None
@@ -84,24 +105,80 @@ def fetch_entries(docket_id: int, pages: int = 3) -> list[dict] | None:
     return out
 
 
+def sibling_dockets(case: dict) -> list[int]:
+    """All CourtListener docket records for this case number.
+
+    CourtListener can hold several records for one PACER case (a multi-defendant criminal case gets one
+    per defendant, filled from different PACER/RSS feeds), and new entries may land on any of them.
+    Explicit ids in `courtlistener_dockets` are always included; the rest are found by docket number."""
+    ids = [case["courtlistener_docket"], *case.get("courtlistener_dockets", [])]
+    m = re.match(r"\d+:\d{2}-[a-z]{1,4}-\d+", case.get("docket_number", ""), re.I)
+    if m and os.environ.get("COURTLISTENER_TOKEN"):
+        try:
+            r = _get(f"{CL}/api/rest/v4/dockets/", {"court": case["court"], "docket_number": m.group(0), "fields": "id"})
+            if r.status_code == 200:
+                ids += [d["id"] for d in r.json().get("results", [])]
+        except requests.RequestException:
+            pass
+    return list(dict.fromkeys(ids))
+
+
+def merge_entries(lists: list[list[dict]]) -> list[dict]:
+    """Merge entries from sibling dockets by entry number, keeping the fullest text and every document."""
+    merged: dict = {}
+    for entries in lists:
+        for e in entries:
+            key = e.get("entry_number") or (e.get("date_filed"), (e.get("description") or "")[:80])
+            cur = merged.get(key)
+            if cur is None:
+                merged[key] = {**e, "recap_documents": list(e.get("recap_documents") or [])}
+                continue
+            if len(e.get("description") or "") > len(cur.get("description") or ""):
+                cur["description"] = e["description"]
+            cur["date_filed"] = cur.get("date_filed") or e.get("date_filed")
+            cur["recap_documents"] += [d for d in (e.get("recap_documents") or []) if d not in cur["recap_documents"]]
+    return sorted(merged.values(), key=lambda e: (e.get("date_filed") or "", e.get("entry_number") or 0), reverse=True)
+
+
 def parse(entries: list[dict], today: str) -> dict:
     """Hearings, deadlines and recent activity from docket entry text (newest first in `entries`)."""
     hearings: dict[tuple, dict] = {}
-    for e in sorted(entries, key=lambda e: (e.get("date_filed") or "")):   # oldest first so resets win
+    def add(date, typ, time, room, text, filed):
+        if NOT_PUBLIC_RE.search(typ):
+            return
+        h = hearings.setdefault((date, typ.lower()), {"date": date, "type": typ})
+        h.update({"time": hhmm(time) if time else h.get("time"), "room": (room or "").strip() or h.get("room"),
+                  "status": "scheduled",
+                  "public_line": h.get("public_line", False) or bool(re.search(r"public access line", text, re.I)),
+                  "noticed": filed})
+
+    for e in sorted(entries, key=lambda e: (e.get("date_filed") or "", e.get("entry_number") or 0)):   # oldest first so resets win
         text = (e.get("description") or "").strip()
+        filed = e.get("date_filed")
+        moved_spans = []
+        for m in RESCHEDULE_RE.finditer(text):
+            moved_spans.append(m.span())
+            old, new = mdY(m["old"]), mdY(m["date"])
+            prior = [h for h in hearings.values() if h["date"] == old and h["status"] == "scheduled"]
+            typ = prior[0]["type"] if len(prior) == 1 else clean_type(m["type"])
+            for h in prior:
+                if old != new:
+                    h.update(status="rescheduled", moved_to=new)
+            room = re.search(r"Courtroom\s+\w+", m["rest"] or "")
+            add(new, typ, m["time"], room.group(0) if room else (prior[0].get("room") if prior else None), text, filed)
         for m in HEARING_RE.finditer(text):
-            date, typ = mdY(m["date"]), m["type"].strip()
-            typ = re.sub(r"^(?:NOTICE of Hearing:|Set/Reset (?:Deadlines/)?Hearings:)\s*", "", typ, flags=re.I).strip()
-            typ = re.sub(r"\s+(?:is|was|has been|will be|is hereby)$", "", typ, flags=re.I).strip()   # "Evidentiary Hearing is set for"
-            h = hearings.setdefault((date, typ.lower()), {"date": date, "type": typ})
-            h.update({"time": hhmm(m["time"]), "room": (m["room"] or "").strip() or None, "status": "scheduled",
-                      "public_line": h.get("public_line", False) or bool(re.search(r"public access line", text, re.I)),
-                      "noticed": e.get("date_filed")})
+            if any(a <= m.start() < b for a, b in moved_spans):
+                continue
+            add(mdY(m["date"]), clean_type(m["type"]), m["time"], m["room"], text, filed)
         for m in HELD_RE.finditer(text):
             date = mdY(m["date"])
-            for h in hearings.values():
-                if h["date"] == date:
-                    h["status"] = "held"
+            sched = [h for h in hearings.values() if h["date"] == date and h["status"] == "scheduled"]
+            for h in sched:
+                h["status"] = "held"
+            typ = clean_type(m["type"])
+            if not sched and not NOT_PUBLIC_RE.search(typ):
+                hearings.setdefault((date, typ.lower()), {"date": date, "type": typ, "time": None, "room": None,
+                                                           "status": "held", "public_line": False, "noticed": filed})
         if re.search(r"vacat|cancel", text, re.I):
             # only dates in the sentence that does the vacating ("The motion presentment dates of
             # 11/05/2026 and 11/10/2026 are hereby vacated" must not cancel a hearing set earlier in the entry)
@@ -110,7 +187,7 @@ def parse(entries: list[dict], today: str) -> dict:
                     continue
                 gone = {mdY(d) for d in re.findall(r"\d{1,2}/\d{1,2}/\d{4}", sent)}
                 for h in hearings.values():
-                    if h["date"] in gone and h["status"] == "scheduled" and (h.get("noticed") or "") <= (e.get("date_filed") or ""):
+                    if h["date"] in gone and h["status"] == "scheduled" and (h.get("noticed") or "") <= (filed or ""):
                         h["status"] = "vacated"
     # second pass: minute orders announcing the public line for a hearing
     # ("The hearing set for tomorrow, October 30, 2026, ... will be accessible to the public via ... dial-in line")
@@ -142,17 +219,19 @@ def parse(entries: list[dict], today: str) -> dict:
     MONTH = r"(January|February|March|April|May|June|July|August|September|October|November|December)\s+(\d{1,2}),\s+(\d{4})"
     for e in entries:
         text = e.get("description") or ""
-        if not re.match(r"\s*(MINUTE )?ORDER", text, re.I):
+        if not re.match(r"\s*(?:MINUTE (?:entry|ORDER)|ORDER)", text, re.I):
             continue
         for sent in re.split(r"(?<!Dkt\.)(?<!No\.)(?<!Nos\.)(?<!U\.S\.)(?<=[.;:])\s+(?=[A-Z(\d])", text):
             m = re.search(r"\b(?:[Bb]y|[Oo]n or before)\s+(?:tomorrow,\s+)?"
-                          r"(?:\d{1,2}:\d{2}\s*[ap]\.?m\.?,?\s+on\s+)?" + MONTH, sent)
+                          r"(?:\d{1,2}:\d{2}\s*[ap]\.?m\.?,?\s+on\s+)?(?:" + MONTH + r"|(\d{1,2}/\d{1,2}/\d{4}))", sent)
             if not m:
                 continue
-            date = dt.datetime.strptime(f"{m.group(1)} {m.group(2)} {m.group(3)}", "%B %d %Y").date().isoformat()
+            date = mdY(m.group(4)) if m.group(4) else \
+                dt.datetime.strptime(f"{m.group(1)} {m.group(2)} {m.group(3)}", "%B %d %Y").date().isoformat()
             if date < today:
                 continue
             what = re.sub(r"^\(?\d\)?\.?\s*", "", sent.strip())
+            what = re.sub(r"^(?:MINUTE entry before [^:]{3,60}:\s*)", "", what)
             what = re.sub(r"^(The Court (?:FURTHER )?ORDERS (?:that )?)", "", what)
             what = what[:1].upper() + what[1:]
             deadlines.setdefault((date, what.lower()), {"date": date, "what": what[:180] + ("…" if len(what) > 180 else "")})
@@ -198,7 +277,14 @@ def main() -> None:
     out = []
     for c in cases:
         prev = old.get(c["id"], {})
-        entries = fetch_entries(c["courtlistener_docket"])
+        ids = sibling_dockets(c)
+        got = {i: fetch_entries(i, pages=3 if i == c["courtlistener_docket"] else 1) for i in ids}
+        entries = merge_entries([v for v in got.values() if v]) or None
+        if len(ids) > 1:
+            print(f"{c['id']}: merged {len(entries or [])} entries from CourtListener dockets {ids}")
+        # link to the record that has the newest entry
+        newest = max((i for i in ids if got.get(i)), default=c["courtlistener_docket"],
+                     key=lambda i: max((e.get("entry_number") or 0) for e in got[i]))
         parsed = parse(entries, today) if entries else {k: prev.get(k, []) for k in ("hearings", "deadlines", "recent")}
 
         listen = c.get("listen") or prev.get("listen")
@@ -238,7 +324,7 @@ def main() -> None:
         out.append({
             "id": c["id"], "court": c["court"], "court_name": c["court_name"], "title": c["title"],
             "docket_number": c["docket_number"], "judge": c.get("judge"), "tz": c.get("tz", "America/New_York"),
-            "links": {"docket": f"{CL}/docket/{c['courtlistener_docket']}/"},
+            "links": {"docket": f"{CL}/docket/{newest}/"},
             "related": c.get("related", []),
             "status_note": c.get("status_note"),      # e.g. "district case stayed; en banc decision pending"
             "listen": listen,

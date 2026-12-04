@@ -416,7 +416,7 @@
     const dl = (c.deadlines || []).filter((d) => d.date >= today).map((d) =>
       `<li><span class="hd">${fmtDate(d.date)}</span><span>${esc(d.what)}</span></li>`).join("");
     const rec = (c.recent || []).map((r) => `<li><span class="hd">${fmtDate(r.date)}</span><span>${r.entry ? `<b>Dkt. ${esc(r.entry)}</b> ` : ""}${esc(r.text)}${r.doc ? ` <a href="${esc(r.doc)}" target="_blank" rel="noopener">PDF</a>` : ""}</span></li>`).join("");
-    const pastH = past.map((h) => `<li><span class="hd">${fmtDate(h.date)}</span><span>${esc(h.type)} · ${esc(h.status)}${h.public_line ? " · public line" : ""}</span></li>`).join("");
+    const pastH = past.map((h) => `<li><span class="hd">${fmtDate(h.date)}</span><span>${esc(h.type)} · ${h.moved_to ? "moved to " + fmtDate(h.moved_to) : esc(h.status)}${h.public_line ? " · public line" : ""}</span></li>`).join("");
     const rel = (c.related || []).map((r) => `${esc(r.label)}: ${r.url ? `<a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.court)} No. ${esc(r.docket)}</a>` : `${esc(r.court)} No. ${esc(r.docket)}`}`).join(" · ");
 
     el.innerHTML = `
