@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T18:38:28+00:00",
+ "generated_at": "2026-12-04T20:57:45+00:00",
  "courts": [
   "ca1",
   "ca4",
@@ -3491,7 +3491,9 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca5.uscourts.gov/court-calendars/sitting?d=2026-12-04",
-    "live": "https://www.ca5.uscourts.gov/live-streams"
+    "live": "https://www.ca5.uscourts.gov/live-streams",
+    "recording": "https://storage.courtlistener.com/mp3/2026/12/04/humana_v._hhs_cl.mp3",
+    "recording_page": "https://www.courtlistener.com/audio/107911/humana-v-hhs/"
    },
    "live_note": null
   },
@@ -14038,7 +14040,7 @@
    "origin": "WM",
    "issue": null,
    "notes": null,
-   "no_argument": false,
+   "no_argument": true,
    "links": {
     "calendar": "https://ecf.ca8.uscourts.gov/webcal/dec26stl.pdf",
     "live": "https://www.ca8.uscourts.gov/news/"
@@ -14981,7 +14983,7 @@
    "panel": null,
    "no_argument": true,
    "links": {
-    "calendar": "https://www.ca6.uscourts.gov/sites/ca6/files/documents/oral_argument_calendars/12.14.26_arg.pdf",
+    "calendar": "https://www.ca6.uscourts.gov/sites/ca6/files/documents/oral_argument_calendars/12.14.26_arg_0.pdf",
     "live": "https://www.ca6.uscourts.gov/live-arguments"
    },
    "live_note": null
@@ -15002,7 +15004,7 @@
    "panel": null,
    "no_argument": false,
    "links": {
-    "calendar": "https://www.ca6.uscourts.gov/sites/ca6/files/documents/oral_argument_calendars/12.14.26_arg.pdf",
+    "calendar": "https://www.ca6.uscourts.gov/sites/ca6/files/documents/oral_argument_calendars/12.14.26_arg_0.pdf",
     "live": "https://www.ca6.uscourts.gov/live-arguments"
    },
    "live_note": null
@@ -15011,7 +15013,7 @@
    "id": "ca6-24-0456-2026-12-17",
    "court": "ca6",
    "docket": "24-0456",
-   "title": "bla Benefits Review Board benefits. (To Be Submitted On Briefs) Rogers Flynn v. Jennifer Ogden, et al.26-1260",
+   "title": "bla Benefits Review Board benefits. (To Be Submitted On Briefs) USA v. Jorge Marrero-Padilla25-3536 Briefs)",
    "date": "2026-12-17",
    "time_local": "12:30",
    "tz": "America/New_York",
@@ -15023,7 +15025,7 @@
    "panel": null,
    "no_argument": true,
    "links": {
-    "calendar": "https://www.ca6.uscourts.gov/sites/ca6/files/documents/oral_argument_calendars/12.14.26_arg.pdf",
+    "calendar": "https://www.ca6.uscourts.gov/sites/ca6/files/documents/oral_argument_calendars/12.14.26_arg_0.pdf",
     "live": "https://www.ca6.uscourts.gov/live-arguments"
    },
    "live_note": null
@@ -15161,7 +15163,7 @@
    "origin": null,
    "issue": null,
    "notes": null,
-   "no_argument": false,
+   "no_argument": true,
    "links": {
     "calendar": "https://ecf.ca8.uscourts.gov/webcal/dec26stl.pdf",
     "live": "https://www.ca8.uscourts.gov/news/"
@@ -15568,7 +15570,7 @@
    "origin": "WM",
    "issue": null,
    "notes": null,
-   "no_argument": false,
+   "no_argument": true,
    "links": {
     "calendar": "https://ecf.ca8.uscourts.gov/webcal/dec26stl.pdf",
     "live": "https://www.ca8.uscourts.gov/news/"
@@ -15588,7 +15590,7 @@
    "origin": "EA",
    "issue": null,
    "notes": null,
-   "no_argument": false,
+   "no_argument": true,
    "links": {
     "calendar": "https://ecf.ca8.uscourts.gov/webcal/dec26stl.pdf",
     "live": "https://www.ca8.uscourts.gov/news/"

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T18:35:56+00:00",
+  "generated_at": "2026-12-04T20:55:14+00:00",
   "window_days": 10,
   "source": "CourtListener oral argument search (Free Law Project)",
   "cases": [
@@ -9,7 +9,7 @@
       "docket": "25-2758",
       "title": "Graham v. UMG Recordings, Inc.",
       "date": "2026-12-04",
-      "duration_sec": 1473,
+      "duration_sec": 1715,
       "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/04/graham_v._umg_recordings_inc._cl.mp3",
       "page": "https://www.courtlistener.com/audio/107910/graham-v-umg-recordings-inc/"
     },
@@ -42,6 +42,16 @@
       "duration_sec": 638,
       "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/04/united_states_v._mejia_cl_1.mp3",
       "page": "https://www.courtlistener.com/audio/107907/united-states-v-mejia/"
+    },
+    {
+      "id": "cl-107911",
+      "court": "ca5",
+      "docket": "25-11302",
+      "title": "Humana v. HHS",
+      "date": "2026-12-04",
+      "duration_sec": 2883,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/04/humana_v._hhs_cl.mp3",
+      "page": "https://www.courtlistener.com/audio/107911/humana-v-hhs/"
     },
     {
       "id": "cl-107889",
