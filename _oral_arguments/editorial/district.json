@@ -51,7 +51,7 @@
     },
     "bv-docket": {
       "name": "Docket, via CourtListener",
-      "url": "https://www.courtlistener.com/docket/71795256/"
+      "url": "https://www.courtlistener.com/docket/71795256/united-states-v-rabbitt/"
     },
     "arch-ruling": {
       "name": "Memorandum Opinion granting TRO (Nov. 5, 2026)",
@@ -75,11 +75,11 @@
     },
     "arch-docket": {
       "name": "Docket, via CourtListener",
-      "url": "https://www.courtlistener.com/docket/72301112/"
+      "url": "https://www.courtlistener.com/docket/72301112/lemmon-v-trump/"
     },
     "arch-dcva-docket": {
       "name": "D.C. and Virginia docket, via CourtListener",
-      "url": "https://www.courtlistener.com/docket/75053865/"
+      "url": "https://www.courtlistener.com/docket/75053865/district-of-columbia-v-national-park-service/"
     },
     "jgg-js": {
       "name": "Just Security (Marty Lederman), June 2026",
@@ -99,11 +99,11 @@
     },
     "jgg-cadc": {
       "name": "D.C. Circuit docket No. 25-5452, via CourtListener",
-      "url": "https://www.courtlistener.com/docket/72029089/"
+      "url": "https://www.courtlistener.com/docket/72029089/in-re-trump/"
     },
     "jgg-docket": {
       "name": "District docket, via CourtListener",
-      "url": "https://www.courtlistener.com/docket/69741724/"
+      "url": "https://www.courtlistener.com/docket/69741724/jgg-v-trump/"
     }
   },
   "cases": {

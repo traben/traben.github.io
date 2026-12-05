@@ -423,6 +423,7 @@
       <h3 class="title">${esc(c.title)}</h3>
       <p class="sub">${esc(c.court_name)} · No. ${esc(c.docket_number)}${c.judge ? " · Judge " + esc(c.judge) : ""}</p>
       ${rel ? `<p class="sub">${rel}</p>` : ""}
+      ${c.stale ? `<p class="sub">⚠ The docket couldn't be refreshed on the last update${c.updated ? "; this shows it as of " + fmtDate(c.updated) : ""}. The full docket link below has the latest.</p>` : ""}
       ${nextHTML}
       ${b.question_plain ? `<p class="ask">${esc(b.question_plain)}</p>` : ""}
       ${b.overview ? `<p class="summary">${esc(b.overview)}<span class="tag">· Summary written by Claude (AI)${b.through ? ", reflects the docket through " + fmtDate(b.through) : ""}</span></p>` : ""}

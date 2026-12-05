@@ -22,6 +22,7 @@ import json
 import os
 import re
 import sys
+import time
 from pathlib import Path
 
 import requests
@@ -79,9 +80,35 @@ def load(p: Path, default):
     return json.loads(p.read_text()) if p.exists() else default
 
 
+PACE = 4            # seconds between CourtListener API calls
+RETRIES = 4         # attempts per call when CourtListener says "too many requests"
+BUDGET = 8 * 60     # most seconds this script will spend waiting on CourtListener in one run
+_last = [0.0]
+_waited = [0.0]
+failures: list[str] = []
+
+
 def _get(url: str, params: dict | None):
+    """GET from the CourtListener API, spaced out, and waiting and retrying when throttled (HTTP 429)."""
     token = os.environ.get("COURTLISTENER_TOKEN")
-    return session.get(url, params=params, headers={"Authorization": f"Token {token}"}, timeout=40)
+    r = None
+    for attempt in range(RETRIES):
+        gap = PACE - (time.monotonic() - _last[0])
+        if gap > 0:
+            time.sleep(gap)
+        _last[0] = time.monotonic()
+        r = session.get(url, params=params, headers={"Authorization": f"Token {token}"}, timeout=40)
+        if r.status_code != 429:
+            return r
+        # CourtListener says how long to wait in Retry-After or in the body ("Expected available in 37 seconds.")
+        m = re.search(r"available in (\d+)", r.text or "")
+        wait = int(r.headers.get("Retry-After") or (m.group(1) if m else 0) or 30 * (attempt + 1))
+        print(f"CourtListener throttled ({(r.text or '').strip()[:160]}); waiting {wait}s")
+        if wait > 300 or _waited[0] + wait > BUDGET:
+            break
+        _waited[0] += wait
+        time.sleep(wait + 1)
+    return r
 
 
 def fetch_entries(docket_id: int, pages: int = 3) -> list[dict] | None:
@@ -95,7 +122,9 @@ def fetch_entries(docket_id: int, pages: int = 3) -> list[dict] | None:
     for _ in range(pages):
         r = _get(url, params)
         if r.status_code != 200:
-            print(f"::warning title=District cases::CourtListener returned HTTP {r.status_code} for docket {docket_id}")
+            msg = f"CourtListener returned HTTP {r.status_code} for docket {docket_id}: {(r.text or '').strip()[:200]}"
+            print(f"::warning title=District cases::{msg}")
+            failures.append(msg)
             return out or None
         body = r.json()
         out += body.get("results", [])
@@ -113,7 +142,7 @@ def sibling_dockets(case: dict) -> list[int]:
     Explicit ids in `courtlistener_dockets` are always included; the rest are found by docket number."""
     ids = [case["courtlistener_docket"], *case.get("courtlistener_dockets", [])]
     m = re.match(r"\d+:\d{2}-[a-z]{1,4}-\d+", case.get("docket_number", ""), re.I)
-    if m and os.environ.get("COURTLISTENER_TOKEN"):
+    if m and not case.get("courtlistener_dockets") and os.environ.get("COURTLISTENER_TOKEN"):
         try:
             r = _get(f"{CL}/api/rest/v4/dockets/", {"court": case["court"], "docket_number": m.group(0), "fields": "id"})
             if r.status_code == 200:
@@ -176,7 +205,9 @@ def parse(entries: list[dict], today: str) -> dict:
             for h in sched:
                 h["status"] = "held"
             typ = clean_type(m["type"])
-            if not sched and not NOT_PUBLIC_RE.search(typ):
+            known = any(h["date"] == date for h in hearings.values())
+            if not known and re.search(r"hearing|argument|conference|trial|sentencing|arraignment", typ, re.I) \
+                    and not re.match(r"TRANSCRIPT", text) and not NOT_PUBLIC_RE.search(typ):
                 hearings.setdefault((date, typ.lower()), {"date": date, "type": typ, "time": None, "room": None,
                                                            "status": "held", "public_line": False, "noticed": filed})
         if re.search(r"vacat|cancel", text, re.I):
@@ -252,6 +283,21 @@ def parse(entries: list[dict], today: str) -> dict:
             "recent": recent}
 
 
+def slugify(title: str) -> str:
+    t = re.sub(r"\(.*?\)|[“”\"]", " ", title)
+    return re.sub(r"[^a-z0-9]+", "-", t.lower().replace(" et al.", "")).strip("-")[:60] or "case"
+
+
+def docket_url(docket_id: int, title: str) -> str:
+    """CourtListener answers 404 for /docket/<id>/ without a name after it; any name works."""
+    return f"{CL}/docket/{docket_id}/{slugify(title)}/"
+
+
+def fix_cl_url(url: str, label: str) -> str:
+    m = re.fullmatch(r"https://www\.courtlistener\.com/docket/(\d+)/?", url or "")
+    return docket_url(int(m.group(1)), label) if m else url
+
+
 def dcd_line(judge: str) -> dict | None:
     """D.D.C. publishes one toll-free number and a meeting ID per judge."""
     try:
@@ -278,7 +324,7 @@ def main() -> None:
     for c in cases:
         prev = old.get(c["id"], {})
         ids = sibling_dockets(c)
-        got = {i: fetch_entries(i, pages=3 if i == c["courtlistener_docket"] else 1) for i in ids}
+        got = {i: fetch_entries(i, pages=1) for i in ids}
         entries = merge_entries([v for v in got.values() if v]) or None
         if len(ids) > 1:
             print(f"{c['id']}: merged {len(entries or [])} entries from CourtListener dockets {ids}")
@@ -309,7 +355,7 @@ def main() -> None:
                 overview=add.get("overview") or ed.get("overview", ""),
                 history=[h["text"] for h in (ed.get("history", []) + add.get("history", []))],
                 new_entries=[f"{e.get('date_filed')}: {e.get('description')}" for e in new_major][:40],
-                docket_url=f"{CL}/docket/{c['courtlistener_docket']}/")
+                docket_url=docket_url(c["courtlistener_docket"], c["title"]))
             if upd:
                 add = {"through": today, "written": today,
                        "overview": upd.get("overview") or add.get("overview"),
@@ -317,15 +363,17 @@ def main() -> None:
                 ai["cases"][c["id"]] = add
 
         def src(key_or_obj):
-            return srcs.get(key_or_obj) if isinstance(key_or_obj, str) else key_or_obj
+            o = srcs.get(key_or_obj) if isinstance(key_or_obj, str) else key_or_obj
+            return {**o, "url": fix_cl_url(o["url"], o.get("name") or c["title"])} if isinstance(o, dict) and o.get("url") else o
 
         history = [{"date": h["date"], "text": h["text"], "source": src(h["src"])} for h in ed.get("history", [])]
         history += add.get("history", [])
         out.append({
             "id": c["id"], "court": c["court"], "court_name": c["court_name"], "title": c["title"],
             "docket_number": c["docket_number"], "judge": c.get("judge"), "tz": c.get("tz", "America/New_York"),
-            "links": {"docket": f"{CL}/docket/{newest}/"},
-            "related": c.get("related", []),
+            "links": {"docket": docket_url(newest, c["title"])},
+            "related": [{**r, "url": fix_cl_url(r["url"], r.get("docket", ""))} if r.get("url") else r
+                        for r in c.get("related", [])],
             "status_note": c.get("status_note"),      # e.g. "district case stayed; en banc decision pending"
             "listen": listen,
             **parsed,
@@ -338,12 +386,25 @@ def main() -> None:
                 "author": "Claude (AI)",
             },
             "updated": today if entries else prev.get("updated"),
+            "stale": not entries,              # this run couldn't reach the docket; data is from `updated`
         })
     (TOOLS / "district_ai.json").write_text(json.dumps(ai, indent=1, ensure_ascii=False))
     (DATA / "district.json").write_text(json.dumps({
         "generated_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"), "cases": out},
         indent=1, ensure_ascii=False))
     print(f"wrote {len(out)} district case(s)")
+    stale = [c["title"] for c in out if c["stale"]]
+    summary = os.environ.get("GITHUB_STEP_SUMMARY")
+    if summary:
+        with open(summary, "a") as f:
+            f.write("### District cases\n\n")
+            for c in out:
+                f.write(f"- {'⚠️ NOT refreshed' if c['stale'] else '✅ refreshed'}: {c['title']} "
+                        f"({len(c['recent'])} recent entries, newest {c['recent'][0]['date'] if c['recent'] else '—'})\n")
+            for m in failures:
+                f.write(f"\n> {m}\n")
+    if stale:
+        print(f"::error title=District cases::Could not refresh {len(stale)} of {len(out)} case(s): {'; '.join(stale)}")
 
 
 if __name__ == "__main__":

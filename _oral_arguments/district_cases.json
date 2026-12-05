@@ -23,7 +23,7 @@
       "court": "ilnd",
       "court_name": "U.S. District Court for the Northern District of Illinois",
       "courtlistener_docket": 71795256,
-      "courtlistener_dockets": [71795281, 71795960, 71795961, 71795962, 71795963, 71795964],
+      "courtlistener_dockets": [71795281, 71795961],
       "docket_number": "1:25-cr-00693",
       "title": "United States v. Abughazaleh et al. (the “Broadview Six”)",
       "judge": "April M. Perry",
@@ -49,7 +49,7 @@
           "label": "Consolidated with",
           "court": "D.D.C.",
           "docket": "1:26-cv-03838 (District of Columbia and Virginia v. National Park Service)",
-          "url": "https://www.courtlistener.com/docket/75053865/"
+          "url": "https://www.courtlistener.com/docket/75053865/district-of-columbia-v-national-park-service/"
         }
       ]
     },
@@ -68,7 +68,7 @@
           "label": "Government's mandamus petition, reheard by the full court",
           "court": "D.C. Circuit",
           "docket": "25-5452 (In re Trump)",
-          "url": "https://www.courtlistener.com/docket/72029089/"
+          "url": "https://www.courtlistener.com/docket/72029089/in-re-trump/"
         }
       ]
     }
