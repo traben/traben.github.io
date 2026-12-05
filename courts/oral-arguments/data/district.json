@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T20:57:50+00:00",
+ "generated_at": "2026-12-05T00:18:31+00:00",
  "cases": [
   {
    "id": "dcd-26-cv-477",
@@ -10,7 +10,7 @@
    "judge": "Ana C. Reyes",
    "tz": "America/New_York",
    "links": {
-    "docket": "https://www.courtlistener.com/docket/72278895/"
+    "docket": "https://www.courtlistener.com/docket/72278895/d-c-preservation-league-v-department-of-the-interior/"
    },
    "related": [
     {
@@ -28,24 +28,6 @@
    },
    "hearings": [
     {
-     "date": "2026-11-13",
-     "type": "Motion Hearing",
-     "time": null,
-     "room": null,
-     "status": "held",
-     "public_line": false,
-     "noticed": "2026-11-13"
-    },
-    {
-     "date": "2026-11-13",
-     "type": "Reyes",
-     "time": null,
-     "room": null,
-     "status": "held",
-     "public_line": false,
-     "noticed": "2026-11-16"
-    },
-    {
      "date": "2026-12-08",
      "type": "Preliminary Injunction Hearing",
      "time": "10:00",
@@ -56,10 +38,6 @@
     }
    ],
    "deadlines": [
-    {
-     "date": "2026-12-04",
-     "what": "The Court further ORDERS that Plaintiffs deliver jointly prepared key cases binders, which include only cases not included in previous key cases binders, to Chambers by 2:00 p.m. o…"
-    },
     {
      "date": "2026-12-06",
      "what": "Response"
@@ -102,6 +80,12 @@
     }
    ],
    "recent": [
+    {
+     "date": "2026-12-04",
+     "entry": 180,
+     "text": "ORDER. The Court intends to take judicial notice of certain social media posts. See Order and Exhibit for details. Signed by Judge Ana C. Reyes on 12/4/2026. (Attachments: # 1 Exhibit Posts) (lcacr3) (Entered: 12/04/2026)",
+     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289401/gov.uscourts.dcd.289401.180.0.pdf"
+    },
     {
      "date": "2026-12-03",
      "entry": 179,
@@ -155,12 +139,6 @@
      "entry": 174,
      "text": "NOTICE by JESSICA BOWRON, DOUG BURGUM, DEPARTMENT OF INTERIOR, NATIONAL PARK SERVICE (Attachments: # 1 Declaration of Dr. Kevin Griess)(Robertson, Michael) (Entered: 11/20/2026)",
      "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289401/gov.uscourts.dcd.289401.174.0.pdf"
-    },
-    {
-     "date": "2026-11-20",
-     "entry": 173,
-     "text": "Memorandum in opposition to re 166 MOTION for Discovery filed by JESSICA BOWRON, DOUG BURGUM, DEPARTMENT OF INTERIOR, NATIONAL PARK SERVICE. (Robertson, Michael) (Entered: 11/20/2026)",
-     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289401/gov.uscourts.dcd.289401.173.0.pdf"
     }
    ],
    "brief": {
@@ -321,7 +299,8 @@
     "through": "2026-10-30",
     "author": "Claude (AI)"
    },
-   "updated": "2026-12-04"
+   "updated": "2026-12-05",
+   "stale": false
   },
   {
    "id": "ilnd-25-cr-693",
@@ -332,7 +311,7 @@
    "judge": "April M. Perry",
    "tz": "America/Chicago",
    "links": {
-    "docket": "https://www.courtlistener.com/docket/71795256/"
+    "docket": "https://www.courtlistener.com/docket/71795281/united-states-v-abughazaleh/"
    },
    "related": [],
    "status_note": null,
@@ -342,9 +321,57 @@
     "source": "https://www.ilnd.uscourts.gov/",
     "source_label": "Court's site"
    },
-   "hearings": [],
-   "deadlines": [],
+   "hearings": [
+    {
+     "date": "2026-11-16",
+     "type": "Status hearing",
+     "time": null,
+     "room": null,
+     "status": "held",
+     "public_line": false,
+     "noticed": "2026-11-16"
+    },
+    {
+     "date": "2026-12-02",
+     "type": "Hearing",
+     "time": null,
+     "room": null,
+     "status": "held",
+     "public_line": false,
+     "noticed": "2026-12-02"
+    }
+   ],
+   "deadlines": [
+    {
+     "date": "2026-12-08",
+     "what": "Settlement position submissions are due by 12/08/2026, and should be emailed to the Court at Settlement_Correspondence_McShain@ilnd.uscourts.gov."
+    },
+    {
+     "date": "2026-12-10",
+     "what": "The Government is asked to submit by 12/10/2026 any written explanation for why the metadata provided to the Court indicates that the grand jury transcript email to U.S. Attorney B…"
+    },
+    {
+     "date": "2026-12-17",
+     "what": "To the extent there are arguments that any Intervenor would like to make about what the Court should (or should not) do in light of the facts, the Intervenors may file written posi…"
+    },
+    {
+     "date": "2027-01-04",
+     "what": "Sharp are due by 01/04/2027."
+    }
+   ],
    "recent": [
+    {
+     "date": "2026-12-04",
+     "entry": 337,
+     "text": "TRANSCRIPT OF PROCEEDINGS as to Michael Rabbitt, Katherine Marie Abughazaleh, Andre Martin, Catherine Sharp, Brian Straw, Joselyn Walsh held on December 2, 2026, before the Honorable April M. Perry. Order Number: 58688. Court Reporter Contact Information: Noreen Resendez, noreen_resendez@ilnd.uscourts.gov,312.582.5267.IMPORTANT: The transcript may be viewed at the court's public terminal or purchased through the Court Reporter/Transcriber before the deadline for Release of Transcript Restriction. After that date it may be obtained through the Court Reporter/Transcriber or PACER. For further in…",
+     "doc": null
+    },
+    {
+     "date": "2026-12-02",
+     "entry": 336,
+     "text": "MINUTE entry before the Honorable April M. Perry: Hearing held 12/2/2026. Intervenors U.S. Attorney Andrew Boutros, AUSA Matthew Skiba, AUSA Andres Almendarez, and AUSA William Hogan all testified. The Government is asked to submit by 12/10/2026 any written explanation for why the metadata provided to the Court indicates that the grand jury transcript email to U.S. Attorney Boutros on 10/14/2025 was \"Status: Unread\" in light of U.S. Attorney Boutros's testimony regarding the email. Finally, the Court promised the Intervenors that they would have an opportunity to present evidence in mitigation…",
+     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488591/gov.uscourts.ilnd.488591.336.0.pdf"
+    },
     {
      "date": "2026-12-02",
      "entry": 335,
@@ -355,7 +382,7 @@
      "date": "2026-12-01",
      "entry": 334,
      "text": "NOTICE of Motion by Darryl A. Goldberg for presentment of motion for leave to, 333 before Honorable April M. Perry on 12/2/2026 at 08:00 AM. (Goldberg, Darryl) (Entered: 12/01/2026)",
-     "doc": null
+     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488591/gov.uscourts.ilnd.488591.334.0.pdf"
     },
     {
      "date": "2026-12-01",
@@ -367,7 +394,7 @@
      "date": "2026-12-01",
      "entry": 332,
      "text": "ATTORNEY Appearance for USA byDarryl A. Goldberg for non-party intervenor Andrew S. Boutros (Goldberg, Darryl) (Entered: 12/01/2026)",
-     "doc": null
+     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488591/gov.uscourts.ilnd.488591.332.0.pdf"
     },
     {
      "date": "2026-12-01",
@@ -392,18 +419,6 @@
      "entry": 328,
      "text": "RESPONSE by William Baude to response 285, order on motion for leave,,,,,,,, order on motion for miscellaneous relief,,,,,,,,,,,,,,,,,,,,,,,, order on motion for exparte,,,,,,,,,,,,,,,, motion hearing,,,,,,,, set deadlines,,,,,,, 270 Amicus Brief on the Constitutionality of Rule 42 (Baude, William) (Entered: 11/30/2026)",
      "doc": "https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488593/gov.uscourts.ilnd.488593.328.0.pdf"
-    },
-    {
-     "date": "2026-11-27",
-     "entry": 327,
-     "text": "MINUTE entry before the Honorable April M. Perry: The Court has received testimonial proffers from the three intervenors regarding matters over which the Government asserts privilege. The Court has also received three letters from the Government explaining its claims of privilege. The Court will issue a written ruling on privilege on 12/2/2026 by 8:00 a.m. Prior to commencing the testimonial portion of the hearing, the Court will meet separately with each of the intervenors, their counsel, and the Government to discuss whether there are any questions regarding the Court's ruling and what speci…",
-     "doc": null
-    },
-    {
-     "date": "2026-11-25",
-     "entry": 326,
-     "text": "NOTICE of in Camera Responses Regarding Privilege Assertions by USA as to Michael Rabbitt, Katherine Marie Abughazaleh, Andre Martin, Catherine Sharp, Brian Straw, Joselyn Walsh (Carneiro, Henrique) (Entered: 11/25/2026)",
-     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488593/gov.uscourts.ilnd.488593.326.0.pdf"
     }
    ],
    "brief": {
@@ -509,7 +524,7 @@
       "text": "The judge lets Hogan and Skiba take part through their own lawyers, rules out cross-examination, and keeps Nov. 16 unless everyone agrees on another date by Nov. 24. The government's deadline to produce documents is extended to Nov. 9.",
       "source": {
        "name": "Docket, via CourtListener",
-       "url": "https://www.courtlistener.com/docket/71795256/"
+       "url": "https://www.courtlistener.com/docket/71795256/united-states-v-rabbitt/"
       }
      },
      {
@@ -517,14 +532,15 @@
       "text": "The government files its submission in response to the judge's request for evidence (Dkt. 302).",
       "source": {
        "name": "Docket, via CourtListener",
-       "url": "https://www.courtlistener.com/docket/71795256/"
+       "url": "https://www.courtlistener.com/docket/71795256/united-states-v-rabbitt/"
       }
      }
     ],
     "through": "2026-11-09",
     "author": "Claude (AI)"
    },
-   "updated": "2026-12-04"
+   "updated": "2026-12-05",
+   "stale": false
   },
   {
    "id": "dcd-26-cv-544",
@@ -535,21 +551,82 @@
    "judge": "Tanya S. Chutkan",
    "tz": "America/New_York",
    "links": {
-    "docket": "https://www.courtlistener.com/docket/72301112/"
+    "docket": "https://www.courtlistener.com/docket/72301112/lemmon-v-trump/"
    },
    "related": [
     {
      "label": "Consolidated with",
      "court": "D.D.C.",
      "docket": "1:26-cv-03838 (District of Columbia and Virginia v. National Park Service)",
-     "url": "https://www.courtlistener.com/docket/75053865/"
+     "url": "https://www.courtlistener.com/docket/75053865/district-of-columbia-v-national-park-service/"
     }
    ],
    "status_note": null,
    "listen": null,
    "hearings": [],
    "deadlines": [],
-   "recent": [],
+   "recent": [
+    {
+     "date": "2026-12-04",
+     "entry": 141,
+     "text": "NOTICE OF APPEAL TO DC CIRCUIT COURT as to 101 Order on Motion to Clarify,, Order on Motion to Modify, 140 Memorandum & Opinion, 139 Order on Motion for Preliminary Injunction,,,,,, Order on Motion to Stay, by EXECUTIVE OFFICE OF THE PRESIDENT OF THE UNITED STATES, DEPARTMENT OF THE INTERIOR, VINCE HALEY, DOUG BURGUM, JESSICA BOWRON, NATIONAL PARK SERVICE, DONALD J. TRUMP. Fee Status: No Fee Paid. (Sawyer, Michael) (Entered: 12/04/2026)",
+     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289572/gov.uscourts.dcd.289572.141.0.pdf"
+    },
+    {
+     "date": "2026-12-03",
+     "entry": 140,
+     "text": "MEMORANDUM OPINION re: The Lemmon Plaintiffs'  115  Motion for Preliminary Injunction and the District of Columbia and the Commonwealth of Virginia's  117  Motion for Preliminary Injunction and Motion to Stay. Signed by Judge Tanya S. Chutkan on 12/3/2026. (lcmh)",
+     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289572/gov.uscourts.dcd.289572.140.0.pdf"
+    },
+    {
+     "date": "2026-12-03",
+     "entry": 139,
+     "text": "ORDER: The Lemmon Plaintiffs' 115 Motion for Preliminary Injunction and the District of Columbia and the Commonwealth of Virginia's 117 Motion for Preliminary Injunction and Motion to Stay are each GRANTED, for the reasons set forth in the accompanying Memorandum Opinion. See Order for further details. Signed by Judge Tanya S. Chutkan on 12/3/2026. (lcmh) (Entered: 12/03/2026)",
+     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289572/gov.uscourts.dcd.289572.139.0.pdf"
+    },
+    {
+     "date": "2026-12-03",
+     "entry": 138,
+     "text": "ORDER: The Kennedy Intervenors' Motion to Intervene, Case No. 26-cv-3838, 9, is GRANTED. The Motion to Join and Supplement the Pending Motions for Preliminary Injunction, Case No. 26-cv-544, 124, is GRANTED. The Motion for Leave to File Reply, Case No. 26-cv-544, 133, is GRANTED. The Clerk of the Court shall docket the Kennedy Intervenors' Complaint, Case No. 26-cv-3838, [9-1], and the Kennedy Intervenors' Reply, Case No. 26-cv-544, [133-1], as new and separate docket entries. See Order for further details. Signed by Judge Tanya S. Chutkan on 12/3/2026. (lctr) (Entered: 12/03/2026)",
+     "doc": null
+    },
+    {
+     "date": "2026-12-03",
+     "entry": 137,
+     "text": "ORDER: The Lemmon Plaintiffs' 112 Motion for Leave to File Supplemental Complaint is GRANTED. The Clerk of the Court shall docket the Supplemental Complaint [112-2] as a new and separate docket entry. See Order for further details. Signed by Judge Tanya S. Chutkan on 12/3/2026. (lcmh) (Entered: 12/03/2026)",
+     "doc": null
+    },
+    {
+     "date": "2026-12-03",
+     "entry": 136,
+     "text": "RESPONSE re 133 MOTION for Leave to File Reply to Opposition to Motions to Intervene and Join and Supplement Motions for PI re 131 Response to motion, filed by JESSICA BOWRON, DOUG BURGUM, DEPARTMENT OF THE INTERIOR, EXECUTIVE OFFICE OF THE PRESIDENT OF THE UNITED STATES, VINCE HALEY, NATIONAL PARK SERVICE, DONALD J. TRUMP. (Sawyer, Michael) (Entered: 12/03/2026)",
+     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289572/gov.uscourts.dcd.289572.136.0_1.pdf"
+    },
+    {
+     "date": "2026-11-25",
+     "entry": 135,
+     "text": "NOTICE of Withdrawal by VIETNAM VETERANS OF AMERICA re (93 in 1:26-cv-00544-TSC) Amicus Brief Associated Cases: 1:26-cv-00544-TSC, 1:26-cv-03838-TSC(Norris, Cameron) (Entered: 11/25/2026)",
+     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289572/gov.uscourts.dcd.289572.135.0_1.pdf"
+    },
+    {
+     "date": "2026-11-21",
+     "entry": 134,
+     "text": "NOTICE OF SUPPLEMENTAL AUTHORITY by SHAUN BYRNES, COMMONWEALTH OF VIRGINIA, DISTRICT OF COLUMBIA, JON GUNDERSEN, MICHAEL LEMMON, CALDER LOTH (Attachments: # 1 Exhibit - Supplemental Authority)(Reddy, Karthik) (Entered: 11/21/2026)",
+     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289572/gov.uscourts.dcd.289572.134.0.pdf"
+    },
+    {
+     "date": "2026-11-19",
+     "entry": 133,
+     "text": "MOTION for Leave to File Reply to Opposition to Motions to Intervene and Join and Supplement Motions for PI re 131 Response to motion, by CHRISTOPHER G. KENNEDY, COURTNEY KENNEDY, EDWARD M. KENNEDY, JR, HON. JOSEPH P. KENNEDY, II, HON. JOSEPH P. KENNEDY, III, KERRY KENNEDY, MAXWELL TAYLOR KENNEDY, RORY KENNEDY, HON. KATHLEEN KENNEDY TOWNSEND. (Attachments: # 1 Exhibit)(Eisen, Norman) (Entered: 11/19/2026)",
+     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289572/gov.uscourts.dcd.289572.133.0.pdf"
+    },
+    {
+     "date": "2026-11-18",
+     "entry": 132,
+     "text": "ORDER: The Temporary Restraining Order issued on November 5, 2026 110 and set to expire on November 19, 2026 is hereby extended by 14 days, through December 3, 2026. See Order for further details. Signed by Judge Tanya S. Chutkan on 11/18/2026. (lcmh) (Entered: 11/18/2026)",
+     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289572/gov.uscourts.dcd.289572.132.0_4.pdf"
+    }
+   ],
    "brief": {
     "overview": "The administration plans a 250-foot arch, a 166-foot arch topped by gilded figures, with an observation deck, in the middle of Memorial Circle, between the Lincoln Memorial and Arlington National Cemetery. Three Vietnam veterans and an architectural historian sued in February 2026, arguing the project skips the Commemorative Works Act, which requires Congress to authorize new memorials on federal land in the capital area, along with historic-preservation and environmental reviews. In October, the District of Columbia and Virginia filed their own suit, which Judge Tanya Chutkan combined with the first. On Nov. 5, hours after the National Capital Planning Commission approved the final plans 8–4, she issued a temporary restraining order barring construction and site work. She found D.C. and Virginia likely to win their claim that the arch is a commemorative work Congress never authorized, and likely to have standing because of traffic and other costs. Briefing on a longer-lasting preliminary injunction ends Nov. 18.",
     "question_plain": "Can the administration build a 250-foot triumphal arch at Memorial Circle without approval from Congress and the reviews federal law requires for new monuments in the capital?",
@@ -661,7 +738,7 @@
       "text": "The District of Columbia and Virginia sue the National Park Service and Interior Department and ask for a restraining order; the cases are consolidated.",
       "source": {
        "name": "D.C. and Virginia docket, via CourtListener",
-       "url": "https://www.courtlistener.com/docket/75053865/"
+       "url": "https://www.courtlistener.com/docket/75053865/district-of-columbia-v-national-park-service/"
       }
      },
      {
@@ -685,14 +762,15 @@
       "text": "Schedule set for preliminary injunction briefing: motions Nov. 10, the government's response Nov. 16, replies by 2 p.m. Nov. 18.",
       "source": {
        "name": "Docket, via CourtListener",
-       "url": "https://www.courtlistener.com/docket/72301112/"
+       "url": "https://www.courtlistener.com/docket/72301112/lemmon-v-trump/"
       }
      }
     ],
     "through": "2026-11-09",
     "author": "Claude (AI)"
    },
-   "updated": null
+   "updated": "2026-12-05",
+   "stale": false
   },
   {
    "id": "dcd-25-cv-766",
@@ -703,19 +781,38 @@
    "judge": "James E. Boasberg",
    "tz": "America/New_York",
    "links": {
-    "docket": "https://www.courtlistener.com/docket/69741724/"
+    "docket": "https://www.courtlistener.com/docket/69741724/j-g-g-v-trump/"
    },
    "related": [
     {
      "label": "Government's mandamus petition, reheard by the full court",
      "court": "D.C. Circuit",
      "docket": "25-5452 (In re Trump)",
-     "url": "https://www.courtlistener.com/docket/72029089/"
+     "url": "https://www.courtlistener.com/docket/72029089/in-re-trump/"
     }
    ],
    "status_note": "The district case is on hold. The full D.C. Circuit heard argument on Sept. 29, 2026, on whether the contempt inquiry may go on; its decision is pending.",
    "listen": null,
-   "hearings": [],
+   "hearings": [
+    {
+     "date": "2025-03-17",
+     "type": "Miscellaneous Hearing",
+     "time": "17:00",
+     "room": "Courtroom 22A",
+     "status": "scheduled",
+     "public_line": false,
+     "noticed": "2025-03-17"
+    },
+    {
+     "date": "2025-03-21",
+     "type": "Motion Hearing",
+     "time": "14:30",
+     "room": null,
+     "status": "scheduled",
+     "public_line": false,
+     "noticed": "2025-03-17"
+    }
+   ],
    "deadlines": [],
    "recent": [
     {
@@ -866,7 +963,7 @@
       "text": "On the government's petition for mandamus (No. 25-5452), the D.C. Circuit temporarily halts the inquiry.",
       "source": {
        "name": "D.C. Circuit docket No. 25-5452, via CourtListener",
-       "url": "https://www.courtlistener.com/docket/72029089/"
+       "url": "https://www.courtlistener.com/docket/72029089/in-re-trump/"
       }
      },
      {
@@ -882,7 +979,7 @@
       "text": "The full D.C. Circuit vacates the panel ruling and agrees to rehear the case; the temporary halt stays in place.",
       "source": {
        "name": "D.C. Circuit docket No. 25-5452, via CourtListener",
-       "url": "https://www.courtlistener.com/docket/72029089/"
+       "url": "https://www.courtlistener.com/docket/72029089/in-re-trump/"
       }
      },
      {
@@ -890,14 +987,15 @@
       "text": "The full court hears argument (Brett Shumate for the government, Lee Gelernt of the ACLU for the plaintiffs). The decision is pending.",
       "source": {
        "name": "D.C. Circuit docket No. 25-5452, via CourtListener",
-       "url": "https://www.courtlistener.com/docket/72029089/"
+       "url": "https://www.courtlistener.com/docket/72029089/in-re-trump/"
       }
      }
     ],
     "through": "2026-11-09",
     "author": "Claude (AI)"
    },
-   "updated": "2026-12-04"
+   "updated": "2026-12-05",
+   "stale": false
   }
  ]
 }

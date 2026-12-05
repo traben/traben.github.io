@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T20:55:14+00:00",
+  "generated_at": "2026-12-05T00:14:44+00:00",
   "window_days": 10,
   "source": "CourtListener oral argument search (Free Law Project)",
   "cases": [
@@ -52,6 +52,36 @@
       "duration_sec": 2883,
       "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/04/humana_v._hhs_cl.mp3",
       "page": "https://www.courtlistener.com/audio/107911/humana-v-hhs/"
+    },
+    {
+      "id": "cl-107912",
+      "court": "ca9",
+      "docket": "25-5683",
+      "title": "Allied World National Assurance Company v. NHC, Inc.",
+      "date": "2026-12-04",
+      "duration_sec": 1873,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/04/allied_world_national_assurance_company_v._nhc_inc._cl.mp3",
+      "page": "https://www.courtlistener.com/audio/107912/allied-world-national-assurance-company-et-al-v-nhc-inc/"
+    },
+    {
+      "id": "cl-107914",
+      "court": "ca9",
+      "docket": "25-6293",
+      "title": "Kagawa v. Hawaii County Police Department",
+      "date": "2026-12-04",
+      "duration_sec": 1950,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/04/kagawa_v._hawaii_county_police_department_cl.mp3",
+      "page": "https://www.courtlistener.com/audio/107914/kagawa-v-hawaii-county-police-department-et-al/"
+    },
+    {
+      "id": "cl-107913",
+      "court": "ca9",
+      "docket": "25-7692",
+      "title": "Makai Ranch, LLC v. City and County of Honolulu",
+      "date": "2026-12-04",
+      "duration_sec": 2100,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/04/makai_ranch_llc_v._city_and_county_of_honolulu_cl.mp3",
+      "page": "https://www.courtlistener.com/audio/107913/makai-ranch-llc-et-al-v-city-and-county-of-honolulu-et-al/"
     },
     {
       "id": "cl-107889",
@@ -712,36 +742,6 @@
       "duration_sec": 1014,
       "audio_mp3": "https://storage.courtlistener.com/mp3/2026/11/25/united_states_v._palleschi_cl.mp3",
       "page": "https://www.courtlistener.com/audio/107828/united-states-v-palleschi/"
-    },
-    {
-      "id": "cl-107827",
-      "court": "ca2",
-      "docket": "26-2516 mtn",
-      "title": "Cumulus Media New Holdings Inc. v. the Nielsen Company (US), LLC",
-      "date": "2026-11-24",
-      "duration_sec": 2288,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/11/24/cumulus_media_new_holdings_inc._v._the_nielsen_company_us_llc_cl.mp3",
-      "page": "https://www.courtlistener.com/audio/107827/cumulus-media-new-holdings-inc-v-the-nielsen-company-us-llc/"
-    },
-    {
-      "id": "cl-107826",
-      "court": "ca2",
-      "docket": "26-264",
-      "title": "Goldstein v. Gabbit, LLC",
-      "date": "2026-11-24",
-      "duration_sec": 1376,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/11/24/goldstein_v._gabbit_llc_cl.mp3",
-      "page": "https://www.courtlistener.com/audio/107826/goldstein-v-gabbit-llc/"
-    },
-    {
-      "id": "cl-107825",
-      "court": "ca2",
-      "docket": "25-1718",
-      "title": "United States v. Sterritt, Jr.",
-      "date": "2026-11-24",
-      "duration_sec": 1496,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/11/24/united_states_v._sterritt_jr._cl.mp3",
-      "page": "https://www.courtlistener.com/audio/107825/united-states-v-sterritt-jr/"
     }
   ]
 }
