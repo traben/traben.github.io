@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T02:59:36+00:00",
+ "generated_at": "2026-12-05T20:36:46+00:00",
  "courts": [
   "ca1",
   "ca4",
@@ -833,27 +833,6 @@
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
   {
-   "id": "ca9-21-1009-2026-12-01",
-   "court": "ca9",
-   "docket": "21-1009",
-   "title": "Liu v. Blanche",
-   "date": "2026-12-01",
-   "time_local": "09:30",
-   "tz": "Pacific/Honolulu",
-   "location": "Honolulu",
-   "room": "Courtroom 8",
-   "origin": "Immigration · HI",
-   "issue": null,
-   "notes": null,
-   "panel": null,
-   "no_argument": true,
-   "links": {
-    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-12-01&loc=HODC",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
-   },
-   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
-  },
-  {
    "id": "ca9-21-874-2026-12-01",
    "court": "ca9",
    "docket": "21-874",
@@ -1568,27 +1547,6 @@
     "live": "https://www.ca5.uscourts.gov/live-streams"
    },
    "live_note": null
-  },
-  {
-   "id": "ca9-21-1298-2026-12-02",
-   "court": "ca9",
-   "docket": "21-1298",
-   "title": "Chen v. Blanche",
-   "date": "2026-12-02",
-   "time_local": "09:30",
-   "tz": "Pacific/Honolulu",
-   "location": "Honolulu",
-   "room": "Courtroom 8",
-   "origin": "Immigration · HI",
-   "issue": null,
-   "notes": null,
-   "panel": null,
-   "no_argument": true,
-   "links": {
-    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-12-02&loc=HODC",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
-   },
-   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
   {
    "id": "ca9-21-70397-2026-12-02",
