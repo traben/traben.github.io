@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T07:11:37+00:00",
+ "generated_at": "2026-12-08T23:40:23+00:00",
  "courts": [
   "ca1",
   "ca4",
@@ -4752,7 +4752,7 @@
     "10 min per side",
     "No. 3 on the day's list"
    ],
-   "panel": null,
+   "panel": "Ilana Diamond Rovner, Doris L. Pryor, Nancy L. Maldonado",
    "no_argument": false,
    "links": {
     "calendar": "https://media.ca7.uscourts.gov/cgi-bin/oralArgCal/getOralArgCalendar.pl?DateKey=2026-12-08&CourtRoom=both",
@@ -4777,7 +4777,7 @@
     "15 min per side",
     "No. 1 on the day's list"
    ],
-   "panel": null,
+   "panel": "Ilana Diamond Rovner, Doris L. Pryor, Nancy L. Maldonado",
    "no_argument": false,
    "links": {
     "calendar": "https://media.ca7.uscourts.gov/cgi-bin/oralArgCal/getOralArgCalendar.pl?DateKey=2026-12-08&CourtRoom=both",
@@ -4802,7 +4802,7 @@
     "15 min per side",
     "No. 2 on the day's list"
    ],
-   "panel": null,
+   "panel": "Ilana Diamond Rovner, Doris L. Pryor, Nancy L. Maldonado",
    "no_argument": false,
    "links": {
     "calendar": "https://media.ca7.uscourts.gov/cgi-bin/oralArgCal/getOralArgCalendar.pl?DateKey=2026-12-08&CourtRoom=both",
@@ -4827,7 +4827,7 @@
     "10 min per side",
     "No. 4 on the day's list"
    ],
-   "panel": null,
+   "panel": "Ilana Diamond Rovner, Doris L. Pryor, Nancy L. Maldonado",
    "no_argument": false,
    "links": {
     "calendar": "https://media.ca7.uscourts.gov/cgi-bin/oralArgCal/getOralArgCalendar.pl?DateKey=2026-12-08&CourtRoom=both",
@@ -4852,7 +4852,7 @@
     "15 min per side",
     "No. 6 on the day's list"
    ],
-   "panel": null,
+   "panel": "Michael B. Brennan, Doris L. Pryor, Nancy L. Maldonado",
    "no_argument": false,
    "links": {
     "calendar": "https://media.ca7.uscourts.gov/cgi-bin/oralArgCal/getOralArgCalendar.pl?DateKey=2026-12-08&CourtRoom=both",
@@ -5977,7 +5977,7 @@
    "id": "ca9-26-631-2026-12-08",
    "court": "ca9",
    "docket": "26-631",
-   "title": "Vail, et al. v. Dunleavy, et al.",
+   "title": "Vail, et al. v. Kreiss-Tomkins, et al.",
    "date": "2026-12-08",
    "time_local": "09:30",
    "tz": "America/Los_Angeles",
@@ -13237,7 +13237,7 @@
    "notes": null,
    "no_argument": false,
    "links": {
-    "calendar": "https://www.ca11.uscourts.gov/sites/default/files/special_hearings/25-10417_CAL%28DP%29_Stallworth.pdf",
+    "calendar": "https://www.ca11.uscourts.gov/sites/default/files/special_hearings/25-10417_CAL_Stallworth.pdf",
     "live": "https://video.ibm.com/channel/ggNZ2kD8k2x"
    },
    "live_note": null
@@ -16360,29 +16360,6 @@
    "live_note": null
   },
   {
-   "id": "ca5-26-60126-2027-01-08",
-   "court": "ca5",
-   "docket": "26-60126",
-   "title": "Dmitrii Bespiatykh, Petitioner v. Todd Blanche.",
-   "date": "2027-01-08",
-   "time_local": "09:00",
-   "tz": "America/Chicago",
-   "location": "New Orleans, LA",
-   "room": "En Banc Courtroom",
-   "origin": "Immigration · Board of Immigration Appeals",
-   "issue": null,
-   "notes": [
-    "20 min per side"
-   ],
-   "panel": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca5.uscourts.gov/court-calendars/sitting?d=2027-01-08",
-    "live": "https://www.ca5.uscourts.gov/live-streams"
-   },
-   "live_note": null
-  },
-  {
    "id": "cafc-25-1648-2027-01-08",
    "court": "cafc",
    "docket": "25-1648",
@@ -16663,6 +16640,29 @@
    "live_note": null
   },
   {
+   "id": "ca5-26-60126-2027-01-11",
+   "court": "ca5",
+   "docket": "26-60126",
+   "title": "Dmitrii Bespiatykh, Petitioner v. Todd Blanche.",
+   "date": "2027-01-11",
+   "time_local": "14:00",
+   "tz": "America/Chicago",
+   "location": "New Orleans, LA",
+   "room": "En Banc Courtroom V",
+   "origin": "Immigration · Board of Immigration Appeals",
+   "issue": null,
+   "notes": [
+    "20 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca5.uscourts.gov/court-calendars/sitting?d=2027-01-11",
+    "live": "https://www.ca5.uscourts.gov/live-streams"
+   },
+   "live_note": null
+  },
+  {
    "id": "ca9-20-70844-2027-01-11",
    "court": "ca9",
    "docket": "20-70844",
@@ -16789,11 +16789,9 @@
    "room": "Courtroom 3",
    "origin": "Social Security · S. CA",
    "issue": null,
-   "notes": [
-    "10 min per side"
-   ],
+   "notes": null,
    "panel": null,
-   "no_argument": false,
+   "no_argument": true,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-01-11&loc=PAS",
     "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"

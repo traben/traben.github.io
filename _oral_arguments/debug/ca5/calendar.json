@@ -1091,9 +1091,29 @@
        "perSide": 20,
        "submitted": false,
        "specialNote": null
-      },
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-11",
+   "notes": [],
+   "panelVisible": false,
+   "panels": [
+    {
+     "city": "New Orleans, LA",
+     "room": "En Banc Courtroom V",
+     "building": "VIDEO CONFERENCE",
+     "amPm": "p",
+     "judges": [],
+     "chief": null,
+     "notes": [],
+     "now": null,
+     "streamUrl": "https://5thcircuit.streamguys1.com/enbanc",
+     "cases": [
       {
-       "time": "09:00",
+       "time": "14:00",
        "docket": "26-60126",
        "caption": "Dmitrii Bespiatykh, Petitioner v. Todd Blanche.",
        "nature": "Immigration",
