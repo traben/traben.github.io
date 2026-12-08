@@ -1,5 +1,5 @@
 {
- "today": "2026-12-06",
+ "today": "2026-12-07",
  "days": [
   {
    "date": "2026-12-01",
@@ -1173,6 +1173,37 @@
        "natureClass": "cr",
        "origin": "Western District of Texas, Austin",
        "perSide": 30,
+       "submitted": false,
+       "specialNote": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-02-02",
+   "notes": [],
+   "panelVisible": false,
+   "panels": [
+    {
+     "city": "New Orleans, LA",
+     "room": "West Courtroom",
+     "building": "265",
+     "amPm": "p",
+     "judges": [],
+     "chief": null,
+     "notes": [],
+     "now": null,
+     "streamUrl": "https://5thcircuit.streamguys1.com/west",
+     "cases": [
+      {
+       "time": "14:00",
+       "docket": "24-60223",
+       "caption": "AT&T, Petitioner v. Federal Communications Commission, Et Al.",
+       "nature": "Agency",
+       "natureClass": "agc",
+       "origin": "Federal Communications Commission",
+       "perSide": 20,
        "submitted": false,
        "specialNote": null
       }
