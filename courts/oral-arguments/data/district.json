@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T20:40:56+00:00",
+ "generated_at": "2026-12-08T07:12:57+00:00",
  "cases": [
   {
    "id": "dcd-26-cv-477",
@@ -33,23 +33,11 @@
      "time": "10:00",
      "room": "Courtroom 12",
      "status": "scheduled",
-     "public_line": false,
+     "public_line": true,
      "noticed": "2026-11-24"
     }
    ],
    "deadlines": [
-    {
-     "date": "2026-12-06",
-     "what": "Response"
-    },
-    {
-     "date": "2026-12-06",
-     "what": "Defendants' opposition is due by 5:00 p.m. on December 6, 2026."
-    },
-    {
-     "date": "2026-12-07",
-     "what": "Reply"
-    },
     {
      "date": "2026-12-10",
      "what": "Defendants' Brief"
@@ -67,10 +55,6 @@
      "what": "Response to 175"
     },
     {
-     "date": "2026-12-21",
-     "what": "Plaintiffs shall respond to Defendants' 175 Motion for Summary Judgment on or before December 21, 2026."
-    },
-    {
      "date": "2026-12-23",
      "what": "Plaintiffs' Response to Brief"
     },
@@ -81,10 +65,28 @@
    ],
    "recent": [
     {
+     "date": "2026-12-07",
+     "entry": 182,
+     "text": "REPLY to opposition to motion re 176 Motion for Preliminary Injunction,,, Motion to Stay,, filed by DC PRESERVATION LEAGUE, ALEX DICKSON, DAVE ROBERTS. (Bardwell, Will) (Entered: 12/07/2026)",
+     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289401/gov.uscourts.dcd.289401.182.0.pdf"
+    },
+    {
+     "date": "2026-12-07",
+     "entry": null,
+     "text": "MINUTE ORDER. The preliminary injunction hearing set for 10:00 a.m. on Tuesday, December 8, 2026, will be held in-person in Courtroom 12. Consistent with the Court's prior Minute Order on November 23, 2026, the Court ORDERS that Jessica Bowron appear in-person at the hearing to present sworn testimony.The hearing will be accessible to the public via the Court's public access dial-in line, except for when sworn testimony is taken. The Court will begin the hearing by taking sworn testimony. The public access telephone number is 833-990-9400, and the access code is 787605272. It is ORDERED that t…",
+     "doc": null
+    },
+    {
+     "date": "2026-12-06",
+     "entry": 181,
+     "text": "Memorandum in opposition to re 176 MOTION for Preliminary Injunction or, Alternatively, a Stay Under 5 U.S.C. § 705 Against Closure Of East Potomac Park MOTION to Stay and Motion for Stay Pending Appeal filed by JESSICA BOWRON, DOUG BURGUM, DEPARTMENT OF INTERIOR, NATIONAL PARK SERVICE. (Attachments: # 1 Exhibit NCPC Report, # 2 Exhibit CFA Letter)(Robertson, Michael) (Entered: 12/06/2026)",
+     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289401/gov.uscourts.dcd.289401.181.0.pdf"
+    },
+    {
      "date": "2026-12-04",
      "entry": 180,
      "text": "ORDER. The Court intends to take judicial notice of certain social media posts. See Order and Exhibit for details. Signed by Judge Ana C. Reyes on 12/4/2026. (Attachments: # 1 Exhibit Posts) (lcacr3) (Entered: 12/04/2026)",
-     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289401/gov.uscourts.dcd.289401.180.0.pdf"
+     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289401/gov.uscourts.dcd.289401.180.0_1.pdf"
     },
     {
      "date": "2026-12-03",
@@ -121,24 +123,6 @@
      "entry": null,
      "text": "Set/Reset Deadlines/Hearings: Jointly prepared key cases binders due to chambers by 12/4/2026. Motion for Preliminary Injunction due by 12/1/2026. Response due by 12/6/2026. Reply due by 12/7/2026. Preliminary Injunction Hearing set for 12/8/2026 at 10:00 AM in Courtroom 12 before Judge Ana C. Reyes. (zcdw)",
      "doc": null
-    },
-    {
-     "date": "2026-11-23",
-     "entry": null,
-     "text": "Set/Reset Deadlines/Hearings: Defendants' Brief due by 12/10/2026. Plaintiffs' Status Report due by 12/12/2026. Plaintiffs' Response to Brief due by 12/23/2026. Response to 175 due by 12/21/2026. (zcdw)",
-     "doc": null
-    },
-    {
-     "date": "2026-11-23",
-     "entry": null,
-     "text": "MINUTE ORDER granting in part and denying in part 166 Motion for Expedited Discovery and setting briefing schedule. The Court concludes that expedited discovery pertaining to NLT is unwarranted at this time. As such, it DENIES Plaintiff's request to serve the subpoenas attached as Exhibits to Plaintiffs' Motion. Plaintiffs may renew any requests for such discovery in advance of their response to the 75 Motion for Summary Judgment. The Court GRANTS Plaintiffs' request for Jessica Bowron, the Government's primary declarant, to attend the upcoming preliminary injunction hearing and present testim…",
-     "doc": null
-    },
-    {
-     "date": "2026-11-20",
-     "entry": 174,
-     "text": "NOTICE by JESSICA BOWRON, DOUG BURGUM, DEPARTMENT OF INTERIOR, NATIONAL PARK SERVICE (Attachments: # 1 Declaration of Dr. Kevin Griess)(Robertson, Michael) (Entered: 11/20/2026)",
-     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289401/gov.uscourts.dcd.289401.174.0.pdf"
     }
    ],
    "brief": {
@@ -299,7 +283,7 @@
     "through": "2026-10-30",
     "author": "Claude (AI)"
    },
-   "updated": "2026-12-06",
+   "updated": "2026-12-08",
    "stale": false
   },
   {
@@ -361,6 +345,12 @@
    ],
    "recent": [
     {
+     "date": "2026-12-07",
+     "entry": 338,
+     "text": "TRANSCRIPT OF PROCEEDINGS as to Michael Rabbitt, Katherine Marie Abughazaleh, Andre Martin, Catherine Sharp, Brian Straw, Joselyn Walsh held on 12/02/2026, before the Honorable April M. Perry. Order Number: 58688. Court Reporter Contact Information: Noreen Resendez, noreen_resendez@ilnd.uscourts.gov,312.582.5267.IMPORTANT: The transcript may be viewed at the court's public terminal or purchased through the Court Reporter/Transcriber before the deadline for Release of Transcript Restriction. After that date it may be obtained through the Court Reporter/Transcriber or PACER. For further informat…",
+     "doc": null
+    },
+    {
      "date": "2026-12-04",
      "entry": 337,
      "text": "TRANSCRIPT OF PROCEEDINGS as to Michael Rabbitt, Katherine Marie Abughazaleh, Andre Martin, Catherine Sharp, Brian Straw, Joselyn Walsh held on December 2, 2026, before the Honorable April M. Perry. Order Number: 58688. Court Reporter Contact Information: Noreen Resendez, noreen_resendez@ilnd.uscourts.gov,312.582.5267.IMPORTANT: The transcript may be viewed at the court's public terminal or purchased through the Court Reporter/Transcriber before the deadline for Release of Transcript Restriction. After that date it may be obtained through the Court Reporter/Transcriber or PACER. For further in…",
@@ -413,12 +403,6 @@
      "entry": 329,
      "text": "MOTION by USA for Privilege Ruling in Advance of Dec. 2, 2026 Hearing as to Michael Rabbitt, Katherine Marie Abughazaleh, Andre Martin, Catherine Sharp, Brian Straw, Joselyn Walsh re text entry,,,, 327 Presented before District Judge (Woodward, Stanley) (Entered: 11/30/2026)",
      "doc": "https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488593/gov.uscourts.ilnd.488593.329.0.pdf"
-    },
-    {
-     "date": "2026-11-30",
-     "entry": 328,
-     "text": "RESPONSE by William Baude to response 285, order on motion for leave,,,,,,,, order on motion for miscellaneous relief,,,,,,,,,,,,,,,,,,,,,,,, order on motion for exparte,,,,,,,,,,,,,,,, motion hearing,,,,,,,, set deadlines,,,,,,, 270 Amicus Brief on the Constitutionality of Rule 42 (Baude, William) (Entered: 11/30/2026)",
-     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488593/gov.uscourts.ilnd.488593.328.0.pdf"
     }
    ],
    "brief": {
@@ -539,7 +523,7 @@
     "through": "2026-11-09",
     "author": "Claude (AI)"
    },
-   "updated": "2026-12-06",
+   "updated": "2026-12-08",
    "stale": false
   },
   {
@@ -567,6 +551,12 @@
    "deadlines": [],
    "recent": [
     {
+     "date": "2026-12-07",
+     "entry": 145,
+     "text": "Transmission of the Notice of Appeal, Order Appealed (Memorandum Opinion), and Docket Sheet to US Court of Appeals. The Court of Appeals docketing fee was not paid because the appeal was filed by the government re 141 Notice of Appeal to DC Circuit Court,. (zjm) (Entered: 12/07/2026)",
+     "doc": null
+    },
+    {
      "date": "2026-12-04",
      "entry": 141,
      "text": "NOTICE OF APPEAL TO DC CIRCUIT COURT as to 101 Order on Motion to Clarify,, Order on Motion to Modify, 140 Memorandum & Opinion, 139 Order on Motion for Preliminary Injunction,,,,,, Order on Motion to Stay, by EXECUTIVE OFFICE OF THE PRESIDENT OF THE UNITED STATES, DEPARTMENT OF THE INTERIOR, VINCE HALEY, DOUG BURGUM, JESSICA BOWRON, NATIONAL PARK SERVICE, DONALD J. TRUMP. Fee Status: No Fee Paid. (Sawyer, Michael) (Entered: 12/04/2026)",
@@ -574,8 +564,26 @@
     },
     {
      "date": "2026-12-03",
+     "entry": 144,
+     "text": "REPLY to opposition to motion re 124 Motion for Joinder,,, Motion for Leave to File,, filed by CHRISTOPHER G. KENNEDY, COURTNEY KENNEDY, EDWARD M. KENNEDY, JR, HON. JOSEPH P. KENNEDY, III, KERRY KENNEDY, MAXWELL TAYLOR KENNEDY, RORY KENNEDY, HON. KATHLEEN KENNEDY TOWNSEND. (zjm) (Entered: 12/07/2026)",
+     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289572/gov.uscourts.dcd.289572.144.0.pdf"
+    },
+    {
+     "date": "2026-12-03",
+     "entry": 143,
+     "text": "COMPLAINT against All Defendants filed by MAXWELL TAYLOR KENNEDY, COURTNEY KENNEDY, RORY KENNEDY, EDWARD M. KENNEDY, JR, KERRY KENNEDY, CHRISTOPHER G. KENNEDY, HON. KATHLEEN KENNEDY TOWNSEND, HON. JOSEPH P. KENNEDY, III.(zjm) (Entered: 12/07/2026)",
+     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289572/gov.uscourts.dcd.289572.143.0_1.pdf"
+    },
+    {
+     "date": "2026-12-03",
+     "entry": 142,
+     "text": "Supplemental COMPLAINT against All Defendants filed by SHAUN BYRNES, MICHAEL LEMMON, JON GUNDERSEN, CALDER LOTH.(zjm) (Entered: 12/07/2026)",
+     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289572/gov.uscourts.dcd.289572.142.0_1.pdf"
+    },
+    {
+     "date": "2026-12-03",
      "entry": 140,
-     "text": "MEMORANDUM OPINION re: The Lemmon Plaintiffs'  115  Motion for Preliminary Injunction and the District of Columbia and the Commonwealth of Virginia's  117  Motion for Preliminary Injunction and Motion to Stay. Signed by Judge Tanya S. Chutkan on 12/3/2026. (lcmh)",
+     "text": "MEMORANDUM OPINION re: The Lemmon Plaintiffs' 115 Motion for Preliminary Injunction and the District of Columbia and the Commonwealth of Virginia's 117 Motion for Preliminary Injunction and Motion to Stay. Signed by Judge Tanya S. Chutkan on 12/3/2026. (lcmh) (Entered: 12/03/2026)",
      "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289572/gov.uscourts.dcd.289572.140.0.pdf"
     },
     {
@@ -601,30 +609,6 @@
      "entry": 136,
      "text": "RESPONSE re 133 MOTION for Leave to File Reply to Opposition to Motions to Intervene and Join and Supplement Motions for PI re 131 Response to motion, filed by JESSICA BOWRON, DOUG BURGUM, DEPARTMENT OF THE INTERIOR, EXECUTIVE OFFICE OF THE PRESIDENT OF THE UNITED STATES, VINCE HALEY, NATIONAL PARK SERVICE, DONALD J. TRUMP. (Sawyer, Michael) (Entered: 12/03/2026)",
      "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289572/gov.uscourts.dcd.289572.136.0_1.pdf"
-    },
-    {
-     "date": "2026-11-25",
-     "entry": 135,
-     "text": "NOTICE of Withdrawal by VIETNAM VETERANS OF AMERICA re (93 in 1:26-cv-00544-TSC) Amicus Brief Associated Cases: 1:26-cv-00544-TSC, 1:26-cv-03838-TSC(Norris, Cameron) (Entered: 11/25/2026)",
-     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289572/gov.uscourts.dcd.289572.135.0_1.pdf"
-    },
-    {
-     "date": "2026-11-21",
-     "entry": 134,
-     "text": "NOTICE OF SUPPLEMENTAL AUTHORITY by SHAUN BYRNES, COMMONWEALTH OF VIRGINIA, DISTRICT OF COLUMBIA, JON GUNDERSEN, MICHAEL LEMMON, CALDER LOTH (Attachments: # 1 Exhibit - Supplemental Authority)(Reddy, Karthik) (Entered: 11/21/2026)",
-     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289572/gov.uscourts.dcd.289572.134.0.pdf"
-    },
-    {
-     "date": "2026-11-19",
-     "entry": 133,
-     "text": "MOTION for Leave to File Reply to Opposition to Motions to Intervene and Join and Supplement Motions for PI re 131 Response to motion, by CHRISTOPHER G. KENNEDY, COURTNEY KENNEDY, EDWARD M. KENNEDY, JR, HON. JOSEPH P. KENNEDY, II, HON. JOSEPH P. KENNEDY, III, KERRY KENNEDY, MAXWELL TAYLOR KENNEDY, RORY KENNEDY, HON. KATHLEEN KENNEDY TOWNSEND. (Attachments: # 1 Exhibit)(Eisen, Norman) (Entered: 11/19/2026)",
-     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289572/gov.uscourts.dcd.289572.133.0.pdf"
-    },
-    {
-     "date": "2026-11-18",
-     "entry": 132,
-     "text": "ORDER: The Temporary Restraining Order issued on November 5, 2026 110 and set to expire on November 19, 2026 is hereby extended by 14 days, through December 3, 2026. See Order for further details. Signed by Judge Tanya S. Chutkan on 11/18/2026. (lcmh) (Entered: 11/18/2026)",
-     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289572/gov.uscourts.dcd.289572.132.0_4.pdf"
     }
    ],
    "brief": {
@@ -769,7 +753,7 @@
     "through": "2026-11-09",
     "author": "Claude (AI)"
    },
-   "updated": "2026-12-06",
+   "updated": "2026-12-08",
    "stale": false
   },
   {
@@ -994,7 +978,7 @@
     "through": "2026-11-09",
     "author": "Claude (AI)"
    },
-   "updated": "2026-12-06",
+   "updated": "2026-12-08",
    "stale": false
   }
  ]
