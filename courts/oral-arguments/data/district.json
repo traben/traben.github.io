@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T23:41:42+00:00",
+ "generated_at": "2026-12-09T05:56:59+00:00",
  "cases": [
   {
    "id": "dcd-26-cv-477",
@@ -275,7 +275,7 @@
     "through": "2026-10-30",
     "author": "Claude (AI)"
    },
-   "updated": "2026-12-08",
+   "updated": "2026-12-09",
    "stale": false
   },
   {
@@ -318,10 +318,6 @@
     }
    ],
    "deadlines": [
-    {
-     "date": "2026-12-08",
-     "what": "Settlement position submissions are due by 12/08/2026, and should be emailed to the Court at Settlement_Correspondence_McShain@ilnd.uscourts.gov."
-    },
     {
      "date": "2026-12-10",
      "what": "The Government is asked to submit by 12/10/2026 any written explanation for why the metadata provided to the Court indicates that the grand jury transcript email to U.S. Attorney B…"
@@ -515,7 +511,7 @@
     "through": "2026-11-09",
     "author": "Claude (AI)"
    },
-   "updated": "2026-12-08",
+   "updated": "2026-12-09",
    "stale": false
   },
   {
@@ -745,7 +741,7 @@
     "through": "2026-11-09",
     "author": "Claude (AI)"
    },
-   "updated": "2026-12-08",
+   "updated": "2026-12-09",
    "stale": false
   },
   {
@@ -970,7 +966,7 @@
     "through": "2026-11-09",
     "author": "Claude (AI)"
    },
-   "updated": "2026-12-08",
+   "updated": "2026-12-09",
    "stale": false
   }
  ]

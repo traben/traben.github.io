@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T23:40:23+00:00",
+ "generated_at": "2026-12-09T05:55:40+00:00",
  "courts": [
   "ca1",
   "ca4",
@@ -16,123 +16,6 @@
   "ca2"
  ],
  "cases": [
-  {
-   "id": "ca2-24-1620-2026-11-24",
-   "court": "ca2",
-   "docket": "24-1620",
-   "title": "United States of America v. Michael Mungin",
-   "date": "2026-11-24",
-   "time_local": "10:00",
-   "tz": "America/New_York",
-   "location": "New York, NY",
-   "room": null,
-   "origin": null,
-   "issue": null,
-   "notes": null,
-   "panel": "",
-   "no_argument": true,
-   "links": {
-    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2026&m=11&d=24&id=790087313",
-    "live": "https://ww2.ca2.uscourts.gov/court.html"
-   },
-   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
-  },
-  {
-   "id": "ca2-25-1718-2026-11-24",
-   "court": "ca2",
-   "docket": "25-1718",
-   "title": "United States of America v. Richard Dale Sterritt, Jr.",
-   "date": "2026-11-24",
-   "time_local": "10:00",
-   "tz": "America/New_York",
-   "location": "New York, NY",
-   "room": null,
-   "origin": null,
-   "issue": null,
-   "notes": [
-    "10 min per side"
-   ],
-   "panel": "",
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2026&m=11&d=24&id=790087313",
-    "live": "https://ww2.ca2.uscourts.gov/court.html",
-    "recording": "https://storage.courtlistener.com/mp3/2026/11/24/united_states_v._sterritt_jr._cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107825/united-states-v-sterritt-jr/"
-   },
-   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
-  },
-  {
-   "id": "ca2-25-2981-2026-11-24",
-   "court": "ca2",
-   "docket": "25-2981",
-   "title": "Slawomir Bronakowski, Alicja et al v. Todd Blanche",
-   "date": "2026-11-24",
-   "time_local": "10:00",
-   "tz": "America/New_York",
-   "location": "New York, NY",
-   "room": null,
-   "origin": null,
-   "issue": null,
-   "notes": null,
-   "panel": "",
-   "no_argument": true,
-   "links": {
-    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2026&m=11&d=24&id=790087313",
-    "live": "https://ww2.ca2.uscourts.gov/court.html"
-   },
-   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
-  },
-  {
-   "id": "ca2-26-2516-2026-11-24",
-   "court": "ca2",
-   "docket": "26-2516",
-   "title": "Cumulus Media New Holdings, Inc. v. The Nielsen Company (US), LLC",
-   "date": "2026-11-24",
-   "time_local": "10:00",
-   "tz": "America/New_York",
-   "location": "New York, NY",
-   "room": null,
-   "origin": null,
-   "issue": null,
-   "notes": [
-    "10 min per side"
-   ],
-   "panel": "",
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2026&m=11&d=24&id=790087313",
-    "live": "https://ww2.ca2.uscourts.gov/court.html",
-    "recording": "https://storage.courtlistener.com/mp3/2026/11/24/cumulus_media_new_holdings_inc._v._the_nielsen_company_us_llc_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107827/cumulus-media-new-holdings-inc-v-the-nielsen-company-us-llc/"
-   },
-   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
-  },
-  {
-   "id": "ca2-26-264-2026-11-24",
-   "court": "ca2",
-   "docket": "26-264",
-   "title": "Seth Goldstein v. Gabbit, LLC",
-   "date": "2026-11-24",
-   "time_local": "10:00",
-   "tz": "America/New_York",
-   "location": "New York, NY",
-   "room": null,
-   "origin": null,
-   "issue": null,
-   "notes": [
-    "10 min per side"
-   ],
-   "panel": "",
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2026&m=11&d=24&id=790087313",
-    "live": "https://ww2.ca2.uscourts.gov/court.html",
-    "recording": "https://storage.courtlistener.com/mp3/2026/11/24/goldstein_v._gabbit_llc_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107826/goldstein-v-gabbit-llc/"
-   },
-   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
-  },
   {
    "id": "ca2-24-2489-2026-11-25",
    "court": "ca2",
@@ -388,9 +271,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-11-30&loc=SF",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
-    "recording": "https://storage.courtlistener.com/mp3/2026/11/30/washington_department_of_health_v._the_geo_group_inc._cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107838/washington-department-of-health-v-the-geo-group-inc/"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -532,9 +413,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca5.uscourts.gov/court-calendars/sitting?d=2026-12-01",
-    "live": "https://www.ca5.uscourts.gov/live-streams",
-    "recording": "https://storage.courtlistener.com/mp3/2026/12/01/pelnor_v._first_state_ins_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107849/pelnor-v-first-state-ins/"
+    "live": "https://www.ca5.uscourts.gov/live-streams"
    },
    "live_note": null
   },
@@ -557,9 +436,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca5.uscourts.gov/court-calendars/sitting?d=2026-12-01",
-    "live": "https://www.ca5.uscourts.gov/live-streams",
-    "recording": "https://storage.courtlistener.com/mp3/2026/12/01/united_states_v._tobias_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107848/united-states-v-tobias/"
+    "live": "https://www.ca5.uscourts.gov/live-streams"
    },
    "live_note": null
   },
@@ -582,9 +459,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca5.uscourts.gov/court-calendars/sitting?d=2026-12-01",
-    "live": "https://www.ca5.uscourts.gov/live-streams",
-    "recording": "https://storage.courtlistener.com/mp3/2026/12/01/wallace_v._lively_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107846/wallace-v-lively/"
+    "live": "https://www.ca5.uscourts.gov/live-streams"
    },
    "live_note": null
   },
@@ -607,9 +482,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca5.uscourts.gov/court-calendars/sitting?d=2026-12-01",
-    "live": "https://www.ca5.uscourts.gov/live-streams",
-    "recording": "https://storage.courtlistener.com/mp3/2026/12/01/vapor_technology_v._graham_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107847/vapor-technology-v-graham/"
+    "live": "https://www.ca5.uscourts.gov/live-streams"
    },
    "live_note": null
   },
@@ -632,9 +505,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca5.uscourts.gov/court-calendars/sitting?d=2026-12-01",
-    "live": "https://www.ca5.uscourts.gov/live-streams",
-    "recording": "https://storage.courtlistener.com/mp3/2026/12/01/ziegenfuss_v._martin_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107845/ziegenfuss-v-martin/"
+    "live": "https://www.ca5.uscourts.gov/live-streams"
    },
    "live_note": null
   },
@@ -657,9 +528,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca5.uscourts.gov/court-calendars/sitting?d=2026-12-01",
-    "live": "https://www.ca5.uscourts.gov/live-streams",
-    "recording": "https://storage.courtlistener.com/mp3/2026/12/01/canada_hockey_v._marquardt_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107850/canada-hockey-v-marquardt/"
+    "live": "https://www.ca5.uscourts.gov/live-streams"
    },
    "live_note": null
   },
@@ -682,9 +551,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca5.uscourts.gov/court-calendars/sitting?d=2026-12-01",
-    "live": "https://www.ca5.uscourts.gov/live-streams",
-    "recording": "https://storage.courtlistener.com/mp3/2026/12/01/vertical_bridge_v._town_of_westlake_cl_1.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107857/vertical-bridge-v-town-of-westlake/"
+    "live": "https://www.ca5.uscourts.gov/live-streams"
    },
    "live_note": null
   },
@@ -707,9 +574,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca5.uscourts.gov/court-calendars/sitting?d=2026-12-01",
-    "live": "https://www.ca5.uscourts.gov/live-streams",
-    "recording": "https://storage.courtlistener.com/mp3/2026/12/01/in_re_bmi_oldco_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107858/in-re-bmi-oldco/"
+    "live": "https://www.ca5.uscourts.gov/live-streams"
    },
    "live_note": null
   },
@@ -774,9 +639,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-12-01&loc=HODC",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
-    "recording": "https://storage.courtlistener.com/mp3/2026/12/01/cooper_v._vigor_marine_llc_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107861/cooper-v-vigor-marine-llc/"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -799,9 +662,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-12-01&loc=HODC",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
-    "recording": "https://storage.courtlistener.com/mp3/2026/12/01/astrazeneca_pharmaceuticals_lp_v._lopez_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107860/astrazeneca-pharmaceuticals-lp-v-lopez/"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -824,9 +685,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-12-01&loc=HODC",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
-    "recording": "https://storage.courtlistener.com/mp3/2026/12/01/abbvie_inc._v._brown_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107859/abbvie-inc-et-al-v-brown-et-al/"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -1106,9 +965,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca5.uscourts.gov/court-calendars/sitting?d=2026-12-02",
-    "live": "https://www.ca5.uscourts.gov/live-streams",
-    "recording": "https://storage.courtlistener.com/mp3/2026/12/02/united_states_v._chairez_cl_3.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107862/united-states-v-chairez/"
+    "live": "https://www.ca5.uscourts.gov/live-streams"
    },
    "live_note": null
   },
@@ -1131,9 +988,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca5.uscourts.gov/court-calendars/sitting?d=2026-12-02",
-    "live": "https://www.ca5.uscourts.gov/live-streams",
-    "recording": "https://storage.courtlistener.com/mp3/2026/12/02/aacs_v._dept_of_education_cl_1.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107868/aacs-v-dept-of-education/"
+    "live": "https://www.ca5.uscourts.gov/live-streams"
    },
    "live_note": null
   },
@@ -1156,9 +1011,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca5.uscourts.gov/court-calendars/sitting?d=2026-12-02",
-    "live": "https://www.ca5.uscourts.gov/live-streams",
-    "recording": "https://storage.courtlistener.com/mp3/2026/12/02/brown_v._winkler_cl_1.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107867/brown-v-winkler/"
+    "live": "https://www.ca5.uscourts.gov/live-streams"
    },
    "live_note": null
   },
@@ -1204,9 +1057,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca5.uscourts.gov/court-calendars/sitting?d=2026-12-02",
-    "live": "https://www.ca5.uscourts.gov/live-streams",
-    "recording": "https://storage.courtlistener.com/mp3/2026/12/02/torres_v._fort_worth_cl_2.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107863/torres-v-fort-worth/"
+    "live": "https://www.ca5.uscourts.gov/live-streams"
    },
    "live_note": null
   },
@@ -1252,9 +1103,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca5.uscourts.gov/court-calendars/sitting?d=2026-12-02",
-    "live": "https://www.ca5.uscourts.gov/live-streams",
-    "recording": "https://storage.courtlistener.com/mp3/2026/12/02/cacho_v._state_of_louisiana_cl_2.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107866/cacho-v-state-of-louisiana/"
+    "live": "https://www.ca5.uscourts.gov/live-streams"
    },
    "live_note": null
   },
@@ -1277,9 +1126,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca5.uscourts.gov/court-calendars/sitting?d=2026-12-02",
-    "live": "https://www.ca5.uscourts.gov/live-streams",
-    "recording": "https://storage.courtlistener.com/mp3/2026/12/02/rushing_v._sanders_cl_3.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107865/rushing-v-sanders/"
+    "live": "https://www.ca5.uscourts.gov/live-streams"
    },
    "live_note": null
   },
@@ -1348,9 +1195,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca5.uscourts.gov/court-calendars/sitting?d=2026-12-02",
-    "live": "https://www.ca5.uscourts.gov/live-streams",
-    "recording": "https://storage.courtlistener.com/mp3/2026/12/02/slaughter_v._edney_cl_1.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107864/slaughter-v-edney/"
+    "live": "https://www.ca5.uscourts.gov/live-streams"
    },
    "live_note": null
   },
@@ -1490,9 +1335,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-12-02&loc=PAS",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
-    "recording": "https://storage.courtlistener.com/mp3/2026/12/02/bolanos_v._breitenbach_cl_1.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107875/bolanos-v-breitenbach/"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -1515,9 +1358,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-12-02&loc=HODC",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
-    "recording": "https://storage.courtlistener.com/mp3/2026/12/02/united_states_v._jordan_cl_1.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107874/united-states-v-jordan/"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -1540,9 +1381,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-12-02&loc=HODC",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
-    "recording": "https://storage.courtlistener.com/mp3/2026/12/02/united_states_v._unebasami_cl_1.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107873/united-states-v-unebasami/"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -4148,7 +3987,9 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca1.uscourts.gov/sites/ca1/files/calendar.pdf",
-    "live": "https://www.ca1.uscourts.gov/courtlivestream"
+    "live": "https://www.ca1.uscourts.gov/courtlivestream",
+    "recording": "https://storage.courtlistener.com/mp3/2026/12/08/united_states_v._kalita_cl_1.mp3",
+    "recording_page": "https://www.courtlistener.com/audio/107974/united-states-v-kalita/"
    },
    "live_note": null
   },
@@ -4168,7 +4009,9 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca1.uscourts.gov/sites/ca1/files/calendar.pdf",
-    "live": "https://www.ca1.uscourts.gov/courtlivestream"
+    "live": "https://www.ca1.uscourts.gov/courtlivestream",
+    "recording": "https://storage.courtlistener.com/mp3/2026/12/08/united_states_v._matias-fajardo_cl_1.mp3",
+    "recording_page": "https://www.courtlistener.com/audio/107973/united-states-v-matias-fajardo/"
    },
    "live_note": null
   },
@@ -4188,7 +4031,9 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca1.uscourts.gov/sites/ca1/files/calendar.pdf",
-    "live": "https://www.ca1.uscourts.gov/courtlivestream"
+    "live": "https://www.ca1.uscourts.gov/courtlivestream",
+    "recording": "https://storage.courtlistener.com/mp3/2026/12/08/culleton_v._blanche_cl_2.mp3",
+    "recording_page": "https://www.courtlistener.com/audio/107976/culleton-v-blanche/"
    },
    "live_note": null
   },
@@ -4208,7 +4053,9 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca1.uscourts.gov/sites/ca1/files/calendar.pdf",
-    "live": "https://www.ca1.uscourts.gov/courtlivestream"
+    "live": "https://www.ca1.uscourts.gov/courtlivestream",
+    "recording": "https://storage.courtlistener.com/mp3/2026/12/08/a_womans_concern_inc._v._healey_cl_1.mp3",
+    "recording_page": "https://www.courtlistener.com/audio/107977/a-womans-concern-inc-v-healey/"
    },
    "live_note": null
   },
@@ -4231,7 +4078,9 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2026&m=12&d=8&id=792090087",
-    "live": "https://ww2.ca2.uscourts.gov/court.html"
+    "live": "https://ww2.ca2.uscourts.gov/court.html",
+    "recording": "https://storage.courtlistener.com/mp3/2026/12/08/hubiack_v._li-cycle_holdings_corp._cl.mp3",
+    "recording_page": "https://www.courtlistener.com/audio/107967/hubiack-v-li-cycle-holdings-corp/"
    },
    "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
   },
@@ -4275,7 +4124,9 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2026&m=12&d=8&id=792090087",
-    "live": "https://ww2.ca2.uscourts.gov/court.html"
+    "live": "https://ww2.ca2.uscourts.gov/court.html",
+    "recording": "https://storage.courtlistener.com/mp3/2026/12/08/united_states_v._8040.00_united_states_currency_cl.mp3",
+    "recording_page": "https://www.courtlistener.com/audio/107966/united-states-of-america-v-804000-united-states-currency/"
    },
    "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
   },
@@ -4298,7 +4149,9 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2026&m=12&d=8&id=792090087",
-    "live": "https://ww2.ca2.uscourts.gov/court.html"
+    "live": "https://ww2.ca2.uscourts.gov/court.html",
+    "recording": "https://storage.courtlistener.com/mp3/2026/12/08/whitehead_v._the_walt_disney_company_cl.mp3",
+    "recording_page": "https://www.courtlistener.com/audio/107964/whitehead-v-the-walt-disney-company/"
    },
    "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
   },
@@ -4363,7 +4216,9 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2026&m=12&d=8&id=792088299",
-    "live": "https://ww2.ca2.uscourts.gov/court.html"
+    "live": "https://ww2.ca2.uscourts.gov/court.html",
+    "recording": "https://storage.courtlistener.com/mp3/2026/12/08/ryan_v._bell_cl.mp3",
+    "recording_page": "https://www.courtlistener.com/audio/107960/ryan-v-bell/"
    },
    "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
   },
@@ -4386,7 +4241,9 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2026&m=12&d=8&id=792088299",
-    "live": "https://ww2.ca2.uscourts.gov/court.html"
+    "live": "https://ww2.ca2.uscourts.gov/court.html",
+    "recording": "https://storage.courtlistener.com/mp3/2026/12/08/manta_industries_ltd._v._law_cl.mp3",
+    "recording_page": "https://www.courtlistener.com/audio/107961/manta-industries-ltd-v-law/"
    },
    "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
   },
@@ -4757,7 +4614,9 @@
    "links": {
     "calendar": "https://media.ca7.uscourts.gov/cgi-bin/oralArgCal/getOralArgCalendar.pl?DateKey=2026-12-08&CourtRoom=both",
     "live": "https://www.youtube.com/channel/UCWvXsHlWdsIJHy3R_znCUsA/streams",
-    "docket": "https://ecf.ca7.uscourts.gov/n/beam/servlet/TransportRoom?servlet=CaseSummary.jsp&caseNum=24-3326&incOrigDkt=Y&incDktEntries=Y"
+    "docket": "https://ecf.ca7.uscourts.gov/n/beam/servlet/TransportRoom?servlet=CaseSummary.jsp&caseNum=24-3326&incOrigDkt=Y&incDktEntries=Y",
+    "recording": "https://storage.courtlistener.com/mp3/2026/12/08/united_states_v._kendrick_bates_cl_2.mp3",
+    "recording_page": "https://www.courtlistener.com/audio/107978/united-states-v-kendrick-bates/"
    },
    "live_note": "The 7th Circuit streams arguments live on YouTube."
   },
@@ -4782,7 +4641,9 @@
    "links": {
     "calendar": "https://media.ca7.uscourts.gov/cgi-bin/oralArgCal/getOralArgCalendar.pl?DateKey=2026-12-08&CourtRoom=both",
     "live": "https://www.youtube.com/channel/UCWvXsHlWdsIJHy3R_znCUsA/streams",
-    "docket": "https://ecf.ca7.uscourts.gov/n/beam/servlet/TransportRoom?servlet=CaseSummary.jsp&caseNum=25-2510&incOrigDkt=Y&incDktEntries=Y"
+    "docket": "https://ecf.ca7.uscourts.gov/n/beam/servlet/TransportRoom?servlet=CaseSummary.jsp&caseNum=25-2510&incOrigDkt=Y&incDktEntries=Y",
+    "recording": "https://storage.courtlistener.com/mp3/2026/12/08/stanley_ligas_v._dulce_quintero_cl_1.mp3",
+    "recording_page": "https://www.courtlistener.com/audio/107980/stanley-ligas-v-dulce-quintero/"
    },
    "live_note": "The 7th Circuit streams arguments live on YouTube."
   },
@@ -4807,7 +4668,9 @@
    "links": {
     "calendar": "https://media.ca7.uscourts.gov/cgi-bin/oralArgCal/getOralArgCalendar.pl?DateKey=2026-12-08&CourtRoom=both",
     "live": "https://www.youtube.com/channel/UCWvXsHlWdsIJHy3R_znCUsA/streams",
-    "docket": "https://ecf.ca7.uscourts.gov/n/beam/servlet/TransportRoom?servlet=CaseSummary.jsp&caseNum=25-2954&incOrigDkt=Y&incDktEntries=Y"
+    "docket": "https://ecf.ca7.uscourts.gov/n/beam/servlet/TransportRoom?servlet=CaseSummary.jsp&caseNum=25-2954&incOrigDkt=Y&incDktEntries=Y",
+    "recording": "https://storage.courtlistener.com/mp3/2026/12/08/united_states_v._benjamin_cortez-gomez_cl_1.mp3",
+    "recording_page": "https://www.courtlistener.com/audio/107979/united-states-v-benjamin-cortez-gomez/"
    },
    "live_note": "The 7th Circuit streams arguments live on YouTube."
   },
@@ -4832,7 +4695,9 @@
    "links": {
     "calendar": "https://media.ca7.uscourts.gov/cgi-bin/oralArgCal/getOralArgCalendar.pl?DateKey=2026-12-08&CourtRoom=both",
     "live": "https://www.youtube.com/channel/UCWvXsHlWdsIJHy3R_znCUsA/streams",
-    "docket": "https://ecf.ca7.uscourts.gov/n/beam/servlet/TransportRoom?servlet=CaseSummary.jsp&caseNum=26-1188&incOrigDkt=Y&incDktEntries=Y"
+    "docket": "https://ecf.ca7.uscourts.gov/n/beam/servlet/TransportRoom?servlet=CaseSummary.jsp&caseNum=26-1188&incOrigDkt=Y&incDktEntries=Y",
+    "recording": "https://storage.courtlistener.com/mp3/2026/12/08/nicholas_schwab_v._nicholas_pampinella_cl.mp3",
+    "recording_page": "https://www.courtlistener.com/audio/107982/nicholas-schwab-v-nicholas-pampinella/"
    },
    "live_note": "The 7th Circuit streams arguments live on YouTube."
   },
@@ -4857,7 +4722,9 @@
    "links": {
     "calendar": "https://media.ca7.uscourts.gov/cgi-bin/oralArgCal/getOralArgCalendar.pl?DateKey=2026-12-08&CourtRoom=both",
     "live": "https://www.youtube.com/channel/UCWvXsHlWdsIJHy3R_znCUsA/streams",
-    "docket": "https://ecf.ca7.uscourts.gov/n/beam/servlet/TransportRoom?servlet=CaseSummary.jsp&caseNum=26-1673&incOrigDkt=Y&incDktEntries=Y"
+    "docket": "https://ecf.ca7.uscourts.gov/n/beam/servlet/TransportRoom?servlet=CaseSummary.jsp&caseNum=26-1673&incOrigDkt=Y&incDktEntries=Y",
+    "recording": "https://storage.courtlistener.com/mp3/2026/12/08/paul_chaim_shlomo_fischer_v._magyar_allamvasutak_zrt._cl.mp3",
+    "recording_page": "https://www.courtlistener.com/audio/107981/paul-chaim-shlomo-fischer-v-magyar-allamvasutak-zrt/"
    },
    "live_note": "The 7th Circuit streams arguments live on YouTube."
   },
@@ -5090,7 +4957,9 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-12-08&loc=PAS",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
+    "recording": "https://storage.courtlistener.com/mp3/2026/12/08/hurtado_v._united_states_cl_1.mp3",
+    "recording_page": "https://www.courtlistener.com/audio/107996/hurtado-v-united-states/"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -5113,7 +4982,9 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-12-08&loc=SF",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
+    "recording": "https://storage.courtlistener.com/mp3/2026/12/08/united_states_v._babichenko_cl.mp3",
+    "recording_page": "https://www.courtlistener.com/audio/108009/united-states-v-babichenko/"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -5316,7 +5187,9 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-12-08&loc=PAS",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
+    "recording": "https://storage.courtlistener.com/mp3/2026/12/08/united_states_v._essenfeld_cl.mp3",
+    "recording_page": "https://www.courtlistener.com/audio/107995/united-states-v-essenfeld/"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -5339,7 +5212,9 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-12-08&loc=PAS",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
+    "recording": "https://storage.courtlistener.com/mp3/2026/12/08/united_states_v._gutierrez_cl.mp3",
+    "recording_page": "https://www.courtlistener.com/audio/107994/united-states-v-gutierrez/"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -5425,7 +5300,9 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-12-08&loc=PAS",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
+    "recording": "https://storage.courtlistener.com/mp3/2026/12/08/united_states_v._kirk_cl.mp3",
+    "recording_page": "https://www.courtlistener.com/audio/107993/united-states-of-america-v-kirk/"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -5448,7 +5325,9 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-12-08&loc=SF",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
+    "recording": "https://storage.courtlistener.com/mp3/2026/12/08/house_v._national_collegiate_athletic_association_cl.mp3",
+    "recording_page": "https://www.courtlistener.com/audio/108005/house-et-al-v-national-collegiate-athletic-association-et-al/"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -5494,7 +5373,9 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-12-08&loc=PAS",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
+    "recording": "https://storage.courtlistener.com/mp3/2026/12/08/united_states_v._nava_cl.mp3",
+    "recording_page": "https://www.courtlistener.com/audio/107992/united-states-of-america-v-nava/"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -5655,7 +5536,9 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-12-08&loc=PAS",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
+    "recording": "https://storage.courtlistener.com/mp3/2026/12/08/united_states_v._carrillo-rodriguez_cl.mp3",
+    "recording_page": "https://www.courtlistener.com/audio/107991/united-states-v-carrillo-rodriguez/"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -5699,7 +5582,9 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-12-08&loc=PAS",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
+    "recording": "https://storage.courtlistener.com/mp3/2026/12/08/united_states_v._evans_cl.mp3",
+    "recording_page": "https://www.courtlistener.com/audio/107990/united-states-v-evans/"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -5745,7 +5630,9 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-12-08&loc=PHX",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
+    "recording": "https://storage.courtlistener.com/mp3/2026/12/08/doe_v._sheridan_cl.mp3",
+    "recording_page": "https://www.courtlistener.com/audio/108004/doe-v-sheridan-et-al/"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -5883,7 +5770,9 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-12-08&loc=PAS",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
+    "recording": "https://storage.courtlistener.com/mp3/2026/12/08/jensen_v._thornell_cl.mp3",
+    "recording_page": "https://www.courtlistener.com/audio/107989/jensen-et-al-v-thornell-et-al/"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -5992,7 +5881,9 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-12-08&loc=SF",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
+    "recording": "https://storage.courtlistener.com/mp3/2026/12/08/vail_v._kreiss-tomkins_cl.mp3",
+    "recording_page": "https://www.courtlistener.com/audio/108003/vail-et-al-v-dunleavy-et-al/"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -6015,7 +5906,9 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-12-08&loc=SF",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
+    "recording": "https://storage.courtlistener.com/mp3/2026/12/08/evans_v._california_commission_on_peace_officer_standards_and_training_cl.mp3",
+    "recording_page": "https://www.courtlistener.com/audio/108006/evans-v-california-commission-on-peace-officer-standards-and-training/"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -6122,7 +6015,9 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-12-08&loc=SF",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
+    "recording": "https://storage.courtlistener.com/mp3/2026/12/08/robinson_v._smith_cl.mp3",
+    "recording_page": "https://www.courtlistener.com/audio/108008/robinson-v-smith/"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -6145,7 +6040,9 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-12-08&loc=SF",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
+    "recording": "https://storage.courtlistener.com/mp3/2026/12/08/united_states_v._juarez_cl.mp3",
+    "recording_page": "https://www.courtlistener.com/audio/108007/united-states-of-america-v-juarez/"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -6166,7 +6063,9 @@
    "no_argument": false,
    "links": {
     "calendar": "https://media.cadc.uscourts.gov/calendar/calendar.php?cal=FutureDates",
-    "live": "https://media.cadc.uscourts.gov/calendar/calendar.php?cal=TodaysSitting"
+    "live": "https://media.cadc.uscourts.gov/calendar/calendar.php?cal=TodaysSitting",
+    "recording": "https://storage.courtlistener.com/mp3/2026/12/08/paul_radtke_v._united_states_bureau_of_customs_and_border_protec_cl.mp3",
+    "recording_page": "https://www.courtlistener.com/audio/107962/paul-radtke-v-united-states-bureau-of-customs-and-border-protec/"
    },
    "live_note": "Live audio from the court's Today's Sitting page (also on its YouTube channel)."
   },
@@ -6208,7 +6107,9 @@
    "no_argument": false,
    "links": {
     "calendar": "https://media.cadc.uscourts.gov/calendar/calendar.php?cal=FutureDates",
-    "live": "https://media.cadc.uscourts.gov/calendar/calendar.php?cal=TodaysSitting"
+    "live": "https://media.cadc.uscourts.gov/calendar/calendar.php?cal=TodaysSitting",
+    "recording": "https://storage.courtlistener.com/mp3/2026/12/08/in_re_dc_cl.mp3",
+    "recording_page": "https://www.courtlistener.com/audio/107963/in-re-dc/"
    },
    "live_note": "Live audio from the court's Today's Sitting page (also on its YouTube channel)."
   },
@@ -6228,7 +6129,9 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.cafc.uscourts.gov/wp-content/uploads/OralArguments/PublicCalendar-December2026.pdf",
-    "live": "https://www.cafc.uscourts.gov/home/oral-argument/listen-to-oral-arguments/"
+    "live": "https://www.cafc.uscourts.gov/home/oral-argument/listen-to-oral-arguments/",
+    "recording": "https://storage.courtlistener.com/mp3/2026/12/08/baptiste_v._dhs_cl_1.mp3",
+    "recording_page": "https://www.courtlistener.com/audio/107986/baptiste-v-dhs/"
    },
    "live_note": null
   },
@@ -6248,7 +6151,9 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.cafc.uscourts.gov/wp-content/uploads/OralArguments/PublicCalendar-December2026.pdf",
-    "live": "https://www.cafc.uscourts.gov/home/oral-argument/listen-to-oral-arguments/"
+    "live": "https://www.cafc.uscourts.gov/home/oral-argument/listen-to-oral-arguments/",
+    "recording": "https://storage.courtlistener.com/mp3/2026/12/08/shanghai_tainai_bearing_co._ltd._v._united_states_cl.mp3",
+    "recording_page": "https://www.courtlistener.com/audio/107968/shanghai-tainai-bearing-co-ltd-v-united-states/"
    },
    "live_note": null
   },
@@ -6290,7 +6195,9 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.cafc.uscourts.gov/wp-content/uploads/OralArguments/PublicCalendar-December2026.pdf",
-    "live": "https://www.cafc.uscourts.gov/home/oral-argument/listen-to-oral-arguments/"
+    "live": "https://www.cafc.uscourts.gov/home/oral-argument/listen-to-oral-arguments/",
+    "recording": "https://storage.courtlistener.com/mp3/2026/12/08/valencia_v._collins_cl_1.mp3",
+    "recording_page": "https://www.courtlistener.com/audio/107983/valencia-v-collins/"
    },
    "live_note": null
   },
@@ -6310,7 +6217,9 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.cafc.uscourts.gov/wp-content/uploads/OralArguments/PublicCalendar-December2026.pdf",
-    "live": "https://www.cafc.uscourts.gov/home/oral-argument/listen-to-oral-arguments/"
+    "live": "https://www.cafc.uscourts.gov/home/oral-argument/listen-to-oral-arguments/",
+    "recording": "https://storage.courtlistener.com/mp3/2026/12/08/dynamics_inc._v._samsung_electronics_co._ltd._cl.mp3",
+    "recording_page": "https://www.courtlistener.com/audio/107971/dynamics-inc-v-samsung-electronics-co-ltd/"
    },
    "live_note": null
   },
@@ -6330,7 +6239,9 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.cafc.uscourts.gov/wp-content/uploads/OralArguments/PublicCalendar-December2026.pdf",
-    "live": "https://www.cafc.uscourts.gov/home/oral-argument/listen-to-oral-arguments/"
+    "live": "https://www.cafc.uscourts.gov/home/oral-argument/listen-to-oral-arguments/",
+    "recording": "https://storage.courtlistener.com/mp3/2026/12/08/ouster_inc._v._hesai_technology_co._ltd._cl_1.mp3",
+    "recording_page": "https://www.courtlistener.com/audio/107984/ouster-inc-v-hesai-technology-co-ltd/"
    },
    "live_note": null
   },
@@ -6350,7 +6261,9 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.cafc.uscourts.gov/wp-content/uploads/OralArguments/PublicCalendar-December2026.pdf",
-    "live": "https://www.cafc.uscourts.gov/home/oral-argument/listen-to-oral-arguments/"
+    "live": "https://www.cafc.uscourts.gov/home/oral-argument/listen-to-oral-arguments/",
+    "recording": "https://storage.courtlistener.com/mp3/2026/12/08/njoy_llc_v._itc_cl.mp3",
+    "recording_page": "https://www.courtlistener.com/audio/107970/njoy-llc-v-itc/"
    },
    "live_note": null
   },
@@ -6370,7 +6283,9 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.cafc.uscourts.gov/wp-content/uploads/OralArguments/PublicCalendar-December2026.pdf",
-    "live": "https://www.cafc.uscourts.gov/home/oral-argument/listen-to-oral-arguments/"
+    "live": "https://www.cafc.uscourts.gov/home/oral-argument/listen-to-oral-arguments/",
+    "recording": "https://storage.courtlistener.com/mp3/2026/12/08/cellulose_material_solutions_llc_v._sc_marketing_group_inc._cl_1.mp3",
+    "recording_page": "https://www.courtlistener.com/audio/107985/cellulose-material-solutions-llc-v-sc-marketing-group-inc/"
    },
    "live_note": null
   },
@@ -6390,7 +6305,9 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.cafc.uscourts.gov/wp-content/uploads/OralArguments/PublicCalendar-December2026.pdf",
-    "live": "https://www.cafc.uscourts.gov/home/oral-argument/listen-to-oral-arguments/"
+    "live": "https://www.cafc.uscourts.gov/home/oral-argument/listen-to-oral-arguments/",
+    "recording": "https://storage.courtlistener.com/mp3/2026/12/08/njoy_llc_v._juul_labs_inc._cl.mp3",
+    "recording_page": "https://www.courtlistener.com/audio/107969/njoy-llc-v-juul-labs-inc/"
    },
    "live_note": null
   },
@@ -6574,7 +6491,9 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.cafc.uscourts.gov/wp-content/uploads/OralArguments/PublicCalendar-December2026.pdf",
-    "live": "https://www.cafc.uscourts.gov/home/oral-argument/listen-to-oral-arguments/"
+    "live": "https://www.cafc.uscourts.gov/home/oral-argument/listen-to-oral-arguments/",
+    "recording": "https://storage.courtlistener.com/mp3/2026/12/08/novartis_pharmaceuticals_corporation_v._accord_healthcare_inc._cl.mp3",
+    "recording_page": "https://www.courtlistener.com/audio/107988/novartis-pharmaceuticals-corporation-v-accord-healthcare-inc/"
    },
    "live_note": null
   },
@@ -6674,7 +6593,9 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca1.uscourts.gov/sites/ca1/files/calendar.pdf",
-    "live": "https://www.ca1.uscourts.gov/courtlivestream"
+    "live": "https://www.ca1.uscourts.gov/courtlivestream",
+    "recording": "https://storage.courtlistener.com/mp3/2026/12/08/olsen_v._agenus_inc._cl_1.mp3",
+    "recording_page": "https://www.courtlistener.com/audio/107975/olsen-v-agenus-inc/"
    },
    "live_note": null
   },
