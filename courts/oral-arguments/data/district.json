@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T05:56:59+00:00",
+ "generated_at": "2026-12-10T03:15:03+00:00",
  "cases": [
   {
    "id": "dcd-26-cv-477",
@@ -28,34 +28,56 @@
    },
    "hearings": [
     {
-     "date": "2026-12-08",
+     "date": "2026-12-09",
      "type": "Preliminary Injunction Hearing",
-     "time": "10:00",
-     "room": "Courtroom 12",
-     "status": "scheduled",
-     "public_line": true,
-     "noticed": "2026-11-24"
+     "time": null,
+     "room": null,
+     "status": "held",
+     "public_line": false,
+     "noticed": "2026-12-09"
     }
    ],
    "deadlines": [
     {
-     "date": "2026-12-10",
-     "what": "Defendants' Brief"
+     "date": "2026-12-11",
+     "what": "The Government shall file a response by December 11, 2026, at 10:00 a.m."
     },
     {
-     "date": "2026-12-12",
-     "what": "Plaintiffs' Status Report"
-    },
-    {
-     "date": "2026-12-21",
-     "what": "Response to 175"
-    },
-    {
-     "date": "2026-12-23",
-     "what": "Plaintiffs' Response to Brief"
+     "date": "2026-12-30",
+     "what": "Should Plaintiffs wish to file a response, that response is due by 5:00 p.m. on December 30, 2026.Signed by Judge Ana C."
     }
    ],
    "recent": [
+    {
+     "date": "2026-12-09",
+     "entry": 185,
+     "text": "MOTION for Leave to File (Conditionally) Supplement to Operative Complaint by DC PRESERVATION LEAGUE, ALEX DICKSON, DAVE ROBERTS. (Attachments: # 1 Exhibit A (Proposed Supplement to Operative Complaint))(Bardwell, Will) (Entered: 12/09/2026)",
+     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289401/gov.uscourts.dcd.289401.185.0.pdf"
+    },
+    {
+     "date": "2026-12-09",
+     "entry": 184,
+     "text": "NOTICE of Combined Supplemental Brief and Conditional Motion for Leave to File a Supplemental Complaint by DC PRESERVATION LEAGUE, ALEX DICKSON, DAVE ROBERTS (Attachments: # 1 Exhibit A (Proposed Supplement to Operative Complaint))(Bardwell, Will) (Entered: 12/09/2026)",
+     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289401/gov.uscourts.dcd.289401.184.0.pdf"
+    },
+    {
+     "date": "2026-12-09",
+     "entry": null,
+     "text": "Minute Entry for proceedings held before Judge Ana C. Reyes: Preliminary Injunction Hearing held on 12/9/2026 re 176 Motion for Preliminary Injunction or, Alternatively, a Stay Under 5 U.S.C. § 705 Against Closure of East Potomac Park. Motion heard and taken under advisement. (Hearing Witness: Jessica Bowron) (Court Reporter Christine Asif.) (zcdw)",
+     "doc": null
+    },
+    {
+     "date": "2026-12-09",
+     "entry": null,
+     "text": "MINUTE ORDER. The Court DENIES without prejudice the Government's Motion for Stay Pending Appeal at Dkt. 181 . The Motion is premature as no ruling has been made. See Nat'l Council of Nonprofits v. OMB, 775 F. Supp. 3d 100, 130 n.14 (D.D.C. 2025) (denying similar request and permitting renewal \"after reviewing this opinion and its accompanying order\"), vacated as moot, 188 F.4th 400 (D.C. Cir. 2026). The Government may refile its motion after reviewing the Court's ruling. Signed by Judge Ana C. Reyes on 12/9/2026. (lcacr3)",
+     "doc": null
+    },
+    {
+     "date": "2026-12-09",
+     "entry": null,
+     "text": "MINUTE ORDER. For the reasons stated on the record at the December 8, 2026 hearing, the Court ORDERS Plaintiffs to submit a supplemental brief addressing whether their claim pertaining to NPS's compliance with its own regulations is encompassed by their Dkt. 72 Amended Complaint by December 9, 2026, at 5:00 p.m. The Government shall file a response by December 11, 2026, at 10:00 a.m. The Government's response shall also include a discussion of what the Department of the Interior's position is on the following issue: Whether, given 1 C.F.R. 601.8(e), the NCPC may undertake final review of a sub…",
+     "doc": null
+    },
     {
      "date": "2026-12-08",
      "entry": 183,
@@ -85,36 +107,6 @@
      "entry": 181,
      "text": "Memorandum in opposition to re 176 MOTION for Preliminary Injunction or, Alternatively, a Stay Under 5 U.S.C. § 705 Against Closure Of East Potomac Park MOTION to Stay and Motion for Stay Pending Appeal filed by JESSICA BOWRON, DOUG BURGUM, DEPARTMENT OF INTERIOR, NATIONAL PARK SERVICE. (Attachments: # 1 Exhibit NCPC Report, # 2 Exhibit CFA Letter)(Robertson, Michael) (Entered: 12/06/2026)",
      "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289401/gov.uscourts.dcd.289401.181.0.pdf"
-    },
-    {
-     "date": "2026-12-04",
-     "entry": 180,
-     "text": "ORDER. The Court intends to take judicial notice of certain social media posts. See Order and Exhibit for details. Signed by Judge Ana C. Reyes on 12/4/2026. (Attachments: # 1 Exhibit Posts) (lcacr3) (Entered: 12/04/2026)",
-     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289401/gov.uscourts.dcd.289401.180.0_1.pdf"
-    },
-    {
-     "date": "2026-12-03",
-     "entry": 179,
-     "text": "AMICUS BRIEF by DISTRICT OF COLUMBIA. (Van Zile, Caroline) (Entered: 12/03/2026)",
-     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289401/gov.uscourts.dcd.289401.179.0.pdf"
-    },
-    {
-     "date": "2026-12-03",
-     "entry": null,
-     "text": "MINUTE ORDER granting 178 Motion for Leave to File Amicus Brief. The Court encourages the parties to find opportunities for young lawyers to present oral argument. If a young lawyer argues, amicus curiae District of Columbia will be given 10 minutes of argument time at the preliminary injunction hearing on December 8, 2026. Signed by Judge Ana C. Reyes on 12/3/2026. (lcacr3)",
-     "doc": null
-    },
-    {
-     "date": "2026-12-02",
-     "entry": 178,
-     "text": "MOTION for Leave to File Amicus Brief by DISTRICT OF COLUMBIA. (Attachments: # 1 Amicus Brief, # 2 Text of Proposed Order)(Van Zile, Caroline) (Entered: 12/02/2026)",
-     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289401/gov.uscourts.dcd.289401.178.0.pdf"
-    },
-    {
-     "date": "2026-12-01",
-     "entry": 176,
-     "text": "MOTION for Preliminary Injunction or, Alternatively, a Stay Under 5 U.S.C. § 705 Against Closure Of East Potomac Park by DC PRESERVATION LEAGUE, ALEX DICKSON, DAVE ROBERTS. (Attachments: # 1 Memorandum in Support, # 2 Text of Proposed Order, # 3 Exhibit A (Declaration of Alex Dickson), # 4 Exhibit B (SAM.gov Notice), # 5 Exhibit C (NAMA 326209), # 6 Exhibit D (Map), # 7 Exhibit E (Declaration of Kevin Friedl))(Bardwell, Will). Added MOTION to Stay on 12/2/2026 (znmw). (Entered: 12/01/2026)",
-     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289401/gov.uscourts.dcd.289401.176.0.pdf"
     }
    ],
    "brief": {
@@ -275,7 +267,7 @@
     "through": "2026-10-30",
     "author": "Claude (AI)"
    },
-   "updated": "2026-12-09",
+   "updated": "2026-12-10",
    "stale": false
   },
   {
@@ -511,7 +503,7 @@
     "through": "2026-11-09",
     "author": "Claude (AI)"
    },
-   "updated": "2026-12-09",
+   "updated": "2026-12-10",
    "stale": false
   },
   {
@@ -538,6 +530,12 @@
    "hearings": [],
    "deadlines": [],
    "recent": [
+    {
+     "date": "2026-12-09",
+     "entry": null,
+     "text": "USCA Case Number 26-5421 for 141 Notice of Appeal to DC Circuit Court, filed by VINCE HALEY, DONALD J. TRUMP, EXECUTIVE OFFICE OF THE PRESIDENT OF THE UNITED STATES, DOUG BURGUM, DEPARTMENT OF THE INTERIOR, NATIONAL PARK SERVICE, JESSICA BOWRON. (mg)",
+     "doc": null
+    },
     {
      "date": "2026-12-08",
      "entry": 146,
@@ -590,12 +588,6 @@
      "date": "2026-12-03",
      "entry": 138,
      "text": "ORDER: The Kennedy Intervenors' Motion to Intervene, Case No. 26-cv-3838, 9, is GRANTED. The Motion to Join and Supplement the Pending Motions for Preliminary Injunction, Case No. 26-cv-544, 124, is GRANTED. The Motion for Leave to File Reply, Case No. 26-cv-544, 133, is GRANTED. The Clerk of the Court shall docket the Kennedy Intervenors' Complaint, Case No. 26-cv-3838, [9-1], and the Kennedy Intervenors' Reply, Case No. 26-cv-544, [133-1], as new and separate docket entries. See Order for further details. Signed by Judge Tanya S. Chutkan on 12/3/2026. (lctr) (Entered: 12/03/2026)",
-     "doc": null
-    },
-    {
-     "date": "2026-12-03",
-     "entry": 137,
-     "text": "ORDER: The Lemmon Plaintiffs' 112 Motion for Leave to File Supplemental Complaint is GRANTED. The Clerk of the Court shall docket the Supplemental Complaint [112-2] as a new and separate docket entry. See Order for further details. Signed by Judge Tanya S. Chutkan on 12/3/2026. (lcmh) (Entered: 12/03/2026)",
      "doc": null
     }
    ],
@@ -741,7 +733,7 @@
     "through": "2026-11-09",
     "author": "Claude (AI)"
    },
-   "updated": "2026-12-09",
+   "updated": "2026-12-10",
    "stale": false
   },
   {
@@ -966,7 +958,7 @@
     "through": "2026-11-09",
     "author": "Claude (AI)"
    },
-   "updated": "2026-12-09",
+   "updated": "2026-12-10",
    "stale": false
   }
  ]

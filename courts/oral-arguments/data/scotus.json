@@ -2,7 +2,7 @@
   "court": "scotus",
   "name": "Supreme Court of the United States",
   "term": "October Term 2026",
-  "generated_at": "2026-12-09T05:51:26+00:00",
+  "generated_at": "2026-12-10T03:09:58+00:00",
   "sources": [
     "https://www.supremecourt.gov/oral_arguments/calendarsandlists.aspx",
     "https://www.supremecourt.gov/oral_arguments/argument_audio/2026",
@@ -882,7 +882,7 @@
       "order": 1,
       "lower_court": "United States Court of Appeals for the Ninth Circuit",
       "question": "Whether parents have standing to challenge a law or policy that displaces their decision-making role as to their children's gender transitions.",
-      "question_full": "25-840 INTERNATIONAL PARTNERS FOR ETHICAL CARE, INC. V. FERGUSON DECISION BELOW: 146 F.4th 841 CERT. GRANTED 6/29/2026 QUESTION PRESENTED: The \"interest of parents in the care, custody, and control of their children □ is perhaps the oldest of the fundamental liberty interests recognized by this Court.\" Troxel v. Granville, 530 U.S. 57, 65 (2000). But that right is mere rhetoric if federal judges bar parents from court via a miserly interpretation of standing doctrine-a question, as three Justices recently recognized, that is of \"great and growing national importance.\" Lee v. Poudre Sch. Dist. R-1, 607 U.S. --, 2025 WL 2906469, *1 (2025) (Alita, J., statement) (citation omitted). It is certainly important to Petitioners, who are parents of gender-confused children (including one child who previously ran away) and who do not wish to affirm that confusion. They challenged Washington laws designed to give runaway minors \"gender affirming treatment\" without parental notice or consent. But despite their being the challenged laws' target, and despite their alleging specific current harms and a substantial risk of specific future harms to their ability to parent, the Ninth Circuit held that Petitioners lacked Article III standing. The question presented is: Whether parents have standing to challenge a law or policy that deliberately displaces their decision-making role as to \"gender transitions\" of their children, and in so doing creates present and likely future impediments to their ability to parent their children as they deem best for them. LOWER COURT CASE NUMBER: 24-3661",
+      "question_full": "25-840 INTERNATIONAL PARTNERS FOR ETHICAL CARE, INC. V. FERGUSON DECISION BELOW: 146 F.4th 841 CERT. GRANTED 6/29/2026 QUESTION PRESENTED: The \"interest of parents in the care, custody, and control of their children □ is perhaps the oldest of the fundamental liberty interests recognized by this Court.\" Troxel v. Granville, 530 U.S. 57, 65 (2000). But that right is mere rhetoric if federal judges bar parents from court via a miserly interpretation of standing doctrine-a question, as three Justices recently recognized, that is of \"great and growing national importance.\" Lee v. Poudre Sch. Dist. R-1, 607 U.S. --, 2025 WL 2906469, *1 (2025) (Alito, J., statement) (citation omitted). It is certainly important to Petitioners, who are parents of gender-confused children (including one child who previously ran away) and who do not wish to affirm that confusion. They challenged Washington laws designed to give runaway minors \"gender affirming treatment\" without parental notice or consent. But despite their being the challenged laws' target, and despite their alleging specific current harms and a substantial risk of specific future harms to their ability to parent, the Ninth Circuit held that Petitioners lacked Article III standing. The question presented is: Whether parents have standing to challenge a law or policy that deliberately displaces their decision-making role as to \"gender transitions\" of their children, and in so doing creates present and likely future impediments to their ability to parent their children as they deem best for them. LOWER COURT CASE NUMBER: 24-3661",
       "overview": "Washington amended its runaway-youth law in 2023. When a minor seeking \"protected health services,\" including gender-affirming care, arrives at a licensed shelter, the shelter now contacts the state children's agency instead of the parents. The agency must try to notify parents but may withhold information if disclosure would harm the minor. A parents' group and individual parents sued. The Ninth Circuit dismissed the suit, saying their fears of future harm were too speculative to give them standing.",
       "question_plain": "Do parents have standing to challenge a state law that limits what they learn when their child seeks gender-transition care?",
       "why_it_matters": [
@@ -1023,9 +1023,9 @@
       "summary_source": "editor",
       "summary_checked": "2026-10-29",
       "note": null,
-      "argued": false,
+      "argued": true,
       "links": {
-        "recording": null,
+        "recording": "https://www.supremecourt.gov/oral_arguments/audio/2026/26-426",
         "recording_expected": "https://www.supremecourt.gov/oral_arguments/audio/2026/26-426",
         "live": "https://www.supremecourt.gov/",
         "qp": "https://www.supremecourt.gov/qp/26-00426qp.pdf",
@@ -1065,9 +1065,9 @@
       "summary_source": "editor",
       "summary_checked": "2026-10-29",
       "note": null,
-      "argued": false,
+      "argued": true,
       "links": {
-        "recording": null,
+        "recording": "https://www.supremecourt.gov/oral_arguments/audio/2026/25-965",
         "recording_expected": "https://www.supremecourt.gov/oral_arguments/audio/2026/25-965",
         "live": "https://www.supremecourt.gov/",
         "qp": "https://www.supremecourt.gov/qp/25-00965qp.pdf",

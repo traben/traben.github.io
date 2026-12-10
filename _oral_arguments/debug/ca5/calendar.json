@@ -1,5 +1,5 @@
 {
- "today": "2026-12-08",
+ "today": "2026-12-09",
  "days": [
   {
    "date": "2026-12-01",
@@ -762,17 +762,6 @@
       },
       {
        "time": "09:00",
-       "docket": "26-60127",
-       "caption": "USA v. Larry Donnell Smith, Appellant.",
-       "nature": "Criminal",
-       "natureClass": "crim",
-       "origin": "Southern District of Mississippi, Gulfport",
-       "perSide": 20,
-       "submitted": false,
-       "specialNote": null
-      },
-      {
-       "time": "09:00",
        "docket": "26-20112",
        "caption": "Lauren Moody, Appellant v. Oscar Insurance Company.",
        "nature": "Civil",
@@ -1223,6 +1212,37 @@
        "nature": "Agency",
        "natureClass": "agc",
        "origin": "Federal Communications Commission",
+       "perSide": 20,
+       "submitted": false,
+       "specialNote": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-03-01",
+   "notes": [],
+   "panelVisible": false,
+   "panels": [
+    {
+     "city": "New Orleans, LA",
+     "room": "East Courtroom V",
+     "building": "VIDEO CONFERENCE",
+     "amPm": "p",
+     "judges": [],
+     "chief": null,
+     "notes": [],
+     "now": null,
+     "streamUrl": "https://5thcircuit.streamguys1.com/east",
+     "cases": [
+      {
+       "time": "14:00",
+       "docket": "26-60987",
+       "caption": "Placid Refining Company, Et Al., Petitioners v. U.S. Environmental Protection Agency, Et Al.",
+       "nature": "Agency",
+       "natureClass": "agc",
+       "origin": "Environmental Protection Agency",
        "perSide": 20,
        "submitted": false,
        "specialNote": null
