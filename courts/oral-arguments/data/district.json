@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T11:00:09+00:00",
+ "generated_at": "2026-12-12T05:59:50+00:00",
  "cases": [
   {
    "id": "dcd-26-cv-477",
@@ -39,15 +39,17 @@
    ],
    "deadlines": [
     {
-     "date": "2026-12-11",
-     "what": "The Government shall file a response by December 11, 2026, at 10:00 a.m."
-    },
-    {
      "date": "2026-12-30",
      "what": "Should Plaintiffs wish to file a response, that response is due by 5:00 p.m. on December 30, 2026.Signed by Judge Ana C."
     }
    ],
    "recent": [
+    {
+     "date": "2026-12-11",
+     "entry": 186,
+     "text": "RESPONSE to the Court's December 9, 2026 Minute Order filed by JESSICA BOWRON, DOUG BURGUM, DEPARTMENT OF INTERIOR, NATIONAL PARK SERVICE. (Attachments: # 1 Exhibit Declaration of M. Fils)(Robertson, Michael) (Entered: 12/11/2026)",
+     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289401/gov.uscourts.dcd.289401.186.0_1.pdf"
+    },
     {
      "date": "2026-12-09",
      "entry": 185,
@@ -101,12 +103,6 @@
      "entry": null,
      "text": "MINUTE ORDER. The preliminary injunction hearing set for 10:00 a.m. on Tuesday, December 8, 2026, will be held in-person in Courtroom 12. Consistent with the Court's prior Minute Order on November 23, 2026, the Court ORDERS that Jessica Bowron appear in-person at the hearing to present sworn testimony.The hearing will be accessible to the public via the Court's public access dial-in line, except for when sworn testimony is taken. The Court will begin the hearing by taking sworn testimony. The public access telephone number is 833-990-9400, and the access code is 787605272. It is ORDERED that t…",
      "doc": null
-    },
-    {
-     "date": "2026-12-06",
-     "entry": 181,
-     "text": "Memorandum in opposition to re 176 MOTION for Preliminary Injunction or, Alternatively, a Stay Under 5 U.S.C. § 705 Against Closure Of East Potomac Park MOTION to Stay and Motion for Stay Pending Appeal filed by JESSICA BOWRON, DOUG BURGUM, DEPARTMENT OF INTERIOR, NATIONAL PARK SERVICE. (Attachments: # 1 Exhibit NCPC Report, # 2 Exhibit CFA Letter)(Robertson, Michael) (Entered: 12/06/2026)",
-     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289401/gov.uscourts.dcd.289401.181.0.pdf"
     }
    ],
    "brief": {
@@ -267,7 +263,7 @@
     "through": "2026-10-30",
     "author": "Claude (AI)"
    },
-   "updated": "2026-12-11",
+   "updated": "2026-12-12",
    "stale": false
   },
   {
@@ -279,7 +275,7 @@
    "judge": "April M. Perry",
    "tz": "America/Chicago",
    "links": {
-    "docket": "https://www.courtlistener.com/docket/71795256/united-states-v-abughazaleh/"
+    "docket": "https://www.courtlistener.com/docket/71795281/united-states-v-abughazaleh/"
    },
    "related": [],
    "status_note": null,
@@ -321,10 +317,16 @@
    ],
    "recent": [
     {
+     "date": "2026-12-11",
+     "entry": 340,
+     "text": "MINUTE entry before the Honorable April M. Perry: The Court acknowledges receipt of a submission from the Government regarding the metadata provided to the Court with respect to the 10/14/2025 email to U.S. Attorney Boutros. There is a presumption that materials that underpin a judicial decision are open to public inspection unless they meet very specific criteria. See Baxter Intern., Inc. v. Abbott Laboratories, 297 F.3d 544, 545 (7th Cir. 2002). No such criteria appear to be present here, and therefore the Government is asked to file those materials publicly. To the extent that the Governmen…",
+     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488591/gov.uscourts.ilnd.488591.340.0.pdf"
+    },
+    {
      "date": "2026-12-10",
      "entry": 339,
      "text": "NOTICE of by All Plaintiffs as to Michael Rabbitt, Katherine Marie Abughazaleh, Andre Martin, Catherine Sharp, Brian Straw, Joselyn Walsh regarding evidentiary hearing,,,, 336 (Woodward, Stanley) (Entered: 12/10/2026)",
-     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488591/gov.uscourts.ilnd.488591.339.0.pdf"
+     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488593/gov.uscourts.ilnd.488593.339.0.pdf"
     },
     {
      "date": "2026-12-07",
@@ -373,12 +375,6 @@
      "entry": 331,
      "text": "MINUTE entry before the Honorable April M. Perry: The Government's motion 329 is denied, to the extent it requests that the12/2/2026 hearing \"not take place sooner than 24 hours following\" the Court's privilege ruling. It is granted insofar as the parties have now received the Court's privilege ruling approximately 20 hours in advance of the hearing. Mailed notice. (jcc,) (Entered: 12/01/2026)",
      "doc": "https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488593/gov.uscourts.ilnd.488593.331.0.pdf"
-    },
-    {
-     "date": "2026-12-01",
-     "entry": 330,
-     "text": "MEMORANDUM Opinion and Order: The Court rules on the Government's assertions of deliberative process privilege and work-product protection regarding the proposed testimony of intervenors AUSA Matthew Skiba, AUSA Andres Almendarez, and AUSA William Hogan in connection with the hearing scheduled for 12/2/2026. AUSA Almendarez's proffered testimony is permitted in full. The Court permits the proposed testimony of AUSA Skiba and AUSA Hogan subject to the limitations and exclusions set forth in the Opinion. Signed by the Honorable April M. Perry on 12/1/2026. Mailed notice. (jcc,) (Entered: 12/01/2…",
-     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488593/gov.uscourts.ilnd.488593.330.0.pdf"
     }
    ],
    "brief": {
@@ -499,7 +495,7 @@
     "through": "2026-11-09",
     "author": "Claude (AI)"
    },
-   "updated": "2026-12-11",
+   "updated": "2026-12-12",
    "stale": false
   },
   {
@@ -729,7 +725,7 @@
     "through": "2026-11-09",
     "author": "Claude (AI)"
    },
-   "updated": "2026-12-11",
+   "updated": "2026-12-12",
    "stale": false
   },
   {
@@ -954,7 +950,7 @@
     "through": "2026-11-09",
     "author": "Claude (AI)"
    },
-   "updated": "2026-12-11",
+   "updated": "2026-12-12",
    "stale": false
   }
  ]
