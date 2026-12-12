@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T05:58:31+00:00",
+ "generated_at": "2026-12-12T11:14:42+00:00",
  "courts": [
   "ca1",
   "ca4",
@@ -30217,6 +30217,656 @@
    "links": {
     "calendar": "https://www.ca6.uscourts.gov/oral-argument-calendars",
     "schedule": "https://www.ca6.uscourts.gov/sites/ca6/files/documents/oral_argument_calendars/2026%20Public%20Master%20Sitting%20Schedule.pdf",
+    "live": "https://www.ca6.uscourts.gov/live-arguments"
+   }
+  },
+  {
+   "id": "ca6-session-2027-01-25",
+   "court": "ca6",
+   "date": "2027-01-25",
+   "tz": "America/New_York",
+   "location": "Cincinnati, OH",
+   "note": "Court in session. The case list is posted about two weeks ahead.",
+   "links": {
+    "calendar": "https://www.ca6.uscourts.gov/oral-argument-calendars",
+    "schedule": "https://www.ca6.uscourts.gov/sites/ca6/files/documents/oral_argument_calendars/2027%20Public%20Sitting%20Schedule.pdf",
+    "live": "https://www.ca6.uscourts.gov/live-arguments"
+   }
+  },
+  {
+   "id": "ca6-session-2027-01-26",
+   "court": "ca6",
+   "date": "2027-01-26",
+   "tz": "America/New_York",
+   "location": "Cincinnati, OH",
+   "note": "Court in session. The case list is posted about two weeks ahead.",
+   "links": {
+    "calendar": "https://www.ca6.uscourts.gov/oral-argument-calendars",
+    "schedule": "https://www.ca6.uscourts.gov/sites/ca6/files/documents/oral_argument_calendars/2027%20Public%20Sitting%20Schedule.pdf",
+    "live": "https://www.ca6.uscourts.gov/live-arguments"
+   }
+  },
+  {
+   "id": "ca6-session-2027-01-27",
+   "court": "ca6",
+   "date": "2027-01-27",
+   "tz": "America/New_York",
+   "location": "Cincinnati, OH",
+   "note": "Court in session. The case list is posted about two weeks ahead.",
+   "links": {
+    "calendar": "https://www.ca6.uscourts.gov/oral-argument-calendars",
+    "schedule": "https://www.ca6.uscourts.gov/sites/ca6/files/documents/oral_argument_calendars/2027%20Public%20Sitting%20Schedule.pdf",
+    "live": "https://www.ca6.uscourts.gov/live-arguments"
+   }
+  },
+  {
+   "id": "ca6-session-2027-01-28",
+   "court": "ca6",
+   "date": "2027-01-28",
+   "tz": "America/New_York",
+   "location": "Cincinnati, OH",
+   "note": "Court in session. The case list is posted about two weeks ahead.",
+   "links": {
+    "calendar": "https://www.ca6.uscourts.gov/oral-argument-calendars",
+    "schedule": "https://www.ca6.uscourts.gov/sites/ca6/files/documents/oral_argument_calendars/2027%20Public%20Sitting%20Schedule.pdf",
+    "live": "https://www.ca6.uscourts.gov/live-arguments"
+   }
+  },
+  {
+   "id": "ca6-session-2027-01-29",
+   "court": "ca6",
+   "date": "2027-01-29",
+   "tz": "America/New_York",
+   "location": "Cincinnati, OH",
+   "note": "Court in session. The case list is posted about two weeks ahead.",
+   "links": {
+    "calendar": "https://www.ca6.uscourts.gov/oral-argument-calendars",
+    "schedule": "https://www.ca6.uscourts.gov/sites/ca6/files/documents/oral_argument_calendars/2027%20Public%20Sitting%20Schedule.pdf",
+    "live": "https://www.ca6.uscourts.gov/live-arguments"
+   }
+  },
+  {
+   "id": "ca6-session-2027-02-01",
+   "court": "ca6",
+   "date": "2027-02-01",
+   "tz": "America/New_York",
+   "location": "Cincinnati, OH",
+   "note": "Court in session. The case list is posted about two weeks ahead.",
+   "links": {
+    "calendar": "https://www.ca6.uscourts.gov/oral-argument-calendars",
+    "schedule": "https://www.ca6.uscourts.gov/sites/ca6/files/documents/oral_argument_calendars/2027%20Public%20Sitting%20Schedule.pdf",
+    "live": "https://www.ca6.uscourts.gov/live-arguments"
+   }
+  },
+  {
+   "id": "ca6-session-2027-02-02",
+   "court": "ca6",
+   "date": "2027-02-02",
+   "tz": "America/New_York",
+   "location": "Cincinnati, OH",
+   "note": "Court in session. The case list is posted about two weeks ahead.",
+   "links": {
+    "calendar": "https://www.ca6.uscourts.gov/oral-argument-calendars",
+    "schedule": "https://www.ca6.uscourts.gov/sites/ca6/files/documents/oral_argument_calendars/2027%20Public%20Sitting%20Schedule.pdf",
+    "live": "https://www.ca6.uscourts.gov/live-arguments"
+   }
+  },
+  {
+   "id": "ca6-session-2027-02-03",
+   "court": "ca6",
+   "date": "2027-02-03",
+   "tz": "America/New_York",
+   "location": "Cincinnati, OH",
+   "note": "Court in session. The case list is posted about two weeks ahead.",
+   "links": {
+    "calendar": "https://www.ca6.uscourts.gov/oral-argument-calendars",
+    "schedule": "https://www.ca6.uscourts.gov/sites/ca6/files/documents/oral_argument_calendars/2027%20Public%20Sitting%20Schedule.pdf",
+    "live": "https://www.ca6.uscourts.gov/live-arguments"
+   }
+  },
+  {
+   "id": "ca6-session-2027-02-04",
+   "court": "ca6",
+   "date": "2027-02-04",
+   "tz": "America/New_York",
+   "location": "Cincinnati, OH",
+   "note": "Court in session. The case list is posted about two weeks ahead.",
+   "links": {
+    "calendar": "https://www.ca6.uscourts.gov/oral-argument-calendars",
+    "schedule": "https://www.ca6.uscourts.gov/sites/ca6/files/documents/oral_argument_calendars/2027%20Public%20Sitting%20Schedule.pdf",
+    "live": "https://www.ca6.uscourts.gov/live-arguments"
+   }
+  },
+  {
+   "id": "ca6-session-2027-02-05",
+   "court": "ca6",
+   "date": "2027-02-05",
+   "tz": "America/New_York",
+   "location": "Cincinnati, OH",
+   "note": "Court in session. The case list is posted about two weeks ahead.",
+   "links": {
+    "calendar": "https://www.ca6.uscourts.gov/oral-argument-calendars",
+    "schedule": "https://www.ca6.uscourts.gov/sites/ca6/files/documents/oral_argument_calendars/2027%20Public%20Sitting%20Schedule.pdf",
+    "live": "https://www.ca6.uscourts.gov/live-arguments"
+   }
+  },
+  {
+   "id": "ca6-session-2027-03-08",
+   "court": "ca6",
+   "date": "2027-03-08",
+   "tz": "America/New_York",
+   "location": "Cincinnati, OH",
+   "note": "Court in session. The case list is posted about two weeks ahead.",
+   "links": {
+    "calendar": "https://www.ca6.uscourts.gov/oral-argument-calendars",
+    "schedule": "https://www.ca6.uscourts.gov/sites/ca6/files/documents/oral_argument_calendars/2027%20Public%20Sitting%20Schedule.pdf",
+    "live": "https://www.ca6.uscourts.gov/live-arguments"
+   }
+  },
+  {
+   "id": "ca6-session-2027-03-09",
+   "court": "ca6",
+   "date": "2027-03-09",
+   "tz": "America/New_York",
+   "location": "Cincinnati, OH",
+   "note": "Court in session. The case list is posted about two weeks ahead.",
+   "links": {
+    "calendar": "https://www.ca6.uscourts.gov/oral-argument-calendars",
+    "schedule": "https://www.ca6.uscourts.gov/sites/ca6/files/documents/oral_argument_calendars/2027%20Public%20Sitting%20Schedule.pdf",
+    "live": "https://www.ca6.uscourts.gov/live-arguments"
+   }
+  },
+  {
+   "id": "ca6-session-2027-03-10",
+   "court": "ca6",
+   "date": "2027-03-10",
+   "tz": "America/New_York",
+   "location": "Cincinnati, OH",
+   "note": "Court in session. The case list is posted about two weeks ahead.",
+   "links": {
+    "calendar": "https://www.ca6.uscourts.gov/oral-argument-calendars",
+    "schedule": "https://www.ca6.uscourts.gov/sites/ca6/files/documents/oral_argument_calendars/2027%20Public%20Sitting%20Schedule.pdf",
+    "live": "https://www.ca6.uscourts.gov/live-arguments"
+   }
+  },
+  {
+   "id": "ca6-session-2027-03-11",
+   "court": "ca6",
+   "date": "2027-03-11",
+   "tz": "America/New_York",
+   "location": "Cincinnati, OH",
+   "note": "Court in session. The case list is posted about two weeks ahead.",
+   "links": {
+    "calendar": "https://www.ca6.uscourts.gov/oral-argument-calendars",
+    "schedule": "https://www.ca6.uscourts.gov/sites/ca6/files/documents/oral_argument_calendars/2027%20Public%20Sitting%20Schedule.pdf",
+    "live": "https://www.ca6.uscourts.gov/live-arguments"
+   }
+  },
+  {
+   "id": "ca6-session-2027-03-12",
+   "court": "ca6",
+   "date": "2027-03-12",
+   "tz": "America/New_York",
+   "location": "Cincinnati, OH",
+   "note": "Court in session. The case list is posted about two weeks ahead.",
+   "links": {
+    "calendar": "https://www.ca6.uscourts.gov/oral-argument-calendars",
+    "schedule": "https://www.ca6.uscourts.gov/sites/ca6/files/documents/oral_argument_calendars/2027%20Public%20Sitting%20Schedule.pdf",
+    "live": "https://www.ca6.uscourts.gov/live-arguments"
+   }
+  },
+  {
+   "id": "ca6-session-2027-04-26",
+   "court": "ca6",
+   "date": "2027-04-26",
+   "tz": "America/New_York",
+   "location": "Cincinnati, OH",
+   "note": "Court in session. The case list is posted about two weeks ahead.",
+   "links": {
+    "calendar": "https://www.ca6.uscourts.gov/oral-argument-calendars",
+    "schedule": "https://www.ca6.uscourts.gov/sites/ca6/files/documents/oral_argument_calendars/2027%20Public%20Sitting%20Schedule.pdf",
+    "live": "https://www.ca6.uscourts.gov/live-arguments"
+   }
+  },
+  {
+   "id": "ca6-session-2027-04-27",
+   "court": "ca6",
+   "date": "2027-04-27",
+   "tz": "America/New_York",
+   "location": "Cincinnati, OH",
+   "note": "Court in session. The case list is posted about two weeks ahead.",
+   "links": {
+    "calendar": "https://www.ca6.uscourts.gov/oral-argument-calendars",
+    "schedule": "https://www.ca6.uscourts.gov/sites/ca6/files/documents/oral_argument_calendars/2027%20Public%20Sitting%20Schedule.pdf",
+    "live": "https://www.ca6.uscourts.gov/live-arguments"
+   }
+  },
+  {
+   "id": "ca6-session-2027-04-28",
+   "court": "ca6",
+   "date": "2027-04-28",
+   "tz": "America/New_York",
+   "location": "Cincinnati, OH",
+   "note": "Court in session. The case list is posted about two weeks ahead.",
+   "links": {
+    "calendar": "https://www.ca6.uscourts.gov/oral-argument-calendars",
+    "schedule": "https://www.ca6.uscourts.gov/sites/ca6/files/documents/oral_argument_calendars/2027%20Public%20Sitting%20Schedule.pdf",
+    "live": "https://www.ca6.uscourts.gov/live-arguments"
+   }
+  },
+  {
+   "id": "ca6-session-2027-04-29",
+   "court": "ca6",
+   "date": "2027-04-29",
+   "tz": "America/New_York",
+   "location": "Cincinnati, OH",
+   "note": "Court in session. The case list is posted about two weeks ahead.",
+   "links": {
+    "calendar": "https://www.ca6.uscourts.gov/oral-argument-calendars",
+    "schedule": "https://www.ca6.uscourts.gov/sites/ca6/files/documents/oral_argument_calendars/2027%20Public%20Sitting%20Schedule.pdf",
+    "live": "https://www.ca6.uscourts.gov/live-arguments"
+   }
+  },
+  {
+   "id": "ca6-session-2027-04-30",
+   "court": "ca6",
+   "date": "2027-04-30",
+   "tz": "America/New_York",
+   "location": "Cincinnati, OH",
+   "note": "Court in session. The case list is posted about two weeks ahead.",
+   "links": {
+    "calendar": "https://www.ca6.uscourts.gov/oral-argument-calendars",
+    "schedule": "https://www.ca6.uscourts.gov/sites/ca6/files/documents/oral_argument_calendars/2027%20Public%20Sitting%20Schedule.pdf",
+    "live": "https://www.ca6.uscourts.gov/live-arguments"
+   }
+  },
+  {
+   "id": "ca6-session-2027-05-03",
+   "court": "ca6",
+   "date": "2027-05-03",
+   "tz": "America/New_York",
+   "location": "Cincinnati, OH",
+   "note": "Court in session. The case list is posted about two weeks ahead.",
+   "links": {
+    "calendar": "https://www.ca6.uscourts.gov/oral-argument-calendars",
+    "schedule": "https://www.ca6.uscourts.gov/sites/ca6/files/documents/oral_argument_calendars/2027%20Public%20Sitting%20Schedule.pdf",
+    "live": "https://www.ca6.uscourts.gov/live-arguments"
+   }
+  },
+  {
+   "id": "ca6-session-2027-05-04",
+   "court": "ca6",
+   "date": "2027-05-04",
+   "tz": "America/New_York",
+   "location": "Cincinnati, OH",
+   "note": "Court in session. The case list is posted about two weeks ahead.",
+   "links": {
+    "calendar": "https://www.ca6.uscourts.gov/oral-argument-calendars",
+    "schedule": "https://www.ca6.uscourts.gov/sites/ca6/files/documents/oral_argument_calendars/2027%20Public%20Sitting%20Schedule.pdf",
+    "live": "https://www.ca6.uscourts.gov/live-arguments"
+   }
+  },
+  {
+   "id": "ca6-session-2027-05-05",
+   "court": "ca6",
+   "date": "2027-05-05",
+   "tz": "America/New_York",
+   "location": "Cincinnati, OH",
+   "note": "Court in session. The case list is posted about two weeks ahead.",
+   "links": {
+    "calendar": "https://www.ca6.uscourts.gov/oral-argument-calendars",
+    "schedule": "https://www.ca6.uscourts.gov/sites/ca6/files/documents/oral_argument_calendars/2027%20Public%20Sitting%20Schedule.pdf",
+    "live": "https://www.ca6.uscourts.gov/live-arguments"
+   }
+  },
+  {
+   "id": "ca6-session-2027-05-06",
+   "court": "ca6",
+   "date": "2027-05-06",
+   "tz": "America/New_York",
+   "location": "Cincinnati, OH",
+   "note": "Court in session. The case list is posted about two weeks ahead.",
+   "links": {
+    "calendar": "https://www.ca6.uscourts.gov/oral-argument-calendars",
+    "schedule": "https://www.ca6.uscourts.gov/sites/ca6/files/documents/oral_argument_calendars/2027%20Public%20Sitting%20Schedule.pdf",
+    "live": "https://www.ca6.uscourts.gov/live-arguments"
+   }
+  },
+  {
+   "id": "ca6-session-2027-05-07",
+   "court": "ca6",
+   "date": "2027-05-07",
+   "tz": "America/New_York",
+   "location": "Cincinnati, OH",
+   "note": "Court in session. The case list is posted about two weeks ahead.",
+   "links": {
+    "calendar": "https://www.ca6.uscourts.gov/oral-argument-calendars",
+    "schedule": "https://www.ca6.uscourts.gov/sites/ca6/files/documents/oral_argument_calendars/2027%20Public%20Sitting%20Schedule.pdf",
+    "live": "https://www.ca6.uscourts.gov/live-arguments"
+   }
+  },
+  {
+   "id": "ca6-session-2027-06-07",
+   "court": "ca6",
+   "date": "2027-06-07",
+   "tz": "America/New_York",
+   "location": "Cincinnati, OH",
+   "note": "Court in session. The case list is posted about two weeks ahead.",
+   "links": {
+    "calendar": "https://www.ca6.uscourts.gov/oral-argument-calendars",
+    "schedule": "https://www.ca6.uscourts.gov/sites/ca6/files/documents/oral_argument_calendars/2027%20Public%20Sitting%20Schedule.pdf",
+    "live": "https://www.ca6.uscourts.gov/live-arguments"
+   }
+  },
+  {
+   "id": "ca6-session-2027-06-08",
+   "court": "ca6",
+   "date": "2027-06-08",
+   "tz": "America/New_York",
+   "location": "Cincinnati, OH",
+   "note": "Court in session. The case list is posted about two weeks ahead.",
+   "links": {
+    "calendar": "https://www.ca6.uscourts.gov/oral-argument-calendars",
+    "schedule": "https://www.ca6.uscourts.gov/sites/ca6/files/documents/oral_argument_calendars/2027%20Public%20Sitting%20Schedule.pdf",
+    "live": "https://www.ca6.uscourts.gov/live-arguments"
+   }
+  },
+  {
+   "id": "ca6-session-2027-06-09",
+   "court": "ca6",
+   "date": "2027-06-09",
+   "tz": "America/New_York",
+   "location": "Cincinnati, OH",
+   "note": "Court in session. The case list is posted about two weeks ahead.",
+   "links": {
+    "calendar": "https://www.ca6.uscourts.gov/oral-argument-calendars",
+    "schedule": "https://www.ca6.uscourts.gov/sites/ca6/files/documents/oral_argument_calendars/2027%20Public%20Sitting%20Schedule.pdf",
+    "live": "https://www.ca6.uscourts.gov/live-arguments"
+   }
+  },
+  {
+   "id": "ca6-session-2027-06-10",
+   "court": "ca6",
+   "date": "2027-06-10",
+   "tz": "America/New_York",
+   "location": "Cincinnati, OH",
+   "note": "Court in session. The case list is posted about two weeks ahead.",
+   "links": {
+    "calendar": "https://www.ca6.uscourts.gov/oral-argument-calendars",
+    "schedule": "https://www.ca6.uscourts.gov/sites/ca6/files/documents/oral_argument_calendars/2027%20Public%20Sitting%20Schedule.pdf",
+    "live": "https://www.ca6.uscourts.gov/live-arguments"
+   }
+  },
+  {
+   "id": "ca6-session-2027-06-11",
+   "court": "ca6",
+   "date": "2027-06-11",
+   "tz": "America/New_York",
+   "location": "Cincinnati, OH",
+   "note": "Court in session. The case list is posted about two weeks ahead.",
+   "links": {
+    "calendar": "https://www.ca6.uscourts.gov/oral-argument-calendars",
+    "schedule": "https://www.ca6.uscourts.gov/sites/ca6/files/documents/oral_argument_calendars/2027%20Public%20Sitting%20Schedule.pdf",
+    "live": "https://www.ca6.uscourts.gov/live-arguments"
+   }
+  },
+  {
+   "id": "ca6-session-2027-07-19",
+   "court": "ca6",
+   "date": "2027-07-19",
+   "tz": "America/New_York",
+   "location": "Cincinnati, OH",
+   "note": "Court in session. The case list is posted about two weeks ahead.",
+   "links": {
+    "calendar": "https://www.ca6.uscourts.gov/oral-argument-calendars",
+    "schedule": "https://www.ca6.uscourts.gov/sites/ca6/files/documents/oral_argument_calendars/2027%20Public%20Sitting%20Schedule.pdf",
+    "live": "https://www.ca6.uscourts.gov/live-arguments"
+   }
+  },
+  {
+   "id": "ca6-session-2027-07-20",
+   "court": "ca6",
+   "date": "2027-07-20",
+   "tz": "America/New_York",
+   "location": "Cincinnati, OH",
+   "note": "Court in session. The case list is posted about two weeks ahead.",
+   "links": {
+    "calendar": "https://www.ca6.uscourts.gov/oral-argument-calendars",
+    "schedule": "https://www.ca6.uscourts.gov/sites/ca6/files/documents/oral_argument_calendars/2027%20Public%20Sitting%20Schedule.pdf",
+    "live": "https://www.ca6.uscourts.gov/live-arguments"
+   }
+  },
+  {
+   "id": "ca6-session-2027-07-21",
+   "court": "ca6",
+   "date": "2027-07-21",
+   "tz": "America/New_York",
+   "location": "Cincinnati, OH",
+   "note": "Court in session. The case list is posted about two weeks ahead.",
+   "links": {
+    "calendar": "https://www.ca6.uscourts.gov/oral-argument-calendars",
+    "schedule": "https://www.ca6.uscourts.gov/sites/ca6/files/documents/oral_argument_calendars/2027%20Public%20Sitting%20Schedule.pdf",
+    "live": "https://www.ca6.uscourts.gov/live-arguments"
+   }
+  },
+  {
+   "id": "ca6-session-2027-07-22",
+   "court": "ca6",
+   "date": "2027-07-22",
+   "tz": "America/New_York",
+   "location": "Cincinnati, OH",
+   "note": "Court in session. The case list is posted about two weeks ahead.",
+   "links": {
+    "calendar": "https://www.ca6.uscourts.gov/oral-argument-calendars",
+    "schedule": "https://www.ca6.uscourts.gov/sites/ca6/files/documents/oral_argument_calendars/2027%20Public%20Sitting%20Schedule.pdf",
+    "live": "https://www.ca6.uscourts.gov/live-arguments"
+   }
+  },
+  {
+   "id": "ca6-session-2027-07-23",
+   "court": "ca6",
+   "date": "2027-07-23",
+   "tz": "America/New_York",
+   "location": "Cincinnati, OH",
+   "note": "Court in session. The case list is posted about two weeks ahead.",
+   "links": {
+    "calendar": "https://www.ca6.uscourts.gov/oral-argument-calendars",
+    "schedule": "https://www.ca6.uscourts.gov/sites/ca6/files/documents/oral_argument_calendars/2027%20Public%20Sitting%20Schedule.pdf",
+    "live": "https://www.ca6.uscourts.gov/live-arguments"
+   }
+  },
+  {
+   "id": "ca6-session-2027-07-26",
+   "court": "ca6",
+   "date": "2027-07-26",
+   "tz": "America/New_York",
+   "location": "Cincinnati, OH",
+   "note": "Court in session. The case list is posted about two weeks ahead.",
+   "links": {
+    "calendar": "https://www.ca6.uscourts.gov/oral-argument-calendars",
+    "schedule": "https://www.ca6.uscourts.gov/sites/ca6/files/documents/oral_argument_calendars/2027%20Public%20Sitting%20Schedule.pdf",
+    "live": "https://www.ca6.uscourts.gov/live-arguments"
+   }
+  },
+  {
+   "id": "ca6-session-2027-07-27",
+   "court": "ca6",
+   "date": "2027-07-27",
+   "tz": "America/New_York",
+   "location": "Cincinnati, OH",
+   "note": "Court in session. The case list is posted about two weeks ahead.",
+   "links": {
+    "calendar": "https://www.ca6.uscourts.gov/oral-argument-calendars",
+    "schedule": "https://www.ca6.uscourts.gov/sites/ca6/files/documents/oral_argument_calendars/2027%20Public%20Sitting%20Schedule.pdf",
+    "live": "https://www.ca6.uscourts.gov/live-arguments"
+   }
+  },
+  {
+   "id": "ca6-session-2027-07-28",
+   "court": "ca6",
+   "date": "2027-07-28",
+   "tz": "America/New_York",
+   "location": "Cincinnati, OH",
+   "note": "Court in session. The case list is posted about two weeks ahead.",
+   "links": {
+    "calendar": "https://www.ca6.uscourts.gov/oral-argument-calendars",
+    "schedule": "https://www.ca6.uscourts.gov/sites/ca6/files/documents/oral_argument_calendars/2027%20Public%20Sitting%20Schedule.pdf",
+    "live": "https://www.ca6.uscourts.gov/live-arguments"
+   }
+  },
+  {
+   "id": "ca6-session-2027-07-29",
+   "court": "ca6",
+   "date": "2027-07-29",
+   "tz": "America/New_York",
+   "location": "Cincinnati, OH",
+   "note": "Court in session. The case list is posted about two weeks ahead.",
+   "links": {
+    "calendar": "https://www.ca6.uscourts.gov/oral-argument-calendars",
+    "schedule": "https://www.ca6.uscourts.gov/sites/ca6/files/documents/oral_argument_calendars/2027%20Public%20Sitting%20Schedule.pdf",
+    "live": "https://www.ca6.uscourts.gov/live-arguments"
+   }
+  },
+  {
+   "id": "ca6-session-2027-07-30",
+   "court": "ca6",
+   "date": "2027-07-30",
+   "tz": "America/New_York",
+   "location": "Cincinnati, OH",
+   "note": "Court in session. The case list is posted about two weeks ahead.",
+   "links": {
+    "calendar": "https://www.ca6.uscourts.gov/oral-argument-calendars",
+    "schedule": "https://www.ca6.uscourts.gov/sites/ca6/files/documents/oral_argument_calendars/2027%20Public%20Sitting%20Schedule.pdf",
+    "live": "https://www.ca6.uscourts.gov/live-arguments"
+   }
+  },
+  {
+   "id": "ca6-session-2027-10-18",
+   "court": "ca6",
+   "date": "2027-10-18",
+   "tz": "America/New_York",
+   "location": "Cincinnati, OH",
+   "note": "Court in session. The case list is posted about two weeks ahead.",
+   "links": {
+    "calendar": "https://www.ca6.uscourts.gov/oral-argument-calendars",
+    "schedule": "https://www.ca6.uscourts.gov/sites/ca6/files/documents/oral_argument_calendars/2027%20Public%20Sitting%20Schedule.pdf",
+    "live": "https://www.ca6.uscourts.gov/live-arguments"
+   }
+  },
+  {
+   "id": "ca6-session-2027-10-19",
+   "court": "ca6",
+   "date": "2027-10-19",
+   "tz": "America/New_York",
+   "location": "Cincinnati, OH",
+   "note": "Court in session. The case list is posted about two weeks ahead.",
+   "links": {
+    "calendar": "https://www.ca6.uscourts.gov/oral-argument-calendars",
+    "schedule": "https://www.ca6.uscourts.gov/sites/ca6/files/documents/oral_argument_calendars/2027%20Public%20Sitting%20Schedule.pdf",
+    "live": "https://www.ca6.uscourts.gov/live-arguments"
+   }
+  },
+  {
+   "id": "ca6-session-2027-10-20",
+   "court": "ca6",
+   "date": "2027-10-20",
+   "tz": "America/New_York",
+   "location": "Cincinnati, OH",
+   "note": "Court in session. The case list is posted about two weeks ahead.",
+   "links": {
+    "calendar": "https://www.ca6.uscourts.gov/oral-argument-calendars",
+    "schedule": "https://www.ca6.uscourts.gov/sites/ca6/files/documents/oral_argument_calendars/2027%20Public%20Sitting%20Schedule.pdf",
+    "live": "https://www.ca6.uscourts.gov/live-arguments"
+   }
+  },
+  {
+   "id": "ca6-session-2027-10-21",
+   "court": "ca6",
+   "date": "2027-10-21",
+   "tz": "America/New_York",
+   "location": "Cincinnati, OH",
+   "note": "Court in session. The case list is posted about two weeks ahead.",
+   "links": {
+    "calendar": "https://www.ca6.uscourts.gov/oral-argument-calendars",
+    "schedule": "https://www.ca6.uscourts.gov/sites/ca6/files/documents/oral_argument_calendars/2027%20Public%20Sitting%20Schedule.pdf",
+    "live": "https://www.ca6.uscourts.gov/live-arguments"
+   }
+  },
+  {
+   "id": "ca6-session-2027-10-22",
+   "court": "ca6",
+   "date": "2027-10-22",
+   "tz": "America/New_York",
+   "location": "Cincinnati, OH",
+   "note": "Court in session. The case list is posted about two weeks ahead.",
+   "links": {
+    "calendar": "https://www.ca6.uscourts.gov/oral-argument-calendars",
+    "schedule": "https://www.ca6.uscourts.gov/sites/ca6/files/documents/oral_argument_calendars/2027%20Public%20Sitting%20Schedule.pdf",
+    "live": "https://www.ca6.uscourts.gov/live-arguments"
+   }
+  },
+  {
+   "id": "ca6-session-2027-12-13",
+   "court": "ca6",
+   "date": "2027-12-13",
+   "tz": "America/New_York",
+   "location": "Cincinnati, OH",
+   "note": "Court in session. The case list is posted about two weeks ahead.",
+   "links": {
+    "calendar": "https://www.ca6.uscourts.gov/oral-argument-calendars",
+    "schedule": "https://www.ca6.uscourts.gov/sites/ca6/files/documents/oral_argument_calendars/2027%20Public%20Sitting%20Schedule.pdf",
+    "live": "https://www.ca6.uscourts.gov/live-arguments"
+   }
+  },
+  {
+   "id": "ca6-session-2027-12-14",
+   "court": "ca6",
+   "date": "2027-12-14",
+   "tz": "America/New_York",
+   "location": "Cincinnati, OH",
+   "note": "Court in session. The case list is posted about two weeks ahead.",
+   "links": {
+    "calendar": "https://www.ca6.uscourts.gov/oral-argument-calendars",
+    "schedule": "https://www.ca6.uscourts.gov/sites/ca6/files/documents/oral_argument_calendars/2027%20Public%20Sitting%20Schedule.pdf",
+    "live": "https://www.ca6.uscourts.gov/live-arguments"
+   }
+  },
+  {
+   "id": "ca6-session-2027-12-15",
+   "court": "ca6",
+   "date": "2027-12-15",
+   "tz": "America/New_York",
+   "location": "Cincinnati, OH",
+   "note": "Court in session. The case list is posted about two weeks ahead.",
+   "links": {
+    "calendar": "https://www.ca6.uscourts.gov/oral-argument-calendars",
+    "schedule": "https://www.ca6.uscourts.gov/sites/ca6/files/documents/oral_argument_calendars/2027%20Public%20Sitting%20Schedule.pdf",
+    "live": "https://www.ca6.uscourts.gov/live-arguments"
+   }
+  },
+  {
+   "id": "ca6-session-2027-12-16",
+   "court": "ca6",
+   "date": "2027-12-16",
+   "tz": "America/New_York",
+   "location": "Cincinnati, OH",
+   "note": "Court in session. The case list is posted about two weeks ahead.",
+   "links": {
+    "calendar": "https://www.ca6.uscourts.gov/oral-argument-calendars",
+    "schedule": "https://www.ca6.uscourts.gov/sites/ca6/files/documents/oral_argument_calendars/2027%20Public%20Sitting%20Schedule.pdf",
+    "live": "https://www.ca6.uscourts.gov/live-arguments"
+   }
+  },
+  {
+   "id": "ca6-session-2027-12-17",
+   "court": "ca6",
+   "date": "2027-12-17",
+   "tz": "America/New_York",
+   "location": "Cincinnati, OH",
+   "note": "Court in session. The case list is posted about two weeks ahead.",
+   "links": {
+    "calendar": "https://www.ca6.uscourts.gov/oral-argument-calendars",
+    "schedule": "https://www.ca6.uscourts.gov/sites/ca6/files/documents/oral_argument_calendars/2027%20Public%20Sitting%20Schedule.pdf",
     "live": "https://www.ca6.uscourts.gov/live-arguments"
    }
   }
