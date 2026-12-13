@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T11:16:03+00:00",
+ "generated_at": "2026-12-13T04:36:34+00:00",
  "cases": [
   {
    "id": "dcd-26-cv-477",
@@ -44,6 +44,12 @@
     }
    ],
    "recent": [
+    {
+     "date": "2026-12-11",
+     "entry": 187,
+     "text": "RESPONSE to Defendants' Supplemental Brief and Reply in Support of Conditional Motion for Leave to File a Supplemental Complaint filed by DC PRESERVATION LEAGUE, ALEX DICKSON, DAVE ROBERTS. (Deffebach, Anna) (Entered: 12/11/2026)",
+     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289401/gov.uscourts.dcd.289401.187.0.pdf"
+    },
     {
      "date": "2026-12-11",
      "entry": 186,
@@ -97,12 +103,6 @@
      "entry": 182,
      "text": "REPLY to opposition to motion re 176 Motion for Preliminary Injunction,,, Motion to Stay,, filed by DC PRESERVATION LEAGUE, ALEX DICKSON, DAVE ROBERTS. (Bardwell, Will) (Entered: 12/07/2026)",
      "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289401/gov.uscourts.dcd.289401.182.0.pdf"
-    },
-    {
-     "date": "2026-12-07",
-     "entry": null,
-     "text": "MINUTE ORDER. The preliminary injunction hearing set for 10:00 a.m. on Tuesday, December 8, 2026, will be held in-person in Courtroom 12. Consistent with the Court's prior Minute Order on November 23, 2026, the Court ORDERS that Jessica Bowron appear in-person at the hearing to present sworn testimony.The hearing will be accessible to the public via the Court's public access dial-in line, except for when sworn testimony is taken. The Court will begin the hearing by taking sworn testimony. The public access telephone number is 833-990-9400, and the access code is 787605272. It is ORDERED that t…",
-     "doc": null
     }
    ],
    "brief": {
@@ -263,7 +263,7 @@
     "through": "2026-10-30",
     "author": "Claude (AI)"
    },
-   "updated": "2026-12-12",
+   "updated": "2026-12-13",
    "stale": false
   },
   {
@@ -275,7 +275,7 @@
    "judge": "April M. Perry",
    "tz": "America/Chicago",
    "links": {
-    "docket": "https://www.courtlistener.com/docket/71795281/united-states-v-abughazaleh/"
+    "docket": "https://www.courtlistener.com/docket/71795256/united-states-v-abughazaleh/"
    },
    "related": [],
    "status_note": null,
@@ -316,6 +316,12 @@
     }
    ],
    "recent": [
+    {
+     "date": "2026-12-11",
+     "entry": 341,
+     "text": "NOTICE of by All Plaintiffs as to Michael Rabbitt, Katherine Marie Abughazaleh, Andre Martin, Catherine Sharp, Brian Straw, Joselyn Walsh regarding text entry,, 340 (Attachments: # 1 December 10 Submission, # 2 Declaration, # 3 Declaration)(Woodward, Stanley) (Entered: 12/11/2026)",
+     "doc": null
+    },
     {
      "date": "2026-12-11",
      "entry": 340,
@@ -369,12 +375,6 @@
      "entry": 332,
      "text": "ATTORNEY Appearance for USA byDarryl A. Goldberg for non-party intervenor Andrew S. Boutros (Goldberg, Darryl) (Entered: 12/01/2026)",
      "doc": "https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488591/gov.uscourts.ilnd.488591.332.0.pdf"
-    },
-    {
-     "date": "2026-12-01",
-     "entry": 331,
-     "text": "MINUTE entry before the Honorable April M. Perry: The Government's motion 329 is denied, to the extent it requests that the12/2/2026 hearing \"not take place sooner than 24 hours following\" the Court's privilege ruling. It is granted insofar as the parties have now received the Court's privilege ruling approximately 20 hours in advance of the hearing. Mailed notice. (jcc,) (Entered: 12/01/2026)",
-     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488593/gov.uscourts.ilnd.488593.331.0.pdf"
     }
    ],
    "brief": {
@@ -495,7 +495,7 @@
     "through": "2026-11-09",
     "author": "Claude (AI)"
    },
-   "updated": "2026-12-12",
+   "updated": "2026-12-13",
    "stale": false
   },
   {
@@ -725,7 +725,7 @@
     "through": "2026-11-09",
     "author": "Claude (AI)"
    },
-   "updated": "2026-12-12",
+   "updated": "2026-12-13",
    "stale": false
   },
   {
@@ -950,7 +950,7 @@
     "through": "2026-11-09",
     "author": "Claude (AI)"
    },
-   "updated": "2026-12-12",
+   "updated": "2026-12-13",
    "stale": false
   }
  ]
