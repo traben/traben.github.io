@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T04:36:34+00:00",
+ "generated_at": "2026-12-14T03:53:32+00:00",
  "cases": [
   {
    "id": "dcd-26-cv-477",
@@ -44,6 +44,18 @@
     }
    ],
    "recent": [
+    {
+     "date": "2026-12-12",
+     "entry": 189,
+     "text": "ORDER granting Plaintiffs' 176 Motion for Preliminary Injunction. See document for details. Signed by Judge Ana C. Reyes on 12/12/2026. (lcacr3) (Entered: 12/12/2026)",
+     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289401/gov.uscourts.dcd.289401.189.0.pdf"
+    },
+    {
+     "date": "2026-12-12",
+     "entry": 188,
+     "text": "MEMORANDUM OPINION granting Plaintiffs' 176 Motion for Preliminary Injunction. See document for details. Signed by Judge Ana C. Reyes on 12/12/2026. (lcacr3) (Entered: 12/12/2026)",
+     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289401/gov.uscourts.dcd.289401.188.0.pdf"
+    },
     {
      "date": "2026-12-11",
      "entry": 187,
@@ -91,18 +103,6 @@
      "entry": 183,
      "text": "NOTICE of December 4 Submission to NCPC by JESSICA BOWRON, DOUG BURGUM, DEPARTMENT OF INTERIOR, NATIONAL PARK SERVICE (Attachments: # 1 Exhibit December 4 Submission to NCPC)(Robertson, Michael) (Entered: 12/08/2026)",
      "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289401/gov.uscourts.dcd.289401.183.0.pdf"
-    },
-    {
-     "date": "2026-12-08",
-     "entry": null,
-     "text": "MINUTE ORDER. The public access telephone line will be opened at 2:00 because sworn testimony is complete. See Min. Order (Dec. 7, 2026).The public access dial-in number is 833-990-9400, and the access code is 787605272. It is ORDERED that the attendees using the public access telephone line shall adhere to the following: Persons remotely accessing court proceedings are reminded of the general prohibition against photographing, recording, and rebroadcasting any court proceedings (including those held by telephone or videoconference). Violation of these prohibitions may result in sanctions, inc…",
-     "doc": null
-    },
-    {
-     "date": "2026-12-07",
-     "entry": 182,
-     "text": "REPLY to opposition to motion re 176 Motion for Preliminary Injunction,,, Motion to Stay,, filed by DC PRESERVATION LEAGUE, ALEX DICKSON, DAVE ROBERTS. (Bardwell, Will) (Entered: 12/07/2026)",
-     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289401/gov.uscourts.dcd.289401.182.0.pdf"
     }
    ],
    "brief": {
@@ -263,7 +263,7 @@
     "through": "2026-10-30",
     "author": "Claude (AI)"
    },
-   "updated": "2026-12-13",
+   "updated": "2026-12-14",
    "stale": false
   },
   {
@@ -495,7 +495,7 @@
     "through": "2026-11-09",
     "author": "Claude (AI)"
    },
-   "updated": "2026-12-13",
+   "updated": "2026-12-14",
    "stale": false
   },
   {
@@ -725,7 +725,7 @@
     "through": "2026-11-09",
     "author": "Claude (AI)"
    },
-   "updated": "2026-12-13",
+   "updated": "2026-12-14",
    "stale": false
   },
   {
@@ -950,7 +950,7 @@
     "through": "2026-11-09",
     "author": "Claude (AI)"
    },
-   "updated": "2026-12-13",
+   "updated": "2026-12-14",
    "stale": false
   }
  ]
