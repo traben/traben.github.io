@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T03:52:13+00:00",
+ "generated_at": "2026-12-15T10:09:42+00:00",
  "courts": [
   "ca1",
   "ca4",
@@ -16,148 +16,6 @@
   "ca2"
  ],
  "cases": [
-  {
-   "id": "ca2-25-2927-2026-11-30",
-   "court": "ca2",
-   "docket": "25-2927",
-   "title": "United States of America v. Timothy Goetze",
-   "date": "2026-11-30",
-   "time_local": "10:00",
-   "tz": "America/New_York",
-   "location": "New York, NY",
-   "room": null,
-   "origin": null,
-   "issue": null,
-   "notes": [
-    "10 min per side"
-   ],
-   "panel": "",
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2026&m=11&d=30&id=790785007",
-    "live": "https://ww2.ca2.uscourts.gov/court.html",
-    "recording": "https://storage.courtlistener.com/mp3/2026/11/30/united_states_v._goetze_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107832/united-states-v-goetze/"
-   },
-   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
-  },
-  {
-   "id": "ca2-26-127-2026-11-30",
-   "court": "ca2",
-   "docket": "26-127",
-   "title": "Julissa Crespo, et al v. Melissa Aviles-Ramos, et al",
-   "date": "2026-11-30",
-   "time_local": "10:00",
-   "tz": "America/New_York",
-   "location": "New York, NY",
-   "room": null,
-   "origin": null,
-   "issue": null,
-   "notes": [
-    "10 min per side"
-   ],
-   "panel": "",
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2026&m=11&d=30&id=790785007",
-    "live": "https://ww2.ca2.uscourts.gov/court.html",
-    "recording": "https://storage.courtlistener.com/mp3/2026/11/30/crespo_v._aviles-ramos_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107834/crespo-v-aviles-ramos/"
-   },
-   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
-  },
-  {
-   "id": "ca2-26-385-2026-11-30",
-   "court": "ca2",
-   "docket": "26-385",
-   "title": "In Re: Wythe Berry Fee Owner LLC",
-   "date": "2026-11-30",
-   "time_local": "10:00",
-   "tz": "America/New_York",
-   "location": "New York, NY",
-   "room": null,
-   "origin": null,
-   "issue": null,
-   "notes": [
-    "10 min per side"
-   ],
-   "panel": "",
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2026&m=11&d=30&id=790785007",
-    "live": "https://ww2.ca2.uscourts.gov/court.html",
-    "recording": "https://storage.courtlistener.com/mp3/2026/11/30/in_re_wythe_berry_fee_owner_llc_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/107833/in-re-wythe-berry-fee-owner-llc/"
-   },
-   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
-  },
-  {
-   "id": "ca2-26-403-2026-11-30",
-   "court": "ca2",
-   "docket": "26-403",
-   "title": "Arthur Samodovitz v. Shirley Troutman, Madeline Singas et al",
-   "date": "2026-11-30",
-   "time_local": "10:00",
-   "tz": "America/New_York",
-   "location": "New York, NY",
-   "room": null,
-   "origin": null,
-   "issue": null,
-   "notes": null,
-   "panel": "",
-   "no_argument": true,
-   "links": {
-    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2026&m=11&d=30&id=790785007",
-    "live": "https://ww2.ca2.uscourts.gov/court.html"
-   },
-   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
-  },
-  {
-   "id": "ca9-26-4450-2026-11-30",
-   "court": "ca9",
-   "docket": "26-4450",
-   "title": "Washington Department of Health v. The GEO Group, Inc.",
-   "date": "2026-11-30",
-   "time_local": "14:00",
-   "tz": "America/Los_Angeles",
-   "location": "San Francisco",
-   "room": "Courtroom 2, 3rd Floor Rm 330",
-   "origin": "Civil · W. WA",
-   "issue": null,
-   "notes": [
-    "20 min per side"
-   ],
-   "panel": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-11-30&loc=SF",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
-   },
-   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
-  },
-  {
-   "id": "ca9-26-4454-2026-11-30",
-   "court": "ca9",
-   "docket": "26-4454",
-   "title": "Washington Department of Health v. The GEO Group, Inc.",
-   "date": "2026-11-30",
-   "time_local": "14:00",
-   "tz": "America/Los_Angeles",
-   "location": "San Francisco",
-   "room": "Courtroom 2, 3rd Floor Rm 330",
-   "origin": "Civil · W. WA",
-   "issue": null,
-   "notes": [
-    "20 min per side"
-   ],
-   "panel": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-11-30&loc=SF",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
-   },
-   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
-  },
   {
    "id": "ca2-25-1534-2026-12-01",
    "court": "ca2",
@@ -2389,153 +2247,6 @@
    "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
   },
   {
-   "id": "ca3-24-1817-2026-12-07",
-   "court": "ca3",
-   "docket": "24-1817",
-   "title": "Landbridge Port Services (Hong Kong) Ltd v. Notarc Port Inve",
-   "date": "2026-12-07",
-   "time_local": null,
-   "tz": "America/New_York",
-   "location": "Philadelphia, PA",
-   "room": null,
-   "origin": null,
-   "issue": null,
-   "notes": null,
-   "panel": "Krause, Phipps, Chung",
-   "no_argument": true,
-   "links": {
-    "calendar": "https://ca03portal.powerappsportals.us/Oral-Argument-Summary/?id=e436f0d9-3ee4-f111-84e8-001dd8309117&hrngDt=2026-12-07",
-    "live": "https://www.youtube.com/channel/UCLSXp4JMYiFc7BHD_ln3d-w"
-   },
-   "live_note": "The 3rd Circuit streams argument audio live on YouTube."
-  },
-  {
-   "id": "ca3-25-3097-2026-12-07",
-   "court": "ca3",
-   "docket": "25-3097",
-   "title": "Josiah Cayenne v. TobyhannaTownship, PA et al",
-   "date": "2026-12-07",
-   "time_local": null,
-   "tz": "America/New_York",
-   "location": "Philadelphia, PA",
-   "room": null,
-   "origin": null,
-   "issue": null,
-   "notes": null,
-   "panel": "Krause, Phipps, Chung",
-   "no_argument": true,
-   "links": {
-    "calendar": "https://ca03portal.powerappsportals.us/Oral-Argument-Summary/?id=e436f0d9-3ee4-f111-84e8-001dd8309117&hrngDt=2026-12-07",
-    "live": "https://www.youtube.com/channel/UCLSXp4JMYiFc7BHD_ln3d-w"
-   },
-   "live_note": "The 3rd Circuit streams argument audio live on YouTube."
-  },
-  {
-   "id": "ca3-25-3430-2026-12-07",
-   "court": "ca3",
-   "docket": "25-3430",
-   "title": "Tam Le v. Attorney General United States of America",
-   "date": "2026-12-07",
-   "time_local": null,
-   "tz": "America/New_York",
-   "location": "Philadelphia, PA",
-   "room": null,
-   "origin": null,
-   "issue": null,
-   "notes": null,
-   "panel": "Krause, Phipps, Chung",
-   "no_argument": true,
-   "links": {
-    "calendar": "https://ca03portal.powerappsportals.us/Oral-Argument-Summary/?id=e436f0d9-3ee4-f111-84e8-001dd8309117&hrngDt=2026-12-07",
-    "live": "https://www.youtube.com/channel/UCLSXp4JMYiFc7BHD_ln3d-w"
-   },
-   "live_note": "The 3rd Circuit streams argument audio live on YouTube."
-  },
-  {
-   "id": "ca3-26-1110-2026-12-07",
-   "court": "ca3",
-   "docket": "26-1110",
-   "title": "USA v. John Singleton",
-   "date": "2026-12-07",
-   "time_local": null,
-   "tz": "America/New_York",
-   "location": "Philadelphia, PA",
-   "room": null,
-   "origin": null,
-   "issue": null,
-   "notes": null,
-   "panel": "Krause, Phipps, Chung",
-   "no_argument": true,
-   "links": {
-    "calendar": "https://ca03portal.powerappsportals.us/Oral-Argument-Summary/?id=e436f0d9-3ee4-f111-84e8-001dd8309117&hrngDt=2026-12-07",
-    "live": "https://www.youtube.com/channel/UCLSXp4JMYiFc7BHD_ln3d-w"
-   },
-   "live_note": "The 3rd Circuit streams argument audio live on YouTube."
-  },
-  {
-   "id": "ca3-25-2936-2026-12-07",
-   "court": "ca3",
-   "docket": "25-2936",
-   "title": "Gandee & Associates Inc v. Virgin Islands Housing Finance Au",
-   "date": "2026-12-07",
-   "time_local": "09:00",
-   "tz": "America/St_Thomas",
-   "location": "St. Thomas, VI",
-   "room": "Courtroom No. 3",
-   "origin": null,
-   "issue": null,
-   "notes": null,
-   "panel": "Chagares, Restrepo, Montgomery-Reeves",
-   "no_argument": false,
-   "links": {
-    "calendar": "https://ca03portal.powerappsportals.us/Oral-Argument-Summary/?id=e436f0d9-3ee4-f111-84e8-001dd8309117&hrngDt=2026-12-07",
-    "live": "https://www.youtube.com/channel/UCLSXp4JMYiFc7BHD_ln3d-w"
-   },
-   "live_note": "The 3rd Circuit streams argument audio live on YouTube."
-  },
-  {
-   "id": "ca3-26-1285-2026-12-07",
-   "court": "ca3",
-   "docket": "26-1285",
-   "title": "USA v. Benjamin Hendricks",
-   "date": "2026-12-07",
-   "time_local": "09:00",
-   "tz": "America/St_Thomas",
-   "location": "St. Thomas, VI",
-   "room": "Courtroom No. 3",
-   "origin": null,
-   "issue": null,
-   "notes": null,
-   "panel": "Chagares, Restrepo, Montgomery-Reeves",
-   "no_argument": false,
-   "links": {
-    "calendar": "https://ca03portal.powerappsportals.us/Oral-Argument-Summary/?id=e436f0d9-3ee4-f111-84e8-001dd8309117&hrngDt=2026-12-07",
-    "live": "https://www.youtube.com/channel/UCLSXp4JMYiFc7BHD_ln3d-w"
-   },
-   "live_note": "The 3rd Circuit streams argument audio live on YouTube."
-  },
-  {
-   "id": "ca3-26-2353-2026-12-07",
-   "court": "ca3",
-   "docket": "26-2353",
-   "title": "Robert White v. Gina Day et al",
-   "date": "2026-12-07",
-   "time_local": "09:00",
-   "tz": "America/St_Thomas",
-   "location": "St. Thomas, VI",
-   "room": "Courtroom No. 3",
-   "origin": null,
-   "issue": null,
-   "notes": null,
-   "panel": "Chagares, Restrepo, Montgomery-Reeves",
-   "no_argument": false,
-   "links": {
-    "calendar": "https://ca03portal.powerappsportals.us/Oral-Argument-Summary/?id=e436f0d9-3ee4-f111-84e8-001dd8309117&hrngDt=2026-12-07",
-    "live": "https://www.youtube.com/channel/UCLSXp4JMYiFc7BHD_ln3d-w"
-   },
-   "live_note": "The 3rd Circuit streams argument audio live on YouTube."
-  },
-  {
    "id": "ca7-25-2950-2026-12-07",
    "court": "ca7",
    "docket": "25-2950",
@@ -2966,27 +2677,6 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-12-07&loc=PAS",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
-   },
-   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
-  },
-  {
-   "id": "ca9-25-1995-2026-12-07",
-   "court": "ca9",
-   "docket": "25-1995",
-   "title": "Kovalenko v. De Vries, et al.",
-   "date": "2026-12-07",
-   "time_local": "09:30",
-   "tz": "America/Los_Angeles",
-   "location": "San Francisco",
-   "room": "Courtroom 1, 3rd Floor Rm 338",
-   "origin": "Civil · N. CA",
-   "issue": null,
-   "notes": null,
-   "panel": null,
-   "no_argument": true,
-   "links": {
-    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-12-07&loc=SF",
     "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
@@ -5944,9 +5634,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://ca03portal.powerappsportals.us/Oral-Argument-Summary/?id=3391ef23-dee4-f111-84e8-001dd830923d&hrngDt=2026-12-09",
-    "live": "https://www.youtube.com/channel/UCLSXp4JMYiFc7BHD_ln3d-w",
-    "recording": "https://storage.courtlistener.com/mp3/2026/12/09/thompson_v._over_the_line_vi_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/108052/christine-thompson-v-over-the-line-vi-llc/"
+    "live": "https://www.youtube.com/channel/UCLSXp4JMYiFc7BHD_ln3d-w"
    },
    "live_note": "The 3rd Circuit streams argument audio live on YouTube."
   },
@@ -6010,9 +5698,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca4.uscourts.gov/cal/internetcalDec82026.pdf",
-    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments",
-    "recording": "https://storage.courtlistener.com/mp3/2026/12/09/united_states_v._stephen_peters_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/108067/united-states-v-stephen-peters/"
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
    },
    "live_note": null
   },
@@ -6142,9 +5828,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca4.uscourts.gov/cal/internetcalDec82026.pdf",
-    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments",
-    "recording": "https://storage.courtlistener.com/mp3/2026/12/09/united_states_v._rui_jiang_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/108068/united-states-v-rui-jiang/"
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
    },
    "live_note": null
   },
@@ -6164,9 +5848,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca4.uscourts.gov/cal/internetcalDec82026.pdf",
-    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments",
-    "recording": "https://storage.courtlistener.com/mp3/2026/12/09/united_states_v._vanessa_fenderson_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/108066/united-states-v-vanessa-fenderson/"
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
    },
    "live_note": null
   },
@@ -6464,9 +6146,7 @@
    "links": {
     "calendar": "https://media.ca7.uscourts.gov/cgi-bin/oralArgCal/getOralArgCalendar.pl?DateKey=2026-12-09&CourtRoom=both",
     "live": "https://www.youtube.com/channel/UCWvXsHlWdsIJHy3R_znCUsA/streams",
-    "docket": "https://ecf.ca7.uscourts.gov/n/beam/servlet/TransportRoom?servlet=CaseSummary.jsp&caseNum=26-1742&incOrigDkt=Y&incDktEntries=Y",
-    "recording": "https://storage.courtlistener.com/mp3/2026/12/09/arnold_stein_v._edward-elmhurst_health_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/108043/arnold-stein-v-edward-elmhurst-health/"
+    "docket": "https://ecf.ca7.uscourts.gov/n/beam/servlet/TransportRoom?servlet=CaseSummary.jsp&caseNum=26-1742&incOrigDkt=Y&incDktEntries=Y"
    },
    "live_note": "The 7th Circuit streams arguments live on YouTube."
   },
@@ -6491,9 +6171,7 @@
    "links": {
     "calendar": "https://media.ca7.uscourts.gov/cgi-bin/oralArgCal/getOralArgCalendar.pl?DateKey=2026-12-09&CourtRoom=both",
     "live": "https://www.youtube.com/channel/UCWvXsHlWdsIJHy3R_znCUsA/streams",
-    "docket": "https://ecf.ca7.uscourts.gov/n/beam/servlet/TransportRoom?servlet=CaseSummary.jsp&caseNum=26-1799&incOrigDkt=Y&incDktEntries=Y",
-    "recording": "https://storage.courtlistener.com/mp3/2026/12/09/haris_mujezinovic_v._trustees_of_indiana_university_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/108042/haris-mujezinovic-v-trustees-of-indiana-university/"
+    "docket": "https://ecf.ca7.uscourts.gov/n/beam/servlet/TransportRoom?servlet=CaseSummary.jsp&caseNum=26-1799&incOrigDkt=Y&incDktEntries=Y"
    },
    "live_note": "The 7th Circuit streams arguments live on YouTube."
   },
@@ -6516,9 +6194,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-12-09&loc=SJDC",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
-    "recording": "https://storage.courtlistener.com/mp3/2026/12/09/maria_orellana-menjivar_v._todd_blanche_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/108065/maria-orellana-menjivar-v-todd-blanche/"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -6646,9 +6322,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-12-09&loc=PAS",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
-    "recording": "https://storage.courtlistener.com/mp3/2026/12/09/united_states_v._tin_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/108055/united-states-of-america-v-tin/"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -6671,9 +6345,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-12-09&loc=SF",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
-    "recording": "https://storage.courtlistener.com/mp3/2026/12/09/jones_v._national_railroad_passenger_corporation_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/108062/jones-et-al-v-national-railroad-passenger-corporation-et-al/"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -6696,9 +6368,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-12-09&loc=SF",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
-    "recording": "https://storage.courtlistener.com/mp3/2026/12/09/universal-investment-gesellschaft_mbh_v._amazon.com_inc._cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/108061/universal-investment-gesellschaft-mbh-et-al-v-amazoncom-inc-et-al/"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -6746,9 +6416,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-12-09&loc=PAS",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
-    "recording": "https://storage.courtlistener.com/mp3/2026/12/09/greater_oceans_inc._v._thorstenson_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/108054/greater-oceans-inc-v-thorstenson/"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -6771,9 +6439,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-12-09&loc=PAS",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
-    "recording": "https://storage.courtlistener.com/mp3/2026/12/09/sanchez_v._covello_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/108053/sanchez-v-covello/"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -6819,9 +6485,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-12-09&loc=SJDC",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
-    "recording": "https://storage.courtlistener.com/mp3/2026/12/09/harrell_v._markel_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/108064/harrell-v-markel-et-al/"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -6844,9 +6508,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-12-09&loc=PHX",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
-    "recording": "https://storage.courtlistener.com/mp3/2026/12/09/benavides_carballo_v._andrews_cl_1.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/108059/benavides-carballo-v-andrews-et-al/"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -6890,9 +6552,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-12-09&loc=PHX",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
-    "recording": "https://storage.courtlistener.com/mp3/2026/12/09/dave_v._2012_bobby_shah_irrevocable_trust_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/108057/dave-v-2012-bobby-shah-irrevocable-trust/"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -7001,9 +6661,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-12-09&loc=SJDC",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
-    "recording": "https://storage.courtlistener.com/mp3/2026/12/09/us_vc_partners_lp_v._federal_deposit_insurance_corporation_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/108063/us-vc-partners-lp-v-federal-deposit-insurance-corporation/"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -7047,9 +6705,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-12-09&loc=SF",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
-    "recording": "https://storage.courtlistener.com/mp3/2026/12/09/lakes_v._ubisoft_inc._cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/108060/lakes-et-al-v-ubisoft-inc/"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -7093,9 +6749,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-12-09&loc=SF",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
-    "recording": "https://storage.courtlistener.com/mp3/2026/12/09/thompson_v._russell_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/108058/thompson-v-russell-et-al/"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -7118,9 +6772,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-12-09&loc=SF",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
-    "recording": "https://storage.courtlistener.com/mp3/2026/12/09/pepper_v._apple_inc._cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/108056/pepper-et-al-v-apple-inc/"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -7200,9 +6852,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.cafc.uscourts.gov/wp-content/uploads/OralArguments/PublicCalendar-December2026.pdf",
-    "live": "https://www.cafc.uscourts.gov/home/oral-argument/listen-to-oral-arguments/",
-    "recording": "https://storage.courtlistener.com/mp3/2026/12/09/modernatx_inc._v._biontech_se_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/108044/modernatx-inc-v-biontech-se/"
+    "live": "https://www.cafc.uscourts.gov/home/oral-argument/listen-to-oral-arguments/"
    },
    "live_note": null
   },
@@ -7222,9 +6872,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.cafc.uscourts.gov/wp-content/uploads/OralArguments/PublicCalendar-December2026.pdf",
-    "live": "https://www.cafc.uscourts.gov/home/oral-argument/listen-to-oral-arguments/",
-    "recording": "https://storage.courtlistener.com/mp3/2026/12/09/globalprivatequity.com_inc._v._the_debt_exchange_inc._cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/108045/globalprivatequitycom-inc-v-the-debt-exchange-inc/"
+    "live": "https://www.cafc.uscourts.gov/home/oral-argument/listen-to-oral-arguments/"
    },
    "live_note": null
   },
@@ -7264,9 +6912,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.cafc.uscourts.gov/wp-content/uploads/OralArguments/PublicCalendar-December2026.pdf",
-    "live": "https://www.cafc.uscourts.gov/home/oral-argument/listen-to-oral-arguments/",
-    "recording": "https://storage.courtlistener.com/mp3/2026/12/09/dotson_v._hhs_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/108046/dotson-v-hhs/"
+    "live": "https://www.cafc.uscourts.gov/home/oral-argument/listen-to-oral-arguments/"
    },
    "live_note": null
   },
@@ -8304,27 +7950,6 @@
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
   {
-   "id": "ca9-21-1324-2026-12-10",
-   "court": "ca9",
-   "docket": "21-1324",
-   "title": "Bautista-Velasco, et al. v. Blanche",
-   "date": "2026-12-10",
-   "time_local": "09:00",
-   "tz": "America/Phoenix",
-   "location": "Phoenix",
-   "room": "Ceremonial Courtroom",
-   "origin": "Immigration · AZ",
-   "issue": null,
-   "notes": null,
-   "panel": null,
-   "no_argument": true,
-   "links": {
-    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-12-10&loc=PHX",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
-   },
-   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
-  },
-  {
    "id": "ca9-21-70249-2026-12-10",
    "court": "ca9",
    "docket": "21-70249",
@@ -8434,27 +8059,6 @@
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
   {
-   "id": "ca9-24-4166-2026-12-10",
-   "court": "ca9",
-   "docket": "24-4166",
-   "title": "Diaz Nieto, et al. v. Blanche",
-   "date": "2026-12-10",
-   "time_local": "09:00",
-   "tz": "America/Los_Angeles",
-   "location": "San Francisco",
-   "room": "Courtroom 3, 3rd Floor Rm 307",
-   "origin": "Immigration · N. CA",
-   "issue": null,
-   "notes": null,
-   "panel": null,
-   "no_argument": true,
-   "links": {
-    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-12-10&loc=SF",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
-   },
-   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
-  },
-  {
    "id": "ca9-24-5077-2026-12-10",
    "court": "ca9",
    "docket": "24-5077",
@@ -8464,69 +8068,6 @@
    "tz": "America/Los_Angeles",
    "location": "Pasadena",
    "room": "Courtroom 1",
-   "origin": "Immigration · C. CA",
-   "issue": null,
-   "notes": null,
-   "panel": null,
-   "no_argument": true,
-   "links": {
-    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-12-10&loc=PAS",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
-   },
-   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
-  },
-  {
-   "id": "ca9-24-6047-2026-12-10",
-   "court": "ca9",
-   "docket": "24-6047",
-   "title": "Meraz Funez, et al. v. Blanche",
-   "date": "2026-12-10",
-   "time_local": "09:00",
-   "tz": "America/Los_Angeles",
-   "location": "San Francisco",
-   "room": "Courtroom 1, 3rd Floor Rm 338",
-   "origin": "Immigration · N. CA",
-   "issue": null,
-   "notes": null,
-   "panel": null,
-   "no_argument": true,
-   "links": {
-    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-12-10&loc=SF",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
-   },
-   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
-  },
-  {
-   "id": "ca9-24-7687-2026-12-10",
-   "court": "ca9",
-   "docket": "24-7687",
-   "title": "Sanchez-Nunez, et al. v. Blanche",
-   "date": "2026-12-10",
-   "time_local": "09:00",
-   "tz": "America/Los_Angeles",
-   "location": "San Francisco",
-   "room": "Courtroom 3, 3rd Floor Rm 307",
-   "origin": "Immigration · N. CA",
-   "issue": null,
-   "notes": null,
-   "panel": null,
-   "no_argument": true,
-   "links": {
-    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-12-10&loc=SF",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
-   },
-   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
-  },
-  {
-   "id": "ca9-25-1774-2026-12-10",
-   "court": "ca9",
-   "docket": "25-1774",
-   "title": "Olguin-De La Fuente v. Blanche",
-   "date": "2026-12-10",
-   "time_local": "09:00",
-   "tz": "America/Los_Angeles",
-   "location": "Pasadena",
-   "room": "Courtroom 3",
    "origin": "Immigration · C. CA",
    "issue": null,
    "notes": null,
@@ -8633,27 +8174,6 @@
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
   {
-   "id": "ca9-25-3011-2026-12-10",
-   "court": "ca9",
-   "docket": "25-3011",
-   "title": "Stauffer v. Orpheus Flow Technologies, LLC, et al.",
-   "date": "2026-12-10",
-   "time_local": "09:00",
-   "tz": "America/Los_Angeles",
-   "location": "San Francisco",
-   "room": "Courtroom 1, 3rd Floor Rm 338",
-   "origin": "Civil · N. CA",
-   "issue": null,
-   "notes": null,
-   "panel": null,
-   "no_argument": true,
-   "links": {
-    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-12-10&loc=SF",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
-   },
-   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
-  },
-  {
    "id": "ca9-25-3160-2026-12-10",
    "court": "ca9",
    "docket": "25-3160",
@@ -8679,27 +8199,6 @@
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
   {
-   "id": "ca9-25-3461-2026-12-10",
-   "court": "ca9",
-   "docket": "25-3461",
-   "title": "Calixto Mojica, et al. v. Blanche",
-   "date": "2026-12-10",
-   "time_local": "09:00",
-   "tz": "America/Phoenix",
-   "location": "Phoenix",
-   "room": "Ceremonial Courtroom",
-   "origin": "Immigration · C. CA",
-   "issue": null,
-   "notes": null,
-   "panel": null,
-   "no_argument": true,
-   "links": {
-    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-12-10&loc=PHX",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
-   },
-   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
-  },
-  {
    "id": "ca9-25-3929-2026-12-10",
    "court": "ca9",
    "docket": "25-3929",
@@ -8721,27 +8220,6 @@
     "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
     "recording": "https://storage.courtlistener.com/mp3/2026/12/10/world_assn_of_icehockey_players_unions_n._am._div._v._natl_hockey_cl.mp3",
     "recording_page": "https://www.courtlistener.com/audio/108123/world-assn-of-icehockey-players-unions-n-am-div-et-al-v-natl-hockey/"
-   },
-   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
-  },
-  {
-   "id": "ca9-25-3992-2026-12-10",
-   "court": "ca9",
-   "docket": "25-3992",
-   "title": "Leyva Martiinez v. Blanche",
-   "date": "2026-12-10",
-   "time_local": "09:00",
-   "tz": "America/Phoenix",
-   "location": "Phoenix",
-   "room": "Ceremonial Courtroom",
-   "origin": "Immigration · AZ",
-   "issue": null,
-   "notes": null,
-   "panel": null,
-   "no_argument": true,
-   "links": {
-    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-12-10&loc=PHX",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -8796,27 +8274,6 @@
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
   {
-   "id": "ca9-25-4807-2026-12-10",
-   "court": "ca9",
-   "docket": "25-4807",
-   "title": "Alday-Sandoval v. Blanche",
-   "date": "2026-12-10",
-   "time_local": "09:00",
-   "tz": "America/Phoenix",
-   "location": "Phoenix",
-   "room": "Ceremonial Courtroom",
-   "origin": "Immigration · AZ",
-   "issue": null,
-   "notes": null,
-   "panel": null,
-   "no_argument": true,
-   "links": {
-    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-12-10&loc=PHX",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
-   },
-   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
-  },
-  {
    "id": "ca9-25-5012-2026-12-10",
    "court": "ca9",
    "docket": "25-5012",
@@ -8859,48 +8316,6 @@
     "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
     "recording": "https://storage.courtlistener.com/mp3/2026/12/10/jimenez_rodriguez_v._blanche_cl_1.mp3",
     "recording_page": "https://www.courtlistener.com/audio/108122/jimenez-rodriguez-v-blanche/"
-   },
-   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
-  },
-  {
-   "id": "ca9-25-6581-2026-12-10",
-   "court": "ca9",
-   "docket": "25-6581",
-   "title": "Dominguez Lopez v. Blanche",
-   "date": "2026-12-10",
-   "time_local": "09:00",
-   "tz": "America/Los_Angeles",
-   "location": "Pasadena",
-   "room": "Courtroom 3",
-   "origin": "Immigration · C. CA",
-   "issue": null,
-   "notes": null,
-   "panel": null,
-   "no_argument": true,
-   "links": {
-    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-12-10&loc=PAS",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
-   },
-   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
-  },
-  {
-   "id": "ca9-25-7400-2026-12-10",
-   "court": "ca9",
-   "docket": "25-7400",
-   "title": "Bruno-Pinto, et al. v. Blanche",
-   "date": "2026-12-10",
-   "time_local": "09:00",
-   "tz": "America/Los_Angeles",
-   "location": "San Francisco",
-   "room": "Courtroom 3, 3rd Floor Rm 307",
-   "origin": "Immigration · N. CA",
-   "issue": null,
-   "notes": null,
-   "panel": null,
-   "no_argument": true,
-   "links": {
-    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-12-10&loc=SF",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -9408,7 +8823,9 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca4.uscourts.gov/cal/internetcalDec82026.pdf",
-    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments",
+    "recording": "https://storage.courtlistener.com/mp3/2026/12/11/brandon_polk_v._stanly_county_north_carolina_cl.mp3",
+    "recording_page": "https://www.courtlistener.com/audio/108188/brandon-polk-v-stanly-county-north-carolina/"
    },
    "live_note": null
   },
@@ -9428,7 +8845,9 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca4.uscourts.gov/cal/internetcalDec82026.pdf",
-    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments",
+    "recording": "https://storage.courtlistener.com/mp3/2026/12/11/philippe_hetrick_v._iink_corp._cl.mp3",
+    "recording_page": "https://www.courtlistener.com/audio/108178/philippe-hetrick-v-iink-corp/"
    },
    "live_note": null
   },
@@ -9448,7 +8867,9 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca4.uscourts.gov/cal/internetcalDec82026.pdf",
-    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments",
+    "recording": "https://storage.courtlistener.com/mp3/2026/12/11/cristian_lopez_torres_v._todd_blanche_cl.mp3",
+    "recording_page": "https://www.courtlistener.com/audio/108187/cristian-lopez-torres-v-todd-blanche/"
    },
    "live_note": null
   },
@@ -9468,7 +8889,9 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca4.uscourts.gov/cal/internetcalDec82026.pdf",
-    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments",
+    "recording": "https://storage.courtlistener.com/mp3/2026/12/11/johana_benitez_de_hernandez_v._todd_blanche_cl.mp3",
+    "recording_page": "https://www.courtlistener.com/audio/108181/johana-benitez-de-hernandez-v-todd-blanche/"
    },
    "live_note": null
   },
@@ -9488,7 +8911,9 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca4.uscourts.gov/cal/internetcalDec82026.pdf",
-    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments",
+    "recording": "https://storage.courtlistener.com/mp3/2026/12/11/rowena_simmons_v._baltimore_city_police_department_cl.mp3",
+    "recording_page": "https://www.courtlistener.com/audio/108177/rowena-simmons-v-baltimore-city-police-department/"
    },
    "live_note": null
   },
@@ -9508,7 +8933,9 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca4.uscourts.gov/cal/internetcalDec82026.pdf",
-    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments",
+    "recording": "https://storage.courtlistener.com/mp3/2026/12/11/united_states_v._robert_overstreet_ii_cl.mp3",
+    "recording_page": "https://www.courtlistener.com/audio/108172/united-states-v-robert-overstreet-ii/"
    },
    "live_note": null
   },
@@ -9528,7 +8955,9 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca4.uscourts.gov/cal/internetcalDec82026.pdf",
-    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments",
+    "recording": "https://storage.courtlistener.com/mp3/2026/12/11/pflag_inc._v._donald_trump_cl.mp3",
+    "recording_page": "https://www.courtlistener.com/audio/108179/pflag-inc-v-donald-trump/"
    },
    "live_note": null
   },
@@ -9548,7 +8977,9 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca4.uscourts.gov/cal/internetcalDec82026.pdf",
-    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments",
+    "recording": "https://storage.courtlistener.com/mp3/2026/12/11/delmira_lazo_v._todd_blanche_cl.mp3",
+    "recording_page": "https://www.courtlistener.com/audio/108186/delmira-lazo-v-todd-blanche/"
    },
    "live_note": null
   },
@@ -9568,7 +8999,9 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca4.uscourts.gov/cal/internetcalDec82026.pdf",
-    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments",
+    "recording": "https://storage.courtlistener.com/mp3/2026/12/11/green__healthy_homes_initiative_inc._v._epa_cl.mp3",
+    "recording_page": "https://www.courtlistener.com/audio/108184/green-healthy-homes-initiative-inc-v-epa/"
    },
    "live_note": null
   },
@@ -9588,7 +9021,9 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca4.uscourts.gov/cal/internetcalDec82026.pdf",
-    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments",
+    "recording": "https://storage.courtlistener.com/mp3/2026/12/11/national_shooting_sports_foundation_inc._v._anthony_brown_cl.mp3",
+    "recording_page": "https://www.courtlistener.com/audio/108180/national-shooting-sports-foundation-inc-v-anthony-brown/"
    },
    "live_note": null
   },
@@ -9608,7 +9043,9 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca4.uscourts.gov/cal/internetcalDec82026.pdf",
-    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments",
+    "recording": "https://storage.courtlistener.com/mp3/2026/12/11/united_states_v._javon_randolph_cl.mp3",
+    "recording_page": "https://www.courtlistener.com/audio/108174/united-states-v-javon-randolph/"
    },
    "live_note": null
   },
@@ -9628,7 +9065,9 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca4.uscourts.gov/cal/internetcalDec82026.pdf",
-    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments",
+    "recording": "https://storage.courtlistener.com/mp3/2026/12/11/united_states_v._brandon_russell_cl.mp3",
+    "recording_page": "https://www.courtlistener.com/audio/108175/united-states-v-brandon-russell/"
    },
    "live_note": null
   },
@@ -9648,7 +9087,9 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca4.uscourts.gov/cal/internetcalDec82026.pdf",
-    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments",
+    "recording": "https://storage.courtlistener.com/mp3/2026/12/11/united_states_v._norman_goins_jr._cl.mp3",
+    "recording_page": "https://www.courtlistener.com/audio/108173/united-states-v-norman-goins-jr/"
    },
    "live_note": null
   },
@@ -9668,7 +9109,9 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca4.uscourts.gov/cal/internetcalDec82026.pdf",
-    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments",
+    "recording": "https://storage.courtlistener.com/mp3/2026/12/11/international_association_of_color_manufacturers_v._arvin_singh_cl.mp3",
+    "recording_page": "https://www.courtlistener.com/audio/108182/international-association-of-color-manufacturers-v-arvin-singh/"
    },
    "live_note": null
   },
@@ -9688,7 +9131,9 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca4.uscourts.gov/cal/internetcalDec82026.pdf",
-    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments",
+    "recording": "https://storage.courtlistener.com/mp3/2026/12/11/u._s._wind_inc._v._epa_cl.mp3",
+    "recording_page": "https://www.courtlistener.com/audio/108176/u-s-wind-inc-v-epa/"
    },
    "live_note": null
   },
@@ -9708,7 +9153,9 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca4.uscourts.gov/cal/internetcalDec82026.pdf",
-    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments",
+    "recording": "https://storage.courtlistener.com/mp3/2026/12/11/in_re_2025_subpoena_to_childrens_natl_hospital_cl.mp3",
+    "recording_page": "https://www.courtlistener.com/audio/108183/in-re-2025-subpoena-to-childrens-natl-hospital/"
    },
    "live_note": null
   },
@@ -10679,7 +10126,9 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca1.uscourts.gov/sites/ca1/files/calendar.pdf",
-    "live": "https://www.ca1.uscourts.gov/courtlivestream"
+    "live": "https://www.ca1.uscourts.gov/courtlivestream",
+    "recording": "https://storage.courtlistener.com/mp3/2026/12/14/united_states_v._rivera-solis_cl.mp3",
+    "recording_page": "https://www.courtlistener.com/audio/108191/united-states-v-rivera-solis/"
    },
    "live_note": null
   },
@@ -11084,7 +10533,9 @@
    "no_argument": false,
    "links": {
     "calendar": "https://media.cadc.uscourts.gov/calendar/calendar.php?cal=FutureDates",
-    "live": "https://media.cadc.uscourts.gov/calendar/calendar.php?cal=TodaysSitting"
+    "live": "https://media.cadc.uscourts.gov/calendar/calendar.php?cal=TodaysSitting",
+    "recording": "https://storage.courtlistener.com/mp3/2026/12/14/hospital_espanol_auxilio_mutuo_de_puerto_rico_v._nlrb_cl.mp3",
+    "recording_page": "https://www.courtlistener.com/audio/108190/hospital-espanol-auxilio-mutuo-de-puerto-rico-v-nlrb/"
    },
    "live_note": "Live audio from the court's Today's Sitting page (also on its YouTube channel)."
   },
@@ -11105,7 +10556,9 @@
    "no_argument": false,
    "links": {
     "calendar": "https://media.cadc.uscourts.gov/calendar/calendar.php?cal=FutureDates",
-    "live": "https://media.cadc.uscourts.gov/calendar/calendar.php?cal=TodaysSitting"
+    "live": "https://media.cadc.uscourts.gov/calendar/calendar.php?cal=TodaysSitting",
+    "recording": "https://storage.courtlistener.com/mp3/2026/12/14/united_states_v._shane_lamond_cl.mp3",
+    "recording_page": "https://www.courtlistener.com/audio/108189/united-states-v-shane-lamond/"
    },
    "live_note": "Live audio from the court's Today's Sitting page (also on its YouTube channel)."
   },
@@ -11146,7 +10599,9 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.cafc.uscourts.gov/wp-content/uploads/OralArguments/PublicCalendar-December2026.pdf",
-    "live": "https://www.cafc.uscourts.gov/home/oral-argument/listen-to-oral-arguments/"
+    "live": "https://www.cafc.uscourts.gov/home/oral-argument/listen-to-oral-arguments/",
+    "recording": "https://storage.courtlistener.com/mp3/2026/12/14/advanced_accelerator_applications_usa_inc._v._lantheus_medical_imaging_cl.mp3",
+    "recording_page": "https://www.courtlistener.com/audio/108192/advanced-accelerator-applications-usa-inc-v-lantheus-medical-imaging/"
    },
    "live_note": null
   },
@@ -11166,7 +10621,9 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.cafc.uscourts.gov/wp-content/uploads/OralArguments/PublicCalendar-December2026.pdf",
-    "live": "https://www.cafc.uscourts.gov/home/oral-argument/listen-to-oral-arguments/"
+    "live": "https://www.cafc.uscourts.gov/home/oral-argument/listen-to-oral-arguments/",
+    "recording": "https://storage.courtlistener.com/mp3/2026/12/14/advanced_accelerator_applications_usa_inc._v._curium_us_llc_cl.mp3",
+    "recording_page": "https://www.courtlistener.com/audio/108193/advanced-accelerator-applications-usa-inc-v-curium-us-llc/"
    },
    "live_note": null
   },
@@ -18969,756 +18426,6 @@
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
   {
-   "id": "ca10-25-2107-2027-01-19",
-   "court": "ca10",
-   "docket": "25-2107",
-   "title": "Gallegos, et al. v. Federal Emergency Management",
-   "date": "2027-01-19",
-   "time_local": "09:00",
-   "tz": "America/Denver",
-   "location": "Albuquerque",
-   "room": "Courtroom III",
-   "origin": "NM",
-   "issue": null,
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_25_2027_-_Public_Calendar.pdf",
-    "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
-   },
-   "live_note": null
-  },
-  {
-   "id": "ca10-25-2130-2027-01-19",
-   "court": "ca10",
-   "docket": "25-2130",
-   "title": "NM Kuriyan, Appellant v. Molina Healthcare of New Mexico, et al.",
-   "date": "2027-01-19",
-   "time_local": "09:00",
-   "tz": "America/Denver",
-   "location": "Albuquerque",
-   "room": "Courtroom I",
-   "origin": null,
-   "issue": null,
-   "notes": [
-    "(Cross-Appeal)"
-   ],
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_25_2027_-_Public_Calendar.pdf",
-    "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
-   },
-   "live_note": null
-  },
-  {
-   "id": "ca10-25-4089-2027-01-19",
-   "court": "ca10",
-   "docket": "25-4089",
-   "title": "Larada Sciences v. Fassler, et al., Appellants",
-   "date": "2027-01-19",
-   "time_local": "09:00",
-   "tz": "America/Denver",
-   "location": "Albuquerque",
-   "room": "Courtroom II",
-   "origin": "UT",
-   "issue": null,
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_25_2027_-_Public_Calendar.pdf",
-    "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
-   },
-   "live_note": null
-  },
-  {
-   "id": "ca10-25-4159-2027-01-19",
-   "court": "ca10",
-   "docket": "25-4159",
-   "title": "UT Sivatia, et al., Appellants v. Fox, et al.",
-   "date": "2027-01-19",
-   "time_local": "09:00",
-   "tz": "America/Denver",
-   "location": "Albuquerque",
-   "room": "Courtroom IV",
-   "origin": null,
-   "issue": null,
-   "notes": [
-    "(Cross-Appeal)"
-   ],
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_25_2027_-_Public_Calendar.pdf",
-    "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
-   },
-   "live_note": null
-  },
-  {
-   "id": "ca10-25-5157-2027-01-19",
-   "court": "ca10",
-   "docket": "25-5157",
-   "title": "July, Appellant v. Tinsley",
-   "date": "2027-01-19",
-   "time_local": "09:00",
-   "tz": "America/Denver",
-   "location": "Albuquerque",
-   "room": "Courtroom III",
-   "origin": "NOK",
-   "issue": null,
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_25_2027_-_Public_Calendar.pdf",
-    "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
-   },
-   "live_note": null
-  },
-  {
-   "id": "ca10-25-9582-2027-01-19",
-   "court": "ca10",
-   "docket": "25-9582",
-   "title": "Suncor Energy, Petitioner v. EPA, et al.",
-   "date": "2027-01-19",
-   "time_local": "09:00",
-   "tz": "America/Denver",
-   "location": "Albuquerque",
-   "room": "Courtroom IV",
-   "origin": "EPA",
-   "issue": null,
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_25_2027_-_Public_Calendar.pdf",
-    "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
-   },
-   "live_note": null
-  },
-  {
-   "id": "ca10-26-1036-2027-01-19",
-   "court": "ca10",
-   "docket": "26-1036",
-   "title": "Boulter, et al., Appellants v. Noble Energy",
-   "date": "2027-01-19",
-   "time_local": "09:00",
-   "tz": "America/Denver",
-   "location": "Albuquerque",
-   "room": "Courtroom III",
-   "origin": "CO",
-   "issue": null,
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_25_2027_-_Public_Calendar.pdf",
-    "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
-   },
-   "live_note": null
-  },
-  {
-   "id": "ca10-26-1038-2027-01-19",
-   "court": "ca10",
-   "docket": "26-1038",
-   "title": "United States v. Preece, Appellant",
-   "date": "2027-01-19",
-   "time_local": "09:00",
-   "tz": "America/Denver",
-   "location": "Albuquerque",
-   "room": "Courtroom IV",
-   "origin": "CO",
-   "issue": null,
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_25_2027_-_Public_Calendar.pdf",
-    "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
-   },
-   "live_note": null
-  },
-  {
-   "id": "ca10-26-1144-2027-01-19",
-   "court": "ca10",
-   "docket": "26-1144",
-   "title": "Boulter, et al., Appellants v. Kerr-McGee Oil & Gas Onshore",
-   "date": "2027-01-19",
-   "time_local": "09:00",
-   "tz": "America/Denver",
-   "location": "Albuquerque",
-   "room": "Courtroom III",
-   "origin": "CO",
-   "issue": null,
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_25_2027_-_Public_Calendar.pdf",
-    "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
-   },
-   "live_note": null
-  },
-  {
-   "id": "ca10-26-1210-2027-01-19",
-   "court": "ca10",
-   "docket": "26-1210",
-   "title": "Can IV Packard Square v. Harbor Real Estate",
-   "date": "2027-01-19",
-   "time_local": "09:00",
-   "tz": "America/Denver",
-   "location": "Albuquerque",
-   "room": "Courtroom II",
-   "origin": "CO",
-   "issue": null,
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_25_2027_-_Public_Calendar.pdf",
-    "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
-   },
-   "live_note": null
-  },
-  {
-   "id": "ca10-26-2068-2027-01-19",
-   "court": "ca10",
-   "docket": "26-2068",
-   "title": "Apodaca, et al., Appellants v. City of Albuquerque",
-   "date": "2027-01-19",
-   "time_local": "09:00",
-   "tz": "America/Denver",
-   "location": "Albuquerque",
-   "room": "Courtroom III",
-   "origin": "NM",
-   "issue": null,
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_25_2027_-_Public_Calendar.pdf",
-    "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
-   },
-   "live_note": null
-  },
-  {
-   "id": "ca10-26-3054-2027-01-19",
-   "court": "ca10",
-   "docket": "26-3054",
-   "title": "Progressive Northwestern Insurance Company v. Edwards, et al., Appellants",
-   "date": "2027-01-19",
-   "time_local": "09:00",
-   "tz": "America/Denver",
-   "location": "Albuquerque",
-   "room": "Courtroom I",
-   "origin": "KS",
-   "issue": null,
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_25_2027_-_Public_Calendar.pdf",
-    "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
-   },
-   "live_note": null
-  },
-  {
-   "id": "ca10-26-3112-2027-01-19",
-   "court": "ca10",
-   "docket": "26-3112",
-   "title": "Auto-Owners Insurance Company v. McCollum, et al.",
-   "date": "2027-01-19",
-   "time_local": "09:00",
-   "tz": "America/Denver",
-   "location": "Albuquerque",
-   "room": "Courtroom I",
-   "origin": "KS",
-   "issue": null,
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_25_2027_-_Public_Calendar.pdf",
-    "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
-   },
-   "live_note": null
-  },
-  {
-   "id": "ca10-26-3136-2027-01-19",
-   "court": "ca10",
-   "docket": "26-3136",
-   "title": "KS United States v. Neill, Appellant",
-   "date": "2027-01-19",
-   "time_local": "09:00",
-   "tz": "America/Denver",
-   "location": "Albuquerque",
-   "room": "Courtroom II",
-   "origin": null,
-   "issue": null,
-   "notes": [
-    "(Submitted on the Briefs)"
-   ],
-   "no_argument": true,
-   "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_25_2027_-_Public_Calendar.pdf",
-    "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
-   },
-   "live_note": null
-  },
-  {
-   "id": "ca10-26-4026-2027-01-19",
-   "court": "ca10",
-   "docket": "26-4026",
-   "title": "Ludvik Electric Company, Appellant v. Vanderlande Industries",
-   "date": "2027-01-19",
-   "time_local": "09:00",
-   "tz": "America/Denver",
-   "location": "Albuquerque",
-   "room": "Courtroom IV",
-   "origin": "UT",
-   "issue": null,
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_25_2027_-_Public_Calendar.pdf",
-    "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
-   },
-   "live_note": null
-  },
-  {
-   "id": "ca10-26-4046-2027-01-19",
-   "court": "ca10",
-   "docket": "26-4046",
-   "title": "AVT Nevada LP v. McAlary, Appellant",
-   "date": "2027-01-19",
-   "time_local": "09:00",
-   "tz": "America/Denver",
-   "location": "Albuquerque",
-   "room": "Courtroom I",
-   "origin": "UT",
-   "issue": null,
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_25_2027_-_Public_Calendar.pdf",
-    "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
-   },
-   "live_note": null
-  },
-  {
-   "id": "ca10-26-5072-2027-01-19",
-   "court": "ca10",
-   "docket": "26-5072",
-   "title": "Hankins, Appellant v. Ehrenrich, et al.",
-   "date": "2027-01-19",
-   "time_local": "09:00",
-   "tz": "America/Denver",
-   "location": "Albuquerque",
-   "room": "Courtroom III",
-   "origin": "NOK",
-   "issue": null,
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_25_2027_-_Public_Calendar.pdf",
-    "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
-   },
-   "live_note": null
-  },
-  {
-   "id": "ca10-26-6005-2027-01-19",
-   "court": "ca10",
-   "docket": "26-6005",
-   "title": "United States v. Davis, Appellant",
-   "date": "2027-01-19",
-   "time_local": "09:00",
-   "tz": "America/Denver",
-   "location": "Albuquerque",
-   "room": "Courtroom IV",
-   "origin": "WOK",
-   "issue": null,
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_25_2027_-_Public_Calendar.pdf",
-    "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
-   },
-   "live_note": null
-  },
-  {
-   "id": "ca10-26-6097-2027-01-19",
-   "court": "ca10",
-   "docket": "26-6097",
-   "title": "Universitas Education, et al. v. Avon Capital, Appellant",
-   "date": "2027-01-19",
-   "time_local": "09:00",
-   "tz": "America/Denver",
-   "location": "Albuquerque",
-   "room": "Courtroom II",
-   "origin": "WOK",
-   "issue": null,
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_25_2027_-_Public_Calendar.pdf",
-    "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
-   },
-   "live_note": null
-  },
-  {
-   "id": "ca10-26-7033-2027-01-19",
-   "court": "ca10",
-   "docket": "26-7033",
-   "title": "White, Appellant v. United States Department of Agriculture",
-   "date": "2027-01-19",
-   "time_local": "09:00",
-   "tz": "America/Denver",
-   "location": "Albuquerque",
-   "room": "Courtroom II",
-   "origin": "EOK",
-   "issue": null,
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_25_2027_-_Public_Calendar.pdf",
-    "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
-   },
-   "live_note": null
-  },
-  {
-   "id": "ca10-26-8026-2027-01-19",
-   "court": "ca10",
-   "docket": "26-8026",
-   "title": "Arevalo Llumiguano, Appellant v. Mullin, et al.",
-   "date": "2027-01-19",
-   "time_local": "09:00",
-   "tz": "America/Denver",
-   "location": "Albuquerque",
-   "room": "Courtroom II",
-   "origin": "WY",
-   "issue": null,
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_25_2027_-_Public_Calendar.pdf",
-    "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
-   },
-   "live_note": null
-  },
-  {
-   "id": "ca10-26-9507-2027-01-19",
-   "court": "ca10",
-   "docket": "26-9507",
-   "title": "Ordoian, Petitioner v. Blanche",
-   "date": "2027-01-19",
-   "time_local": "09:00",
-   "tz": "America/Denver",
-   "location": "Albuquerque",
-   "room": "Courtroom I",
-   "origin": "BIA",
-   "issue": null,
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_25_2027_-_Public_Calendar.pdf",
-    "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
-   },
-   "live_note": null
-  },
-  {
-   "id": "ca10-25-2067-2027-01-20",
-   "court": "ca10",
-   "docket": "25-2067",
-   "title": "United States v. Reed, Appellant",
-   "date": "2027-01-20",
-   "time_local": "09:00",
-   "tz": "America/Denver",
-   "location": "Albuquerque",
-   "room": "Courtroom IV",
-   "origin": "NM",
-   "issue": null,
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_25_2027_-_Public_Calendar.pdf",
-    "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
-   },
-   "live_note": null
-  },
-  {
-   "id": "ca10-25-8075-2027-01-20",
-   "court": "ca10",
-   "docket": "25-8075",
-   "title": "Sutherland Brothers Ranch, Appellant v. Granite Canyon",
-   "date": "2027-01-20",
-   "time_local": "09:00",
-   "tz": "America/Denver",
-   "location": "Albuquerque",
-   "room": "Courtroom II",
-   "origin": "WY",
-   "issue": null,
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_25_2027_-_Public_Calendar.pdf",
-    "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
-   },
-   "live_note": null
-  },
-  {
-   "id": "ca10-26-1117-2027-01-20",
-   "court": "ca10",
-   "docket": "26-1117",
-   "title": "Elias v. Haferman, et al., Appellants",
-   "date": "2027-01-20",
-   "time_local": "09:00",
-   "tz": "America/Denver",
-   "location": "Albuquerque",
-   "room": "Courtroom III",
-   "origin": "CO",
-   "issue": null,
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_25_2027_-_Public_Calendar.pdf",
-    "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
-   },
-   "live_note": null
-  },
-  {
-   "id": "ca10-26-1147-2027-01-20",
-   "court": "ca10",
-   "docket": "26-1147",
-   "title": "McAnulty v. McAnulty, Appellant",
-   "date": "2027-01-20",
-   "time_local": "09:00",
-   "tz": "America/Denver",
-   "location": "Albuquerque",
-   "room": "Courtroom II",
-   "origin": "CO",
-   "issue": null,
-   "notes": [
-    "(Submitted on the Briefs)"
-   ],
-   "no_argument": true,
-   "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_25_2027_-_Public_Calendar.pdf",
-    "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
-   },
-   "live_note": null
-  },
-  {
-   "id": "ca10-26-1196-2027-01-20",
-   "court": "ca10",
-   "docket": "26-1196",
-   "title": "Taylor, Appellant v. Denver Health and Hospital",
-   "date": "2027-01-20",
-   "time_local": "09:00",
-   "tz": "America/Denver",
-   "location": "Albuquerque",
-   "room": "Courtroom III",
-   "origin": "CO",
-   "issue": null,
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_25_2027_-_Public_Calendar.pdf",
-    "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
-   },
-   "live_note": null
-  },
-  {
-   "id": "ca10-26-1199-2027-01-20",
-   "court": "ca10",
-   "docket": "26-1199",
-   "title": "Center for Biological Diversity, Appellant v. Mayes, et al.",
-   "date": "2027-01-20",
-   "time_local": "09:00",
-   "tz": "America/Denver",
-   "location": "Albuquerque",
-   "room": "Courtroom II",
-   "origin": "CO",
-   "issue": null,
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_25_2027_-_Public_Calendar.pdf",
-    "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
-   },
-   "live_note": null
-  },
-  {
-   "id": "ca10-26-2064-2027-01-20",
-   "court": "ca10",
-   "docket": "26-2064",
-   "title": "Davis v. Lovato, et al., Appellants",
-   "date": "2027-01-20",
-   "time_local": "09:00",
-   "tz": "America/Denver",
-   "location": "Albuquerque",
-   "room": "Courtroom III",
-   "origin": "NM",
-   "issue": null,
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_25_2027_-_Public_Calendar.pdf",
-    "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
-   },
-   "live_note": null
-  },
-  {
-   "id": "ca10-26-3034-2027-01-20",
-   "court": "ca10",
-   "docket": "26-3034",
-   "title": "Hickles, Appellant v. Federal Express Corporation",
-   "date": "2027-01-20",
-   "time_local": "09:00",
-   "tz": "America/Denver",
-   "location": "Albuquerque",
-   "room": "Courtroom IV",
-   "origin": "KS",
-   "issue": null,
-   "notes": [
-    "(Submitted on the Briefs)"
-   ],
-   "no_argument": true,
-   "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_25_2027_-_Public_Calendar.pdf",
-    "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
-   },
-   "live_note": null
-  },
-  {
-   "id": "ca10-26-4024-2027-01-20",
-   "court": "ca10",
-   "docket": "26-4024",
-   "title": "Russell, Appellant v. Massachusetts Mutual Life Insurance Company",
-   "date": "2027-01-20",
-   "time_local": "09:00",
-   "tz": "America/Denver",
-   "location": "Albuquerque",
-   "room": "Courtroom III",
-   "origin": "UT",
-   "issue": null,
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_25_2027_-_Public_Calendar.pdf",
-    "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
-   },
-   "live_note": null
-  },
-  {
-   "id": "ca10-26-4061-2027-01-20",
-   "court": "ca10",
-   "docket": "26-4061",
-   "title": "Russell, Appellant v. Hill, et al.",
-   "date": "2027-01-20",
-   "time_local": "09:00",
-   "tz": "America/Denver",
-   "location": "Albuquerque",
-   "room": "Courtroom IV",
-   "origin": "UT",
-   "issue": null,
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_25_2027_-_Public_Calendar.pdf",
-    "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
-   },
-   "live_note": null
-  },
-  {
-   "id": "ca10-26-5069-2027-01-20",
-   "court": "ca10",
-   "docket": "26-5069",
-   "title": "Rhoades v. Ray, et al., Appellants",
-   "date": "2027-01-20",
-   "time_local": "09:00",
-   "tz": "America/Denver",
-   "location": "Albuquerque",
-   "room": "Courtroom IV",
-   "origin": "NOK",
-   "issue": null,
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_25_2027_-_Public_Calendar.pdf",
-    "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
-   },
-   "live_note": null
-  },
-  {
-   "id": "ca10-26-6106-2027-01-20",
-   "court": "ca10",
-   "docket": "26-6106",
-   "title": "Estate of Rose Boehs, et al., Appellants v. Oklahoma",
-   "date": "2027-01-20",
-   "time_local": "09:00",
-   "tz": "America/Denver",
-   "location": "Albuquerque",
-   "room": "Courtroom III",
-   "origin": "WOK",
-   "issue": null,
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_25_2027_-_Public_Calendar.pdf",
-    "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
-   },
-   "live_note": null
-  },
-  {
-   "id": "ca10-26-6114-2027-01-20",
-   "court": "ca10",
-   "docket": "26-6114",
-   "title": "Akinsanya, Appellant v. Blanche, et al.",
-   "date": "2027-01-20",
-   "time_local": "09:00",
-   "tz": "America/Denver",
-   "location": "Albuquerque",
-   "room": "Courtroom III",
-   "origin": "WOK",
-   "issue": null,
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_25_2027_-_Public_Calendar.pdf",
-    "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
-   },
-   "live_note": null
-  },
-  {
-   "id": "ca10-26-7034-2027-01-20",
-   "court": "ca10",
-   "docket": "26-7034",
-   "title": "Lazy S Ranch Properties, Appellant v. Valero Terminaling and Distribution, et al.",
-   "date": "2027-01-20",
-   "time_local": "09:00",
-   "tz": "America/Denver",
-   "location": "Albuquerque",
-   "room": "Courtroom IV",
-   "origin": "EOK",
-   "issue": null,
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_25_2027_-_Public_Calendar.pdf",
-    "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
-   },
-   "live_note": null
-  },
-  {
-   "id": "ca10-26-7045-2027-01-20",
-   "court": "ca10",
-   "docket": "26-7045",
-   "title": "McLemore v. Sheriff of Pittsburg County, et al., Appellants",
-   "date": "2027-01-20",
-   "time_local": "09:00",
-   "tz": "America/Denver",
-   "location": "Albuquerque",
-   "room": "Courtroom IV",
-   "origin": "EOK",
-   "issue": null,
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_25_2027_-_Public_Calendar.pdf",
-    "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
-   },
-   "live_note": null
-  },
-  {
    "id": "ca5-24-50564-2027-01-20",
    "court": "ca5",
    "docket": "24-50564",
@@ -19811,350 +18518,6 @@
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
   {
-   "id": "ca10-25-1362-2027-01-21",
-   "court": "ca10",
-   "docket": "25-1362",
-   "title": "United States v. Vergato, Appellant",
-   "date": "2027-01-21",
-   "time_local": "09:00",
-   "tz": "America/Denver",
-   "location": "Albuquerque",
-   "room": "Courtroom IV",
-   "origin": "CO",
-   "issue": null,
-   "notes": [
-    "(Submitted on the Briefs)"
-   ],
-   "no_argument": true,
-   "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_25_2027_-_Public_Calendar.pdf",
-    "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
-   },
-   "live_note": null
-  },
-  {
-   "id": "ca10-25-1427-2027-01-21",
-   "court": "ca10",
-   "docket": "25-1427",
-   "title": "United States v. Chambers, Appellant",
-   "date": "2027-01-21",
-   "time_local": "09:00",
-   "tz": "America/Denver",
-   "location": "Albuquerque",
-   "room": "Courtroom IV",
-   "origin": "CO",
-   "issue": null,
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_25_2027_-_Public_Calendar.pdf",
-    "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
-   },
-   "live_note": null
-  },
-  {
-   "id": "ca10-25-1471-2027-01-21",
-   "court": "ca10",
-   "docket": "25-1471",
-   "title": "United States v. Watkins, Appellant",
-   "date": "2027-01-21",
-   "time_local": "09:00",
-   "tz": "America/Denver",
-   "location": "Albuquerque",
-   "room": "Courtroom IV",
-   "origin": "CO",
-   "issue": null,
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_25_2027_-_Public_Calendar.pdf",
-    "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
-   },
-   "live_note": null
-  },
-  {
-   "id": "ca10-25-6202-2027-01-21",
-   "court": "ca10",
-   "docket": "25-6202",
-   "title": "United States v. Freeman, Appellant",
-   "date": "2027-01-21",
-   "time_local": "09:00",
-   "tz": "America/Denver",
-   "location": "Albuquerque",
-   "room": "Courtroom IV",
-   "origin": "WOK",
-   "issue": null,
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_25_2027_-_Public_Calendar.pdf",
-    "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
-   },
-   "live_note": null
-  },
-  {
-   "id": "ca10-26-1050-2027-01-21",
-   "court": "ca10",
-   "docket": "26-1050",
-   "title": "United States v. Valadez, Appellant",
-   "date": "2027-01-21",
-   "time_local": "09:00",
-   "tz": "America/Denver",
-   "location": "Albuquerque",
-   "room": "Courtroom IV",
-   "origin": "CO",
-   "issue": null,
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_25_2027_-_Public_Calendar.pdf",
-    "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
-   },
-   "live_note": null
-  },
-  {
-   "id": "ca10-26-2000-2027-01-21",
-   "court": "ca10",
-   "docket": "26-2000",
-   "title": "United States v. Uehara, Appellant",
-   "date": "2027-01-21",
-   "time_local": "09:00",
-   "tz": "America/Denver",
-   "location": "Albuquerque",
-   "room": "Courtroom III",
-   "origin": "NM",
-   "issue": null,
-   "notes": [
-    "(Submitted on the Briefs)"
-   ],
-   "no_argument": true,
-   "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_25_2027_-_Public_Calendar.pdf",
-    "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
-   },
-   "live_note": null
-  },
-  {
-   "id": "ca10-26-2017-2027-01-21",
-   "court": "ca10",
-   "docket": "26-2017",
-   "title": "United States, Appellant v. Toirov",
-   "date": "2027-01-21",
-   "time_local": "09:00",
-   "tz": "America/Denver",
-   "location": "Albuquerque",
-   "room": "Courtroom III",
-   "origin": "NM",
-   "issue": null,
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_25_2027_-_Public_Calendar.pdf",
-    "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
-   },
-   "live_note": null
-  },
-  {
-   "id": "ca10-26-2031-2027-01-21",
-   "court": "ca10",
-   "docket": "26-2031",
-   "title": "United States v. Cherry-Amos, Appellant",
-   "date": "2027-01-21",
-   "time_local": "09:00",
-   "tz": "America/Denver",
-   "location": "Albuquerque",
-   "room": "Courtroom III",
-   "origin": "NM",
-   "issue": null,
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_25_2027_-_Public_Calendar.pdf",
-    "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
-   },
-   "live_note": null
-  },
-  {
-   "id": "ca10-26-2036-2027-01-21",
-   "court": "ca10",
-   "docket": "26-2036",
-   "title": "United States v. Boyce, Appellant",
-   "date": "2027-01-21",
-   "time_local": "09:00",
-   "tz": "America/Denver",
-   "location": "Albuquerque",
-   "room": "Courtroom II",
-   "origin": "NM",
-   "issue": null,
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_25_2027_-_Public_Calendar.pdf",
-    "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
-   },
-   "live_note": null
-  },
-  {
-   "id": "ca10-26-2098-2027-01-21",
-   "court": "ca10",
-   "docket": "26-2098",
-   "title": "United States v. Gomez, Appellant",
-   "date": "2027-01-21",
-   "time_local": "09:00",
-   "tz": "America/Denver",
-   "location": "Albuquerque",
-   "room": "Courtroom III",
-   "origin": "NM",
-   "issue": null,
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_25_2027_-_Public_Calendar.pdf",
-    "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
-   },
-   "live_note": null
-  },
-  {
-   "id": "ca10-26-3011-2027-01-21",
-   "court": "ca10",
-   "docket": "26-3011",
-   "title": "United States v. Lee, Appellant",
-   "date": "2027-01-21",
-   "time_local": "09:00",
-   "tz": "America/Denver",
-   "location": "Albuquerque",
-   "room": "Courtroom IV",
-   "origin": "KS",
-   "issue": null,
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_25_2027_-_Public_Calendar.pdf",
-    "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
-   },
-   "live_note": null
-  },
-  {
-   "id": "ca10-26-4012-2027-01-21",
-   "court": "ca10",
-   "docket": "26-4012",
-   "title": "United States v. Warren, Appellant",
-   "date": "2027-01-21",
-   "time_local": "09:00",
-   "tz": "America/Denver",
-   "location": "Albuquerque",
-   "room": "Courtroom II",
-   "origin": "UT",
-   "issue": null,
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_25_2027_-_Public_Calendar.pdf",
-    "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
-   },
-   "live_note": null
-  },
-  {
-   "id": "ca10-26-4013-2027-01-21",
-   "court": "ca10",
-   "docket": "26-4013",
-   "title": "United States v. Blackhorse, Appellant",
-   "date": "2027-01-21",
-   "time_local": "09:00",
-   "tz": "America/Denver",
-   "location": "Albuquerque",
-   "room": "Courtroom II",
-   "origin": "UT",
-   "issue": null,
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_25_2027_-_Public_Calendar.pdf",
-    "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
-   },
-   "live_note": null
-  },
-  {
-   "id": "ca10-26-5036-2027-01-21",
-   "court": "ca10",
-   "docket": "26-5036",
-   "title": "United States v. Brixey, Appellant",
-   "date": "2027-01-21",
-   "time_local": "09:00",
-   "tz": "America/Denver",
-   "location": "Albuquerque",
-   "room": "Courtroom II",
-   "origin": "NOK",
-   "issue": null,
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_25_2027_-_Public_Calendar.pdf",
-    "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
-   },
-   "live_note": null
-  },
-  {
-   "id": "ca10-26-5046-2027-01-21",
-   "court": "ca10",
-   "docket": "26-5046",
-   "title": "United States v. Warren, Appellant",
-   "date": "2027-01-21",
-   "time_local": "09:00",
-   "tz": "America/Denver",
-   "location": "Albuquerque",
-   "room": "Courtroom II",
-   "origin": "NOK",
-   "issue": null,
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_25_2027_-_Public_Calendar.pdf",
-    "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
-   },
-   "live_note": null
-  },
-  {
-   "id": "ca10-26-5061-2027-01-21",
-   "court": "ca10",
-   "docket": "26-5061",
-   "title": "United States v. Little, Appellant",
-   "date": "2027-01-21",
-   "time_local": "09:00",
-   "tz": "America/Denver",
-   "location": "Albuquerque",
-   "room": "Courtroom II",
-   "origin": "NOK",
-   "issue": null,
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_25_2027_-_Public_Calendar.pdf",
-    "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
-   },
-   "live_note": null
-  },
-  {
-   "id": "ca10-26-8012-2027-01-21",
-   "court": "ca10",
-   "docket": "26-8012",
-   "title": "Pioneer Oil and Gas, Appellant v. Burgum, et al.",
-   "date": "2027-01-21",
-   "time_local": "14:30",
-   "tz": "America/Denver",
-   "location": "Albuquerque",
-   "room": "Courtroom IV",
-   "origin": "WY",
-   "issue": null,
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_25_2027_-_Public_Calendar.pdf",
-    "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
-   },
-   "live_note": null
-  },
-  {
    "id": "ca5-24-50721-2027-01-21",
    "court": "ca5",
    "docket": "24-50721",
@@ -20174,253 +18537,6 @@
    "links": {
     "calendar": "https://www.ca5.uscourts.gov/court-calendars/sitting?d=2027-01-21",
     "live": "https://www.ca5.uscourts.gov/live-streams"
-   },
-   "live_note": null
-  },
-  {
-   "id": "ca10-25-2135-2027-01-22",
-   "court": "ca10",
-   "docket": "25-2135",
-   "title": "United States v. Abeyta, Appellant",
-   "date": "2027-01-22",
-   "time_local": "08:30",
-   "tz": "America/Denver",
-   "location": "Albuquerque",
-   "room": "Courtroom IV",
-   "origin": "NM",
-   "issue": null,
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_25_2027_-_Public_Calendar.pdf",
-    "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
-   },
-   "live_note": null
-  },
-  {
-   "id": "ca10-25-2150-2027-01-22",
-   "court": "ca10",
-   "docket": "25-2150",
-   "title": "United States v. Bachicha, Appellant",
-   "date": "2027-01-22",
-   "time_local": "08:30",
-   "tz": "America/Denver",
-   "location": "Albuquerque",
-   "room": "Courtroom IV",
-   "origin": "NM",
-   "issue": null,
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_25_2027_-_Public_Calendar.pdf",
-    "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
-   },
-   "live_note": null
-  },
-  {
-   "id": "ca10-25-2164-2027-01-22",
-   "court": "ca10",
-   "docket": "25-2164",
-   "title": "United States v. Padilla, Appellant",
-   "date": "2027-01-22",
-   "time_local": "08:30",
-   "tz": "America/Denver",
-   "location": "Albuquerque",
-   "room": "Courtroom IV",
-   "origin": "NM",
-   "issue": null,
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_25_2027_-_Public_Calendar.pdf",
-    "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
-   },
-   "live_note": null
-  },
-  {
-   "id": "ca10-25-7092-2027-01-22",
-   "court": "ca10",
-   "docket": "25-7092",
-   "title": "United States v. Forrester, Appellant",
-   "date": "2027-01-22",
-   "time_local": "08:30",
-   "tz": "America/Denver",
-   "location": "Albuquerque",
-   "room": "Courtroom III",
-   "origin": "EOK",
-   "issue": null,
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_25_2027_-_Public_Calendar.pdf",
-    "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
-   },
-   "live_note": null
-  },
-  {
-   "id": "ca10-26-1066-2027-01-22",
-   "court": "ca10",
-   "docket": "26-1066",
-   "title": "Astro Companies, Appellant v. WestFax, et al.",
-   "date": "2027-01-22",
-   "time_local": "08:30",
-   "tz": "America/Denver",
-   "location": "Albuquerque",
-   "room": "Courtroom IV",
-   "origin": "CO",
-   "issue": null,
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_25_2027_-_Public_Calendar.pdf",
-    "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
-   },
-   "live_note": null
-  },
-  {
-   "id": "ca10-26-1106-2027-01-22",
-   "court": "ca10",
-   "docket": "26-1106",
-   "title": "United States v. Joseph, Appellant",
-   "date": "2027-01-22",
-   "time_local": "08:30",
-   "tz": "America/Denver",
-   "location": "Albuquerque",
-   "room": "Courtroom IV",
-   "origin": "CO",
-   "issue": null,
-   "notes": [
-    "(Submitted on the Briefs)"
-   ],
-   "no_argument": true,
-   "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_25_2027_-_Public_Calendar.pdf",
-    "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
-   },
-   "live_note": null
-  },
-  {
-   "id": "ca10-26-5018-2027-01-22",
-   "court": "ca10",
-   "docket": "26-5018",
-   "title": "United States v. Alexander, Appellant",
-   "date": "2027-01-22",
-   "time_local": "08:30",
-   "tz": "America/Denver",
-   "location": "Albuquerque",
-   "room": "Courtroom IV",
-   "origin": "NOK",
-   "issue": null,
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_25_2027_-_Public_Calendar.pdf",
-    "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
-   },
-   "live_note": null
-  },
-  {
-   "id": "ca10-26-6041-2027-01-22",
-   "court": "ca10",
-   "docket": "26-6041",
-   "title": "United States v. Campbell, Appellant",
-   "date": "2027-01-22",
-   "time_local": "08:30",
-   "tz": "America/Denver",
-   "location": "Albuquerque",
-   "room": "Courtroom III",
-   "origin": "WOK",
-   "issue": null,
-   "notes": [
-    "(Submitted on the Briefs)"
-   ],
-   "no_argument": true,
-   "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_25_2027_-_Public_Calendar.pdf",
-    "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
-   },
-   "live_note": null
-  },
-  {
-   "id": "ca10-26-7009-2027-01-22",
-   "court": "ca10",
-   "docket": "26-7009",
-   "title": "United States v. Osborn, Appellant",
-   "date": "2027-01-22",
-   "time_local": "08:30",
-   "tz": "America/Denver",
-   "location": "Albuquerque",
-   "room": "Courtroom III",
-   "origin": "EOK",
-   "issue": null,
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_25_2027_-_Public_Calendar.pdf",
-    "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
-   },
-   "live_note": null
-  },
-  {
-   "id": "ca10-26-7012-2027-01-22",
-   "court": "ca10",
-   "docket": "26-7012",
-   "title": "United States v. Qualls, Appellant",
-   "date": "2027-01-22",
-   "time_local": "08:30",
-   "tz": "America/Denver",
-   "location": "Albuquerque",
-   "room": "Courtroom III",
-   "origin": "EOK",
-   "issue": null,
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_25_2027_-_Public_Calendar.pdf",
-    "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
-   },
-   "live_note": null
-  },
-  {
-   "id": "ca10-26-9516-2027-01-22",
-   "court": "ca10",
-   "docket": "26-9516",
-   "title": "EPA State of Colorado, Petitioner v. EPA, et al.",
-   "date": "2027-01-22",
-   "time_local": "08:30",
-   "tz": "America/Denver",
-   "location": "Albuquerque",
-   "room": "Courtroom III",
-   "origin": null,
-   "issue": null,
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_25_2027_-_Public_Calendar.pdf",
-    "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
-   },
-   "live_note": null
-  },
-  {
-   "id": "ca10-26-1142-2027-01-25",
-   "court": "ca10",
-   "docket": "26-1142",
-   "title": "Mohamed v. Society for Human Resource Management",
-   "date": "2027-01-25",
-   "time_local": "12:30",
-   "tz": "America/Denver",
-   "location": "Denver, CO",
-   "room": null,
-   "origin": "CO",
-   "issue": null,
-   "notes": [
-    "Equal Employment Opportunity Commission, Amicus Curiae",
-    "(Amicus Curiae granted 5 minutes to argue in addition to the time allotted to the parties)"
-   ],
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_25_2027_-_Public_Calendar_0.pdf",
-    "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
    },
    "live_note": null
   },
@@ -20823,27 +18939,6 @@
     "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
    },
    "live_note": null
-  },
-  {
-   "id": "ca3-26-1653-2027-01-27",
-   "court": "ca3",
-   "docket": "26-1653",
-   "title": "United States of America et al v. Philips RS North America",
-   "date": "2027-01-27",
-   "time_local": "13:00",
-   "tz": "America/New_York",
-   "location": "Philadelphia, PA",
-   "room": "Maris Courtroom",
-   "origin": null,
-   "issue": null,
-   "notes": null,
-   "panel": "Bibas, Freeman, Bove",
-   "no_argument": false,
-   "links": {
-    "calendar": "https://ca03portal.powerappsportals.us/Oral-Argument-Summary/?id=e93e9de9-82ed-f111-84e7-001dd804b5a1&hrngDt=2027-01-27",
-    "live": "https://www.youtube.com/channel/UCLSXp4JMYiFc7BHD_ln3d-w"
-   },
-   "live_note": "The 3rd Circuit streams argument audio live on YouTube."
   },
   {
    "id": "ca4-24-1750-2027-01-27",
