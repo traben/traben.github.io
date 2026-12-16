@@ -1,8 +1,488 @@
 {
-  "generated_at": "2026-12-15T15:28:35+00:00",
+  "generated_at": "2026-12-16T06:00:02+00:00",
   "window_days": 10,
   "source": "CourtListener oral argument search (Free Law Project)",
   "cases": [
+    {
+      "id": "cl-108225",
+      "court": "ca11",
+      "docket": "25-10973",
+      "title": "Carl Charles v. Attorney General State of Alabama",
+      "date": "2026-12-15",
+      "duration_sec": 3378,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/15/carl_charles_v._attorney_general_state_of_alabama_cl.mp3",
+      "page": "https://www.courtlistener.com/audio/108225/carl-charles-v-attorney-general-state-of-alabama/"
+    },
+    {
+      "id": "cl-108224",
+      "court": "ca11",
+      "docket": "25-13187",
+      "title": "Liberty Mutual Fire Insurance Company v. Red Roof Inns, Inc.",
+      "date": "2026-12-15",
+      "duration_sec": 2116,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/15/liberty_mutual_fire_insurance_company_v._red_roof_inns_inc._cl.mp3",
+      "page": "https://www.courtlistener.com/audio/108224/liberty-mutual-fire-insurance-company-v-red-roof-inns-inc/"
+    },
+    {
+      "id": "cl-108223",
+      "court": "ca11",
+      "docket": "25-13731",
+      "title": "Noach Newman v. The Associated Press",
+      "date": "2026-12-15",
+      "duration_sec": 3195,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/15/noach_newman_v._the_associated_press_cl.mp3",
+      "page": "https://www.courtlistener.com/audio/108223/noach-newman-v-the-associated-press/"
+    },
+    {
+      "id": "cl-108227",
+      "court": "ca11",
+      "docket": "25-10697",
+      "title": "Novo Nordisk Inc. v. Live Well Drugstore, LLC (Consolidated with 25-10783, Novo Nordisk Inc. v. Wells Pharmacy Network, LLC)",
+      "date": "2026-12-15",
+      "duration_sec": 2565,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/15/novo_nordisk_inc._v._live_well_drugstore_llc_consolidated_with_cl.mp3",
+      "page": "https://www.courtlistener.com/audio/108227/novo-nordisk-inc-v-live-well-drugstore-llc/"
+    },
+    {
+      "id": "cl-108226",
+      "court": "ca11",
+      "docket": "25-13473",
+      "title": "Packers Sanitation Services, Inc., Ltd. v. U.S. Occupational Safety and Health Review Commission",
+      "date": "2026-12-15",
+      "duration_sec": 2103,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/15/packers_sanitation_services_inc._ltd._v._u.s._occupational_safety_and_cl.mp3",
+      "page": "https://www.courtlistener.com/audio/108226/packers-sanitation-services-inc-ltd-v-us-occupational-safety-and/"
+    },
+    {
+      "id": "cl-108222",
+      "court": "ca11",
+      "docket": "25-13863",
+      "title": "Philip Morris USA Inc. v. U.S. Food and Drug Administration",
+      "date": "2026-12-15",
+      "duration_sec": 3605,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/15/philip_morris_usa_inc._v._u.s._food_and_drug_administration_cl.mp3",
+      "page": "https://www.courtlistener.com/audio/108222/philip-morris-usa-inc-v-us-food-and-drug-administration/"
+    },
+    {
+      "id": "cl-108221",
+      "court": "ca11",
+      "docket": "25-11920",
+      "title": "United States v. Nnamdi Mgbodile",
+      "date": "2026-12-15",
+      "duration_sec": 1590,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/15/united_states_v._nnamdi_mgbodile_cl.mp3",
+      "page": "https://www.courtlistener.com/audio/108221/united-states-v-nnamdi-mgbodile/"
+    },
+    {
+      "id": "cl-108235",
+      "court": "ca2",
+      "docket": "26-1096",
+      "title": "Akhtar v. Aggarwala",
+      "date": "2026-12-15",
+      "duration_sec": 550,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/15/akhtar_v._aggarwala_cl.mp3",
+      "page": "https://www.courtlistener.com/audio/108235/akhtar-v-aggarwala/"
+    },
+    {
+      "id": "cl-108234",
+      "court": "ca2",
+      "docket": "26-263",
+      "title": "Epps v. City of Buffalo",
+      "date": "2026-12-15",
+      "duration_sec": 1152,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/15/epps_v._city_of_buffalo_cl.mp3",
+      "page": "https://www.courtlistener.com/audio/108234/epps-v-city-of-buffalo/"
+    },
+    {
+      "id": "cl-108233",
+      "court": "ca2",
+      "docket": "25-2410",
+      "title": "Griffin v. Jacobi Medical Center",
+      "date": "2026-12-15",
+      "duration_sec": 751,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/15/griffin_v._jacobi_medical_center_cl.mp3",
+      "page": "https://www.courtlistener.com/audio/108233/griffin-v-jacobi-medical-center/"
+    },
+    {
+      "id": "cl-108232",
+      "court": "ca2",
+      "docket": "26-3246 mtn",
+      "title": "In Re: Garyl Alexis",
+      "date": "2026-12-15",
+      "duration_sec": 965,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/15/in_re_garyl_alexis_cl.mp3",
+      "page": "https://www.courtlistener.com/audio/108232/in-re-garyl-alexis/"
+    },
+    {
+      "id": "cl-108231",
+      "court": "ca2",
+      "docket": "26-2730",
+      "title": "In Re: United States of America",
+      "date": "2026-12-15",
+      "duration_sec": 1714,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/15/in_re_united_states_of_america_cl.mp3",
+      "page": "https://www.courtlistener.com/audio/108231/in-re-united-states-of-america/"
+    },
+    {
+      "id": "cl-108230",
+      "court": "ca2",
+      "docket": "25-2381",
+      "title": "Staley v. Four Seasons Hotels and Resorts",
+      "date": "2026-12-15",
+      "duration_sec": 2448,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/15/staley_v._four_seasons_hotels_and_resorts_cl.mp3",
+      "page": "https://www.courtlistener.com/audio/108230/staley-v-four-seasons-hotels-and-resorts/"
+    },
+    {
+      "id": "cl-108229",
+      "court": "ca2",
+      "docket": "26-866",
+      "title": "Telephone Science Corporation v. Synchrony Financial",
+      "date": "2026-12-15",
+      "duration_sec": 1086,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/15/telephone_science_corporation_v._synchrony_financial_cl.mp3",
+      "page": "https://www.courtlistener.com/audio/108229/telephone-science-corporation-v-synchrony-financial/"
+    },
+    {
+      "id": "cl-108248",
+      "court": "ca3",
+      "docket": "26-1277",
+      "title": "Amato 26-1328 Aquino v. Subaru America",
+      "date": "2026-12-15",
+      "duration_sec": 1693,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/15/amato_26-1328_aquino_v._subaru_america_cl.mp3",
+      "page": "https://www.courtlistener.com/audio/108248/joseph-amato-v-subaru-of-america-inc/"
+    },
+    {
+      "id": "cl-108257",
+      "court": "ca6",
+      "docket": "26-5307",
+      "title": "Chris Trulock v. City of Horse Cave KY",
+      "date": "2026-12-15",
+      "duration_sec": 1117,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/15/chris_trulock_v._city_of_horse_cave_ky_cl.mp3",
+      "page": "https://www.courtlistener.com/audio/108257/chris-trulock-v-city-of-horse-cave-ky/"
+    },
+    {
+      "id": "cl-108256",
+      "court": "ca6",
+      "docket": "26-1299",
+      "title": "Christian Kleinjans v. M Korpak",
+      "date": "2026-12-15",
+      "duration_sec": 2061,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/15/christian_kleinjans_v._m_korpak_cl.mp3",
+      "page": "https://www.courtlistener.com/audio/108256/christian-kleinjans-v-m-korpak/"
+    },
+    {
+      "id": "cl-108220",
+      "court": "ca6",
+      "docket": "26-1098",
+      "title": "Eilionora Donelson v. Meijer Inc",
+      "date": "2026-12-15",
+      "duration_sec": 2139,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/15/eilionora_donelson_v._meijer_inc_cl.mp3",
+      "page": "https://www.courtlistener.com/audio/108220/eilionora-donelson-v-meijer-inc/"
+    },
+    {
+      "id": "cl-108255",
+      "court": "ca6",
+      "docket": "26-1021",
+      "title": "Enbridge Energy LP v. Gretchen Whitmer",
+      "date": "2026-12-15",
+      "duration_sec": 2633,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/15/enbridge_energy_lp_v._gretchen_whitmer_cl.mp3",
+      "page": "https://www.courtlistener.com/audio/108255/enbridge-energy-lp-v-gretchen-whitmer/"
+    },
+    {
+      "id": "cl-108254",
+      "court": "ca6",
+      "docket": "26-1013",
+      "title": "James Draper v. Newfield Township MI",
+      "date": "2026-12-15",
+      "duration_sec": 2319,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/15/james_draper_v._newfield_township_mi_cl.mp3",
+      "page": "https://www.courtlistener.com/audio/108254/james-draper-v-newfield-township-mi/"
+    },
+    {
+      "id": "cl-108253",
+      "court": "ca6",
+      "docket": "25-5125",
+      "title": "Kevin French v. Taurean James",
+      "date": "2026-12-15",
+      "duration_sec": 1900,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/15/kevin_french_v._taurean_james_cl.mp3",
+      "page": "https://www.courtlistener.com/audio/108253/kevin-french-v-taurean-james/"
+    },
+    {
+      "id": "cl-108219",
+      "court": "ca6",
+      "docket": "26-3292",
+      "title": "Kiara Lott v. Recker Consulting LLC",
+      "date": "2026-12-15",
+      "duration_sec": 3383,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/15/kiara_lott_v._recker_consulting_llc_cl.mp3",
+      "page": "https://www.courtlistener.com/audio/108219/kiara-lott-v-recker-consulting-llc/"
+    },
+    {
+      "id": "cl-108218",
+      "court": "ca6",
+      "docket": "26-1376",
+      "title": "Lonnie Griffin v. FBI",
+      "date": "2026-12-15",
+      "duration_sec": 1994,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/15/lonnie_griffin_v._fbi_cl_1.mp3",
+      "page": "https://www.courtlistener.com/audio/108218/lonnie-griffin-v-fbi/"
+    },
+    {
+      "id": "cl-108252",
+      "court": "ca6",
+      "docket": "26-1224",
+      "title": "Newpoint Advisors Corporation v. Bank of America NA",
+      "date": "2026-12-15",
+      "duration_sec": 2067,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/15/newpoint_advisors_corporation_v._bank_of_america_na_cl.mp3",
+      "page": "https://www.courtlistener.com/audio/108252/newpoint-advisors-corporation-v-bank-of-america-na/"
+    },
+    {
+      "id": "cl-108217",
+      "court": "ca6",
+      "docket": "25-3832",
+      "title": "Ralph Gragg v. UPS Pension Plan",
+      "date": "2026-12-15",
+      "duration_sec": 2094,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/15/ralph_gragg_v._ups_pension_plan_cl.mp3",
+      "page": "https://www.courtlistener.com/audio/108217/ralph-gragg-v-ups-pension-plan/"
+    },
+    {
+      "id": "cl-108216",
+      "court": "ca6",
+      "docket": "26-1240",
+      "title": "Renee Dunigan v. Michael Thomas",
+      "date": "2026-12-15",
+      "duration_sec": 2490,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/15/renee_dunigan_v._michael_thomas_cl.mp3",
+      "page": "https://www.courtlistener.com/audio/108216/renee-dunigan-v-michael-thomas/"
+    },
+    {
+      "id": "cl-108215",
+      "court": "ca6",
+      "docket": "26-3370",
+      "title": "Simon Dawson v. Brookfield Asset Management",
+      "date": "2026-12-15",
+      "duration_sec": 2093,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/15/simon_dawson_v._brookfield_asset_management_cl.mp3",
+      "page": "https://www.courtlistener.com/audio/108215/simon-dawson-v-brookfield-asset-management/"
+    },
+    {
+      "id": "cl-108236",
+      "court": "ca6",
+      "docket": "26-5325",
+      "title": "Tyler Schirmer v. Powell Co KY Detention Center",
+      "date": "2026-12-15",
+      "duration_sec": 1894,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/15/tyler_schirmer_v._powell_co_ky_detention_center_cl.mp3",
+      "page": "https://www.courtlistener.com/audio/108236/tyler-schirmer-v-powell-county-ky-detention-center/"
+    },
+    {
+      "id": "cl-108251",
+      "court": "ca6",
+      "docket": "25-3650",
+      "title": "United States v. Joel Travis",
+      "date": "2026-12-15",
+      "duration_sec": 2004,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/15/united_states_v._joel_travis_cl.mp3",
+      "page": "https://www.courtlistener.com/audio/108251/united-states-v-joel-travis/"
+    },
+    {
+      "id": "cl-108244",
+      "court": "ca7",
+      "docket": "25-2682",
+      "title": "Aaron Fillmore v. Melissa Wise",
+      "date": "2026-12-15",
+      "duration_sec": 2262,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/15/aaron_fillmore_v._melissa_wise_cl.mp3",
+      "page": "https://www.courtlistener.com/audio/108244/aaron-fillmore-v-melissa-wise/"
+    },
+    {
+      "id": "cl-108243",
+      "court": "ca7",
+      "docket": "25-2830",
+      "title": "Jaclyn Kelly v. United States",
+      "date": "2026-12-15",
+      "duration_sec": 1193,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/15/jaclyn_kelly_v._united_states_cl.mp3",
+      "page": "https://www.courtlistener.com/audio/108243/jaclyn-kelly-v-united-states/"
+    },
+    {
+      "id": "cl-108242",
+      "court": "ca7",
+      "docket": "25-3182",
+      "title": "United States v. James Ching",
+      "date": "2026-12-15",
+      "duration_sec": 1158,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/15/united_states_v._james_ching_cl.mp3",
+      "page": "https://www.courtlistener.com/audio/108242/united-states-v-james-ching/"
+    },
+    {
+      "id": "cl-108241",
+      "court": "ca7",
+      "docket": "25-1704",
+      "title": "United States v. Joseph Garza",
+      "date": "2026-12-15",
+      "duration_sec": 1030,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/15/united_states_v._joseph_garza_cl.mp3",
+      "page": "https://www.courtlistener.com/audio/108241/united-states-v-joseph-garza/"
+    },
+    {
+      "id": "cl-108240",
+      "court": "ca7",
+      "docket": "24-1918",
+      "title": "United States v. Nathan Keosackdy",
+      "date": "2026-12-15",
+      "duration_sec": 505,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/15/united_states_v._nathan_keosackdy_cl.mp3",
+      "page": "https://www.courtlistener.com/audio/108240/united-states-v-nathan-keosackdy/"
+    },
+    {
+      "id": "cl-108239",
+      "court": "ca7",
+      "docket": "26-1739",
+      "title": "United States v. Robert Trammell",
+      "date": "2026-12-15",
+      "duration_sec": 1296,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/15/united_states_v._robert_trammell_cl.mp3",
+      "page": "https://www.courtlistener.com/audio/108239/united-states-v-robert-trammell/"
+    },
+    {
+      "id": "cl-108238",
+      "court": "ca7",
+      "docket": "26-1089",
+      "title": "United States v. Rodrigo Castro-Molina",
+      "date": "2026-12-15",
+      "duration_sec": 1369,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/15/united_states_v._rodrigo_castro-molina_cl.mp3",
+      "page": "https://www.courtlistener.com/audio/108238/united-states-v-rodrigo-castro-molina/"
+    },
+    {
+      "id": "cl-108237",
+      "court": "ca7",
+      "docket": "25-2588",
+      "title": "United States v. Samuel Jackson",
+      "date": "2026-12-15",
+      "duration_sec": 1117,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/15/united_states_v._samuel_jackson_cl.mp3",
+      "page": "https://www.courtlistener.com/audio/108237/united-states-v-samuel-jackson/"
+    },
+    {
+      "id": "cl-108268",
+      "court": "ca8",
+      "docket": "26-1824",
+      "title": "Jennifer Styczinski v. City of Eden Prairie",
+      "date": "2026-12-15",
+      "duration_sec": 1845,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/15/jennifer_styczinski_v._city_of_eden_prairie_cl.mp3",
+      "page": "https://www.courtlistener.com/audio/108268/jennifer-styczinski-v-city-of-eden-prairie/"
+    },
+    {
+      "id": "cl-108267",
+      "court": "ca8",
+      "docket": "25-1555",
+      "title": "Lucas Kendall v. City of Valley Park, Missouri",
+      "date": "2026-12-15",
+      "duration_sec": 1522,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/15/lucas_kendall_v._city_of_valley_park_missouri_cl.mp3",
+      "page": "https://www.courtlistener.com/audio/108267/lucas-kendall-v-city-of-valley-park-missouri/"
+    },
+    {
+      "id": "cl-108266",
+      "court": "ca8",
+      "docket": "26-1692",
+      "title": "Reginald Lockhart v. Eric Petty",
+      "date": "2026-12-15",
+      "duration_sec": 1931,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/15/reginald_lockhart_v._eric_petty_cl.mp3",
+      "page": "https://www.courtlistener.com/audio/108266/reginald-lockhart-v-eric-petty/"
+    },
+    {
+      "id": "cl-108265",
+      "court": "ca8",
+      "docket": "26-1711",
+      "title": "Roderick Sly v. Douglas Collins",
+      "date": "2026-12-15",
+      "duration_sec": 1253,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/15/roderick_sly_v._douglas_collins_cl.mp3",
+      "page": "https://www.courtlistener.com/audio/108265/roderick-sly-v-douglas-collins/"
+    },
+    {
+      "id": "cl-108264",
+      "court": "ca8",
+      "docket": "26-1856",
+      "title": "United States v. Blake Johnson",
+      "date": "2026-12-15",
+      "duration_sec": 1239,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/15/united_states_v._blake_johnson_cl.mp3",
+      "page": "https://www.courtlistener.com/audio/108264/united-states-v-blake-johnson/"
+    },
+    {
+      "id": "cl-108263",
+      "court": "ca8",
+      "docket": "25-3367",
+      "title": "Wilderness Watch v. Tom Hall, Forest Supervisor",
+      "date": "2026-12-15",
+      "duration_sec": 1699,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/15/wilderness_watch_v._tom_hall_forest_supervisor_cl.mp3",
+      "page": "https://www.courtlistener.com/audio/108263/wilderness-watch-v-tom-hall-forest-supervisor/"
+    },
+    {
+      "id": "cl-108262",
+      "court": "ca8",
+      "docket": "26-1990",
+      "title": "Yitzchak Simon v. Tishaura Jones",
+      "date": "2026-12-15",
+      "duration_sec": 1795,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/15/yitzchak_simon_v._tishaura_jones_cl.mp3",
+      "page": "https://www.courtlistener.com/audio/108262/yitzchak-simon-v-tishaura-jones/"
+    },
+    {
+      "id": "cl-108245",
+      "court": "ca9",
+      "docket": "26-4902",
+      "title": "L. T. v. United States Immigration and Customs Enforcement",
+      "date": "2026-12-15",
+      "duration_sec": 3262,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/15/l._t._v._united_states_immigration_and_customs_enforcement_cl.mp3",
+      "page": "https://www.courtlistener.com/audio/108245/l-t-et-al-v-united-states-immigration-and-customs-enforcement-et-al/"
+    },
+    {
+      "id": "cl-108228",
+      "court": "cadc",
+      "docket": "25-3081",
+      "title": "United States v. Lamont Johnson",
+      "date": "2026-12-15",
+      "duration_sec": 3089,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/15/united_states_v._lamont_johnson_cl.mp3",
+      "page": "https://www.courtlistener.com/audio/108228/united-states-v-lamont-johnson/"
+    },
+    {
+      "id": "cl-108273",
+      "court": "cafc",
+      "docket": "25-1245",
+      "title": "Litton v. DOJ",
+      "date": "2026-12-15",
+      "duration_sec": 2153,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/15/litton_v._doj_cl.mp3",
+      "page": "https://www.courtlistener.com/audio/108273/litton-v-doj/"
+    },
+    {
+      "id": "cl-108272",
+      "court": "cafc",
+      "docket": "25-1570",
+      "title": "Ravgen, Inc. v. Laboratory Corporation of America Holdings",
+      "date": "2026-12-15",
+      "duration_sec": 4753,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/15/ravgen_inc._v._laboratory_corporation_of_america_holdings_cl.mp3",
+      "page": "https://www.courtlistener.com/audio/108272/ravgen-inc-v-laboratory-corporation-of-america-holdings/"
+    },
     {
       "id": "cl-108191",
       "court": "ca1",
@@ -12,6 +492,56 @@
       "duration_sec": 2275,
       "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/14/united_states_v._rivera-solis_cl.mp3",
       "page": "https://www.courtlistener.com/audio/108191/united-states-v-rivera-solis/"
+    },
+    {
+      "id": "cl-108250",
+      "court": "ca3",
+      "docket": "26-1773",
+      "title": "Admiral Insurance Compant v. Solid Waste Services Inc",
+      "date": "2026-12-14",
+      "duration_sec": 1948,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/14/admiral_insurance_compant_v._solid_waste_services_inc_cl.mp3",
+      "page": "https://www.courtlistener.com/audio/108250/admiral-insurance-co-v-solid-waste-services-inc/"
+    },
+    {
+      "id": "cl-108249",
+      "court": "ca3",
+      "docket": "25-3368",
+      "title": "Whittaker Claketal. v. Brenntag Agetal.",
+      "date": "2026-12-14",
+      "duration_sec": 2076,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/14/whittaker_claketal._v._brenntag_agetal._cl.mp3",
+      "page": "https://www.courtlistener.com/audio/108249/in-re-whittaker-clark-daniels-inc/"
+    },
+    {
+      "id": "cl-108214",
+      "court": "ca3",
+      "docket": "25-2693",
+      "title": "etal. Ignatus Pappagalloetal. v. Redco Corpetal.",
+      "date": "2026-12-14",
+      "duration_sec": 2013,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/14/etal._ignatus_pappagalloetal._v._redco_corpetal._cl.mp3",
+      "page": "https://www.courtlistener.com/audio/108214/ignatus-pappagallo-v-redco-corp/"
+    },
+    {
+      "id": "cl-108270",
+      "court": "ca8",
+      "docket": "26-2113",
+      "title": "Aleksei Morozov v. Field Office Director, US ICE",
+      "date": "2026-12-14",
+      "duration_sec": 1851,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/14/aleksei_morozov_v._field_office_director_us_ice_cl.mp3",
+      "page": "https://www.courtlistener.com/audio/108270/aleksei-morozov-v-field-office-director-us-ice/"
+    },
+    {
+      "id": "cl-108269",
+      "court": "ca8",
+      "docket": "26-1703",
+      "title": "Dominic Ste. Marie v. Officer Brett Musich",
+      "date": "2026-12-14",
+      "duration_sec": 1099,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/14/dominic_ste._marie_v._officer_brett_musich_cl.mp3",
+      "page": "https://www.courtlistener.com/audio/108269/dominic-ste-marie-v-officer-brett-musich/"
     },
     {
       "id": "cl-108190",
@@ -504,166 +1034,6 @@
       "page": "https://www.courtlistener.com/audio/108147/in-re-ice-castles-llc/"
     },
     {
-      "id": "cl-108112",
-      "court": "ca1",
-      "docket": "25-2012",
-      "title": "Das v. The Lowell Five Cents Savings Bank",
-      "date": "2026-12-10",
-      "duration_sec": 1308,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/10/das_v._the_lowell_five_cents_savings_bank_cl_1.mp3",
-      "page": "https://www.courtlistener.com/audio/108112/das-v-the-lowell-five-cents-savings-bank/"
-    },
-    {
-      "id": "cl-108111",
-      "court": "ca1",
-      "docket": "26-1665",
-      "title": "United States v. Amore",
-      "date": "2026-12-10",
-      "duration_sec": 2028,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/10/united_states_v._amore_cl_1.mp3",
-      "page": "https://www.courtlistener.com/audio/108111/united-states-v-amore/"
-    },
-    {
-      "id": "cl-108110",
-      "court": "ca1",
-      "docket": "26-1676",
-      "title": "United States v. Bellows",
-      "date": "2026-12-10",
-      "duration_sec": 1947,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/10/united_states_v._bellows_cl_6.mp3",
-      "page": "https://www.courtlistener.com/audio/108110/united-states-v-bellows/"
-    },
-    {
-      "id": "cl-108109",
-      "court": "ca1",
-      "docket": "26-1657",
-      "title": "United States v. Galvin",
-      "date": "2026-12-10",
-      "duration_sec": 2745,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/10/united_states_v._galvin_cl_7.mp3",
-      "page": "https://www.courtlistener.com/audio/108109/united-states-v-galvin/"
-    },
-    {
-      "id": "cl-108108",
-      "court": "ca1",
-      "docket": "26-1425",
-      "title": "United States v. Prosperes-Sosa",
-      "date": "2026-12-10",
-      "duration_sec": 1466,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/10/united_states_v._prosperes-sosa_cl_10.mp3",
-      "page": "https://www.courtlistener.com/audio/108108/united-states-v-prosperes-sosa/"
-    },
-    {
-      "id": "cl-108107",
-      "court": "ca1",
-      "docket": "26-1783",
-      "title": "United States v. Scanlan",
-      "date": "2026-12-10",
-      "duration_sec": 1681,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/10/united_states_v._scanlan_cl_7.mp3",
-      "page": "https://www.courtlistener.com/audio/108107/united-states-v-scanlan/"
-    },
-    {
-      "id": "cl-108096",
-      "court": "ca2",
-      "docket": "25-1151",
-      "title": "Harris v. City National Bank",
-      "date": "2026-12-10",
-      "duration_sec": 423,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/10/harris_v._city_national_bank_cl_5.mp3",
-      "page": "https://www.courtlistener.com/audio/108096/harris-v-city-national-bank/"
-    },
-    {
-      "id": "cl-108116",
-      "court": "ca2",
-      "docket": "25-3120",
-      "title": "In Re Adobe Inc. Securities Litigation",
-      "date": "2026-12-10",
-      "duration_sec": 2034,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/10/in_re_adobe_inc._securities_litigation_cl.mp3",
-      "page": "https://www.courtlistener.com/audio/108116/in-re-adobe-inc-securities-litigation/"
-    },
-    {
-      "id": "cl-108095",
-      "court": "ca2",
-      "docket": "25-3131",
-      "title": "Jones v. Turning Stone Enterprises, LLC",
-      "date": "2026-12-10",
-      "duration_sec": 3904,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/10/jones_v._turning_stone_enterprises_llc_cl_5.mp3",
-      "page": "https://www.courtlistener.com/audio/108095/jones-v-turning-stone-enterprises-llc/"
-    },
-    {
-      "id": "cl-108094",
-      "court": "ca2",
-      "docket": "26-862",
-      "title": "Noel v. Pepsico Inc.",
-      "date": "2026-12-10",
-      "duration_sec": 1679,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/10/noel_v._pepsico_inc._cl_7.mp3",
-      "page": "https://www.courtlistener.com/audio/108094/noel-v-pepsico-inc/"
-    },
-    {
-      "id": "cl-108115",
-      "court": "ca2",
-      "docket": "26-949",
-      "title": "Roper v. American Federation of State, County and Municipal Employees",
-      "date": "2026-12-10",
-      "duration_sec": 1567,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/10/roper_v._american_federation_of_state_county_and_municipal_employees_cl_1.mp3",
-      "page": "https://www.courtlistener.com/audio/108115/roper-v-american-federation-of-state-county-and-municipal-employees/"
-    },
-    {
-      "id": "cl-108093",
-      "court": "ca2",
-      "docket": "24-3302",
-      "title": "Thompson v. Quiros",
-      "date": "2026-12-10",
-      "duration_sec": 2030,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/10/thompson_v._quiros_cl_7.mp3",
-      "page": "https://www.courtlistener.com/audio/108093/thompson-v-quiros/"
-    },
-    {
-      "id": "cl-108092",
-      "court": "ca2",
-      "docket": "25-2949",
-      "title": "United States v. Bell",
-      "date": "2026-12-10",
-      "duration_sec": 4087,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/10/united_states_v._bell_cl_5.mp3",
-      "page": "https://www.courtlistener.com/audio/108092/united-states-v-bell/"
-    },
-    {
-      "id": "cl-108114",
-      "court": "ca2",
-      "docket": "25-1917",
-      "title": "United States v. Pettway, Jr.",
-      "date": "2026-12-10",
-      "duration_sec": 1241,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/10/united_states_v._pettway_jr._cl.mp3",
-      "page": "https://www.courtlistener.com/audio/108114/united-states-v-pettway-jr/"
-    },
-    {
-      "id": "cl-108113",
-      "court": "ca2",
-      "docket": "26-102",
-      "title": "Zafrani v. Aviles-Ramos",
-      "date": "2026-12-10",
-      "duration_sec": 1937,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/10/zafrani_v._aviles-ramos_cl_1.mp3",
-      "page": "https://www.courtlistener.com/audio/108113/zafrani-v-aviles-ramos/"
-    },
-    {
-      "id": "cl-108118",
-      "court": "ca3",
-      "docket": "24-3310, 24-3363",
-      "title": "United States v. Williams James",
-      "date": "2026-12-10",
-      "duration_sec": 2770,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/10/united_states_v._williams_james_cl_3.mp3",
-      "page": "https://www.courtlistener.com/audio/108118/united-states-v-williams-james/"
-    },
-    {
       "id": "cl-108143",
       "court": "ca4",
       "docket": "25-2337",
@@ -832,376 +1202,6 @@
       "duration_sec": 2805,
       "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/10/united_states_v._ronzel_dixie_cl.mp3",
       "page": "https://www.courtlistener.com/audio/108127/united-states-v-ronzel-dixie/"
-    },
-    {
-      "id": "cl-108101",
-      "court": "ca7",
-      "docket": "24-3002",
-      "title": "Anthony Liddle v. United States",
-      "date": "2026-12-10",
-      "duration_sec": 1623,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/10/anthony_liddle_v._united_states_cl.mp3",
-      "page": "https://www.courtlistener.com/audio/108101/anthony-liddle-v-united-states/"
-    },
-    {
-      "id": "cl-108100",
-      "court": "ca7",
-      "docket": "25-2574",
-      "title": "Jason Olrich v. Jordan Lewis",
-      "date": "2026-12-10",
-      "duration_sec": 656,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/10/jason_olrich_v._jordan_lewis_cl_1.mp3",
-      "page": "https://www.courtlistener.com/audio/108100/jason-olrich-v-jordan-lewis/"
-    },
-    {
-      "id": "cl-108099",
-      "court": "ca7",
-      "docket": "26-1722",
-      "title": "Joseph Oka v. UAL",
-      "date": "2026-12-10",
-      "duration_sec": 2039,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/10/joseph_oka_v._ual_cl_10.mp3",
-      "page": "https://www.courtlistener.com/audio/108099/joseph-oka-v-ual/"
-    },
-    {
-      "id": "cl-108098",
-      "court": "ca7",
-      "docket": "26-1439",
-      "title": "United States v. Kenkade Dupree",
-      "date": "2026-12-10",
-      "duration_sec": 1179,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/10/united_states_v._kenkade_dupree_cl_1.mp3",
-      "page": "https://www.courtlistener.com/audio/108098/united-states-v-kenkade-dupree/"
-    },
-    {
-      "id": "cl-108097",
-      "court": "ca7",
-      "docket": "26-2217",
-      "title": "United States v. Wisconsin Elections Commission",
-      "date": "2026-12-10",
-      "duration_sec": 3541,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/10/united_states_v._wisconsin_elections_commission_cl_1.mp3",
-      "page": "https://www.courtlistener.com/audio/108097/united-states-v-wisconsin-elections-commission/"
-    },
-    {
-      "id": "cl-108119",
-      "court": "ca7",
-      "docket": "26-1210",
-      "title": "Village of Hobart, Wisconsin v. DOI",
-      "date": "2026-12-10",
-      "duration_sec": 2482,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/10/village_of_hobart_wisconsin_v._doi_cl_3.mp3",
-      "page": "https://www.courtlistener.com/audio/108119/village-of-hobart-wisconsin-v-doi/"
-    },
-    {
-      "id": "cl-108124",
-      "court": "ca9",
-      "docket": "21-70761",
-      "title": "Arturo Real Palma v. Todd Blanche",
-      "date": "2026-12-10",
-      "duration_sec": 1746,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/10/arturo_real_palma_v._todd_blanche_cl_1.mp3",
-      "page": "https://www.courtlistener.com/audio/108124/arturo-real-palma-v-todd-blanche/"
-    },
-    {
-      "id": "cl-108106",
-      "court": "ca9",
-      "docket": "25-2056",
-      "title": "Dalton v. County of San Diego",
-      "date": "2026-12-10",
-      "duration_sec": 1924,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/10/dalton_v._county_of_san_diego_cl_3.mp3",
-      "page": "https://www.courtlistener.com/audio/108106/dalton-et-al-v-county-of-san-diego-et-al/"
-    },
-    {
-      "id": "cl-108105",
-      "court": "ca9",
-      "docket": "25-2904",
-      "title": "Investors v. CMB Export, LLC",
-      "date": "2026-12-10",
-      "duration_sec": 2749,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/10/investors_v._cmb_export_llc_cl_4.mp3",
-      "page": "https://www.courtlistener.com/audio/108105/investors-plaintiffs-appellants-v-cmb-export-llc/"
-    },
-    {
-      "id": "cl-108122",
-      "court": "ca9",
-      "docket": "25-6152",
-      "title": "Jimenez Rodriguez v. Blanche",
-      "date": "2026-12-10",
-      "duration_sec": 1203,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/10/jimenez_rodriguez_v._blanche_cl_1.mp3",
-      "page": "https://www.courtlistener.com/audio/108122/jimenez-rodriguez-v-blanche/"
-    },
-    {
-      "id": "cl-108121",
-      "court": "ca9",
-      "docket": "26-3482",
-      "title": "Pentec Health, Inc. v. DaVita, Inc.",
-      "date": "2026-12-10",
-      "duration_sec": 1754,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/10/pentec_health_inc._v._davita_inc._cl_2.mp3",
-      "page": "https://www.courtlistener.com/audio/108121/pentec-health-inc-v-davita-inc/"
-    },
-    {
-      "id": "cl-108103",
-      "court": "ca9",
-      "docket": "25-4520",
-      "title": "Scottsdale Insurance Company v. Hamerslag",
-      "date": "2026-12-10",
-      "duration_sec": 1972,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/10/scottsdale_insurance_company_v._hamerslag_cl_4.mp3",
-      "page": "https://www.courtlistener.com/audio/108103/scottsdale-insurance-company-v-hamerslag-et-al/"
-    },
-    {
-      "id": "cl-108120",
-      "court": "ca9",
-      "docket": "26-688",
-      "title": "Shafaq v. Blanche",
-      "date": "2026-12-10",
-      "duration_sec": 3368,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/10/shafaq_v._blanche_cl_3.mp3",
-      "page": "https://www.courtlistener.com/audio/108120/shafaq-v-blanche/"
-    },
-    {
-      "id": "cl-108102",
-      "court": "ca9",
-      "docket": "25-4332",
-      "title": "United States v. Thomas, Jr.",
-      "date": "2026-12-10",
-      "duration_sec": 1576,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/10/united_states_v._thomas_jr._cl_1.mp3",
-      "page": "https://www.courtlistener.com/audio/108102/united-states-of-america-v-thomas-jr/"
-    },
-    {
-      "id": "cl-108104",
-      "court": "ca9",
-      "docket": "25-3160",
-      "title": "Winegar v. Commissioner of Internal Revenue",
-      "date": "2026-12-10",
-      "duration_sec": 1383,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/10/winegar_v._commissioner_of_internal_revenue_cl_4.mp3",
-      "page": "https://www.courtlistener.com/audio/108104/winegar-et-al-v-commissioner-of-internal-revenue/"
-    },
-    {
-      "id": "cl-108123",
-      "court": "ca9",
-      "docket": "25-3929",
-      "title": "World Ass'n of Icehockey Players Unions N. Am. Div. v. Nat'l Hockey League",
-      "date": "2026-12-10",
-      "duration_sec": 1996,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/10/world_assn_of_icehockey_players_unions_n._am._div._v._natl_hockey_cl.mp3",
-      "page": "https://www.courtlistener.com/audio/108123/world-assn-of-icehockey-players-unions-n-am-div-et-al-v-natl-hockey/"
-    },
-    {
-      "id": "cl-108087",
-      "court": "cadc",
-      "docket": "25-1262",
-      "title": "Advanced Power Alliance v. FERC",
-      "date": "2026-12-10",
-      "duration_sec": 2799,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/10/advanced_power_alliance_v._ferc_cl_3.mp3",
-      "page": "https://www.courtlistener.com/audio/108087/advanced-power-alliance-v-ferc/"
-    },
-    {
-      "id": "cl-108086",
-      "court": "cadc",
-      "docket": "25-5455",
-      "title": "Cape Cod Charter Boat Association v. Douglas Burgum",
-      "date": "2026-12-10",
-      "duration_sec": 2274,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/10/cape_cod_charter_boat_association_v._douglas_burgum_cl_4.mp3",
-      "page": "https://www.courtlistener.com/audio/108086/cape-cod-charter-boat-association-v-douglas-burgum/"
-    },
-    {
-      "id": "cl-108085",
-      "court": "cadc",
-      "docket": "26-7045",
-      "title": "Charmain Taylor v. Tarique Roberts",
-      "date": "2026-12-10",
-      "duration_sec": 1359,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/10/charmain_taylor_v._tarique_roberts_cl_4.mp3",
-      "page": "https://www.courtlistener.com/audio/108085/charmain-taylor-v-tarique-roberts/"
-    },
-    {
-      "id": "cl-108088",
-      "court": "cafc",
-      "docket": "26-1575",
-      "title": "Jackler v. MSPB",
-      "date": "2026-12-10",
-      "duration_sec": 3954,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/10/jackler_v._mspb_cl_6.mp3",
-      "page": "https://www.courtlistener.com/audio/108088/jackler-v-mspb/"
-    },
-    {
-      "id": "cl-108084",
-      "court": "ca4",
-      "docket": "26-1210",
-      "title": "Bryan Johns v. William Morris, III",
-      "date": "2026-12-09",
-      "duration_sec": 2527,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/09/bryan_johns_v._william_morris_iii_cl.mp3",
-      "page": "https://www.courtlistener.com/audio/108084/bryan-johns-v-william-morris-iii/"
-    },
-    {
-      "id": "cl-108083",
-      "court": "ca4",
-      "docket": "26-6073",
-      "title": "Daniel Crowder v. Bethany Herman",
-      "date": "2026-12-09",
-      "duration_sec": 2544,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/09/daniel_crowder_v._bethany_herman_cl.mp3",
-      "page": "https://www.courtlistener.com/audio/108083/daniel-crowder-v-bethany-herman/"
-    },
-    {
-      "id": "cl-108082",
-      "court": "ca4",
-      "docket": "25-2497",
-      "title": "E.K. v. Department of Defense Education Activity",
-      "date": "2026-12-09",
-      "duration_sec": 3457,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/09/e.k._v._department_of_defense_education_activity_cl.mp3",
-      "page": "https://www.courtlistener.com/audio/108082/ek-v-department-of-defense-education-activity/"
-    },
-    {
-      "id": "cl-108081",
-      "court": "ca4",
-      "docket": "26-1242",
-      "title": "Factor2 Multimedia Systems, LLC v. United States",
-      "date": "2026-12-09",
-      "duration_sec": 1562,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/09/factor2_multimedia_systems_llc_v._united_states_cl.mp3",
-      "page": "https://www.courtlistener.com/audio/108081/factor2-multimedia-systems-llc-v-united-states/"
-    },
-    {
-      "id": "cl-108080",
-      "court": "ca4",
-      "docket": "25-2383",
-      "title": "First Recovery, LLC v. Keith Sanders",
-      "date": "2026-12-09",
-      "duration_sec": 2427,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/09/first_recovery_llc_v._keith_sanders_cl.mp3",
-      "page": "https://www.courtlistener.com/audio/108080/first-recovery-llc-v-keith-sanders/"
-    },
-    {
-      "id": "cl-108079",
-      "court": "ca4",
-      "docket": "25-2197",
-      "title": "Green Valley Investors, LLC v. Commissioner of Internal Revenue",
-      "date": "2026-12-09",
-      "duration_sec": 2243,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/09/green_valley_investors_llc_v._commissioner_of_internal_revenue_cl.mp3",
-      "page": "https://www.courtlistener.com/audio/108079/green-valley-investors-llc-v-commissioner-of-internal-revenue/"
-    },
-    {
-      "id": "cl-108078",
-      "court": "ca4",
-      "docket": "26-1363",
-      "title": "Jackson Stone South, LLC v. Commissioner of IRS",
-      "date": "2026-12-09",
-      "duration_sec": 1880,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/09/jackson_stone_south_llc_v._commissioner_of_irs_cl.mp3",
-      "page": "https://www.courtlistener.com/audio/108078/jackson-stone-south-llc-v-commissioner-of-irs/"
-    },
-    {
-      "id": "cl-108077",
-      "court": "ca4",
-      "docket": "26-1258",
-      "title": "Laura Garner v. Northrop Grumman Corporation",
-      "date": "2026-12-09",
-      "duration_sec": 2474,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/09/laura_garner_v._northrop_grumman_corporation_cl.mp3",
-      "page": "https://www.courtlistener.com/audio/108077/laura-garner-v-northrop-grumman-corporation/"
-    },
-    {
-      "id": "cl-108076",
-      "court": "ca4",
-      "docket": "26-1442",
-      "title": "Lucinda LC v. Jay Som",
-      "date": "2026-12-09",
-      "duration_sec": 3060,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/09/lucinda_lc_v._jay_som_cl.mp3",
-      "page": "https://www.courtlistener.com/audio/108076/lucinda-lc-v-jay-som/"
-    },
-    {
-      "id": "cl-108075",
-      "court": "ca4",
-      "docket": "26-1127",
-      "title": "Melissa Jacob v. RTX Corporation",
-      "date": "2026-12-09",
-      "duration_sec": 2444,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/09/melissa_jacob_v._rtx_corporation_cl.mp3",
-      "page": "https://www.courtlistener.com/audio/108075/melissa-jacob-v-rtx-corporation/"
-    },
-    {
-      "id": "cl-108074",
-      "court": "ca4",
-      "docket": "25-2352",
-      "title": "National Fair Housing Alliance v. Bank of America National Association",
-      "date": "2026-12-09",
-      "duration_sec": 2671,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/09/national_fair_housing_alliance_v._bank_of_america_national_association_cl.mp3",
-      "page": "https://www.courtlistener.com/audio/108074/national-fair-housing-alliance-v-bank-of-america-national-association/"
-    },
-    {
-      "id": "cl-108073",
-      "court": "ca4",
-      "docket": "26-1484",
-      "title": "Stella Croffe v. Steve Ford",
-      "date": "2026-12-09",
-      "duration_sec": 1522,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/09/stella_croffe_v._steve_ford_cl.mp3",
-      "page": "https://www.courtlistener.com/audio/108073/stella-croffe-v-steve-ford/"
-    },
-    {
-      "id": "cl-108072",
-      "court": "ca4",
-      "docket": "25-4365",
-      "title": "United States v. Austin Hale",
-      "date": "2026-12-09",
-      "duration_sec": 2812,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/09/united_states_v._austin_hale_cl.mp3",
-      "page": "https://www.courtlistener.com/audio/108072/united-states-v-austin-hale/"
-    },
-    {
-      "id": "cl-108071",
-      "court": "ca4",
-      "docket": "26-1071",
-      "title": "United States v. NTGH 2A Auto Trade, Inc.",
-      "date": "2026-12-09",
-      "duration_sec": 3070,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/09/united_states_v._ntgh_2a_auto_trade_inc._cl.mp3",
-      "page": "https://www.courtlistener.com/audio/108071/united-states-v-ntgh-2a-auto-trade-inc/"
-    },
-    {
-      "id": "cl-108070",
-      "court": "ca4",
-      "docket": "22-4489",
-      "title": "United States v. Okello Chatrie",
-      "date": "2026-12-09",
-      "duration_sec": 4407,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/09/united_states_v._okello_chatrie_cl.mp3",
-      "page": "https://www.courtlistener.com/audio/108070/united-states-v-okello-chatrie/"
-    },
-    {
-      "id": "cl-108069",
-      "court": "ca4",
-      "docket": "21-4680",
-      "title": "United States v. Princeton Patterson",
-      "date": "2026-12-09",
-      "duration_sec": 1276,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/09/united_states_v._princeton_patterson_cl.mp3",
-      "page": "https://www.courtlistener.com/audio/108069/united-states-v-princeton-patterson/"
-    },
-    {
-      "id": "cl-108117",
-      "court": "ca9",
-      "docket": "25-2758",
-      "title": "Jewish Legal News, Inc. v. United States Department of Education",
-      "date": "2026-12-09",
-      "duration_sec": 2258,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/09/jewish_legal_news_inc._v._united_states_department_of_education_cl_1.mp3",
-      "page": "https://www.courtlistener.com/audio/108117/jewish-legal-news-inc-v-united-states-department-of-education/"
     }
   ]
 }

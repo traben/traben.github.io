@@ -3694,15 +3694,15 @@
         "cases": [
          {
           "argument_time": "30 min",
-          "case_num": "21-99004",
-          "case_title": "Dellano Cleveland v. Ron Broomfield",
+          "case_num": "21-99002",
+          "case_title": "Chauncey Veasley v. Ron Broomfield",
           "case_type": "DP HC",
           "originating_district": "C. CA"
          },
          {
           "argument_time": "30 min",
-          "case_num": "21-99002",
-          "case_title": "Chauncey Veasley v. Ron Broomfield",
+          "case_num": "21-99004",
+          "case_title": "Dellano Cleveland v. Ron Broomfield",
           "case_type": "DP HC",
           "originating_district": "C. CA"
          }
@@ -3714,6 +3714,41 @@
     ],
     "hl_code": "SF",
     "location_display_name": "San Francisco"
+   }
+  ]
+ },
+ {
+  "date": "2027-01-27",
+  "locations": [
+   {
+    "courtrooms": [
+     {
+      "courtroom": "Special Proceedings Courtroom 15B",
+      "times": [
+       {
+        "cases": [
+         {
+          "argument_time": "20 min",
+          "case_num": "26-209",
+          "case_title": "Vasquez Perdomo, et al. v. Noem, et al.",
+          "case_type": "Habeas",
+          "originating_district": "C. CA"
+         },
+         {
+          "argument_time": "20 min",
+          "case_num": "26-7277",
+          "case_title": "Vasquez Perdomo, et al. v. Scott, et al.",
+          "case_type": "Civil",
+          "originating_district": "C. CA"
+         }
+        ],
+        "time": "2:00 pm"
+       }
+      ]
+     }
+    ],
+    "hl_code": "SDKP",
+    "location_display_name": "San Diego"
    }
   ]
  },
@@ -4960,6 +4995,78 @@
     ],
     "hl_code": "PAS",
     "location_display_name": "Pasadena"
+   },
+   {
+    "courtrooms": [
+     {
+      "courtroom": "Courtroom 1, 3rd Floor Rm 338",
+      "times": [
+       {
+        "cases": [
+         {
+          "argument_time": "10 min",
+          "case_num": "25-1554",
+          "case_title": "Estrada-Marroquin v. Blanche",
+          "case_type": "Immigration",
+          "originating_district": "C. CA"
+         },
+         {
+          "argument_time": "10 min",
+          "case_num": "24-3612",
+          "case_title": "Estrada-Marroquin v. Blanche",
+          "case_type": "Immigration",
+          "originating_district": "C. CA"
+         },
+         {
+          "argument_time": "10 min",
+          "case_num": "26-3290",
+          "case_title": "Mendoza Ochoa, et al. v. Blanche",
+          "case_type": "Immigration",
+          "originating_district": "W. WA"
+         },
+         {
+          "argument_time": "10 min",
+          "case_num": "26-4708",
+          "case_title": "Cienega Arenas v. Blanche",
+          "case_type": "Immigration",
+          "originating_district": "N. CA"
+         },
+         {
+          "argument_time": "10 min",
+          "case_num": "26-3927",
+          "case_title": "Baltazar Jose v. Blanche",
+          "case_type": "Immigration",
+          "originating_district": "S. CA"
+         },
+         {
+          "argument_time": "10 min",
+          "case_num": "26-2496",
+          "case_title": "Flores Valencia v. Blanche",
+          "case_type": "Immigration",
+          "originating_district": "C. CA"
+         },
+         {
+          "argument_time": "10 min",
+          "case_num": "26-4408",
+          "case_title": "Enriquez-Munoz v. Blanche",
+          "case_type": "Immigration",
+          "originating_district": "C. CA"
+         },
+         {
+          "argument_time": "10 min",
+          "case_num": "26-79",
+          "case_title": "Singh v. Blanche",
+          "case_type": "Immigration",
+          "originating_district": "C. CA"
+         }
+        ],
+        "time": "2:00 pm"
+       }
+      ]
+     }
+    ],
+    "hl_code": "SF",
+    "location_display_name": "San Francisco"
    }
   ]
  },
@@ -4975,14 +5082,14 @@
         "cases": [
          {
           "argument_time": "10 min",
-          "case_num": "24-3550",
-          "case_title": "Martinez Chavelas, et al. v. Blanche",
+          "case_num": "21-70615",
+          "case_title": "Carlo Almodiel v. Todd Blanche",
           "case_type": "Immigration",
-          "originating_district": "N. CA"
+          "originating_district": "BIA"
          },
          {
           "argument_time": "20 min",
-          "case_num": "26-5132",
+          "case_num": "26-5121",
           "case_title": "Meta Platforms, Inc. v. Bonta",
           "case_type": "Civil",
           "originating_district": "N. CA"
@@ -4996,17 +5103,17 @@
          },
          {
           "argument_time": "20 min",
-          "case_num": "26-5121",
+          "case_num": "26-5132",
           "case_title": "Meta Platforms, Inc. v. Bonta",
           "case_type": "Civil",
           "originating_district": "N. CA"
          },
          {
-          "argument_time": "10 min",
-          "case_num": "21-70615",
-          "case_title": "Carlo Almodiel v. Todd Blanche",
-          "case_type": "Immigration",
-          "originating_district": "BIA"
+          "argument_time": "20 min",
+          "case_num": "26-5120",
+          "case_title": "Meta Platforms, Inc. v. Bonta",
+          "case_type": "Civil",
+          "originating_district": "N. CA"
          },
          {
           "argument_time": "10 min",
@@ -5016,10 +5123,10 @@
           "originating_district": "W. WA"
          },
          {
-          "argument_time": "20 min",
-          "case_num": "26-5120",
-          "case_title": "Meta Platforms, Inc. v. Bonta",
-          "case_type": "Civil",
+          "argument_time": "10 min",
+          "case_num": "24-3550",
+          "case_title": "Martinez Chavelas, et al. v. Blanche",
+          "case_type": "Immigration",
           "originating_district": "N. CA"
          }
         ],
@@ -5034,22 +5141,15 @@
         "cases": [
          {
           "argument_time": "15 min",
-          "case_num": "26-1661",
-          "case_title": "Jeruchim, et al. v. The J.M. Smucker Company",
-          "case_type": "Civil",
-          "originating_district": "N. CA"
-         },
-         {
-          "argument_time": "15 min",
-          "case_num": "26-501",
-          "case_title": "San Jose Water Company v. Union Pacific Railroad Company",
-          "case_type": "Civil",
-          "originating_district": "N. CA"
-         },
-         {
-          "argument_time": "15 min",
           "case_num": "26-1389",
           "case_title": "Jewish Legal News, Inc. v. Alameda Unified School District, et al.",
+          "case_type": "Civil",
+          "originating_district": "N. CA"
+         },
+         {
+          "argument_time": "15 min",
+          "case_num": "26-1661",
+          "case_title": "Jeruchim, et al. v. The J.M. Smucker Company",
           "case_type": "Civil",
           "originating_district": "N. CA"
          },
@@ -5066,6 +5166,13 @@
           "case_title": "Jose Ramirez Cruz v. Todd Blanche",
           "case_type": "Immigration",
           "originating_district": "BIA"
+         },
+         {
+          "argument_time": "15 min",
+          "case_num": "26-501",
+          "case_title": "San Jose Water Company v. Union Pacific Railroad Company",
+          "case_type": "Civil",
+          "originating_district": "N. CA"
          },
          {
           "argument_time": "15 min",
@@ -5375,6 +5482,130 @@
    {
     "courtrooms": [
      {
+      "courtroom": "Courtroom 1, 3rd Floor Rm 338",
+      "times": [
+       {
+        "cases": [
+         {
+          "argument_time": "15 min",
+          "case_num": "26-246",
+          "case_title": "Bogard, et al. v. Alphabet Inc., et al.",
+          "case_type": "Civil",
+          "originating_district": "N. CA"
+         },
+         {
+          "argument_time": "15 min",
+          "case_num": "25-3112",
+          "case_title": "Cody v. Young, et al.",
+          "case_type": "Civil",
+          "originating_district": "N. CA"
+         },
+         {
+          "argument_time": "15 min",
+          "case_num": "25-7975",
+          "case_title": "Y.S.G. v. Andrews, et al.",
+          "case_type": "Civil",
+          "originating_district": "E. CA"
+         },
+         {
+          "argument_time": "10 min",
+          "case_num": "26-3908",
+          "case_title": "Prekler v. Blanche, et al.",
+          "case_type": "Habeas",
+          "originating_district": "E. CA"
+         },
+         {
+          "argument_time": "20 min",
+          "case_num": "25-6718",
+          "case_title": "Calcaterra v. Garrabrants, et al.",
+          "case_type": "Civil",
+          "originating_district": "S. CA"
+         }
+        ],
+        "time": "9:00 am"
+       }
+      ]
+     },
+     {
+      "courtroom": "Courtroom 3, 3rd Floor Rm 307",
+      "times": [
+       {
+        "cases": [
+         {
+          "argument_time": "10 min",
+          "case_num": "25-3015",
+          "case_title": "Givovich, et al. v. United States Citizenship and Immigration Services, et al.",
+          "case_type": "Civil",
+          "originating_district": "N. CA"
+         },
+         {
+          "argument_time": "10 min",
+          "case_num": "24-3107",
+          "case_title": "Tikomaidraubuta, et al. v. Blanche",
+          "case_type": "Immigration",
+          "originating_district": "N. CA"
+         },
+         {
+          "argument_time": "10 min",
+          "case_num": "24-5753",
+          "case_title": "Ram, et al. v. Blanche",
+          "case_type": "Immigration",
+          "originating_district": "N. CA"
+         },
+         {
+          "argument_time": "10 min",
+          "case_num": "23-905",
+          "case_title": "Rivera-De Barrera, et al. v. Blanche",
+          "case_type": "Immigration",
+          "originating_district": "N. CA"
+         },
+         {
+          "argument_time": "10 min",
+          "case_num": "25-6079",
+          "case_title": "Ortiz-Arriola, et al. v. Blanche",
+          "case_type": "Immigration",
+          "originating_district": "N. CA"
+         },
+         {
+          "argument_time": "10 min",
+          "case_num": "15-71380",
+          "case_title": "Mohammad Daudi v. Todd Blanche",
+          "case_type": "Immigration",
+          "originating_district": "BIA"
+         },
+         {
+          "argument_time": "10 min",
+          "case_num": "25-7500",
+          "case_title": "Singh v. Blanche",
+          "case_type": "Immigration",
+          "originating_district": "N. CA"
+         },
+         {
+          "argument_time": "10 min",
+          "case_num": "24-5109",
+          "case_title": "R. S.-R., et al. v. Blanche",
+          "case_type": "Immigration",
+          "originating_district": "N. CA"
+         },
+         {
+          "argument_time": "10 min",
+          "case_num": "24-5369",
+          "case_title": "Tikomaidraubuta, et al. v. Blanche",
+          "case_type": "Immigration",
+          "originating_district": "N. CA"
+         }
+        ],
+        "time": "9:00 am"
+       }
+      ]
+     }
+    ],
+    "hl_code": "SF",
+    "location_display_name": "San Francisco"
+   },
+   {
+    "courtrooms": [
+     {
       "courtroom": "Courtroom 1",
       "times": [
        {
@@ -5527,130 +5758,6 @@
    {
     "courtrooms": [
      {
-      "courtroom": "Courtroom 1, 3rd Floor Rm 338",
-      "times": [
-       {
-        "cases": [
-         {
-          "argument_time": "15 min",
-          "case_num": "26-246",
-          "case_title": "Bogard, et al. v. Alphabet Inc., et al.",
-          "case_type": "Civil",
-          "originating_district": "N. CA"
-         },
-         {
-          "argument_time": "15 min",
-          "case_num": "25-7975",
-          "case_title": "Y.S.G. v. Andrews, et al.",
-          "case_type": "Civil",
-          "originating_district": "E. CA"
-         },
-         {
-          "argument_time": "20 min",
-          "case_num": "25-6718",
-          "case_title": "Calcaterra v. Garrabrants, et al.",
-          "case_type": "Civil",
-          "originating_district": "S. CA"
-         },
-         {
-          "argument_time": "15 min",
-          "case_num": "25-3112",
-          "case_title": "Cody v. Young, et al.",
-          "case_type": "Civil",
-          "originating_district": "N. CA"
-         },
-         {
-          "argument_time": "10 min",
-          "case_num": "26-3908",
-          "case_title": "Prekler v. Blanche, et al.",
-          "case_type": "Habeas",
-          "originating_district": "E. CA"
-         }
-        ],
-        "time": "9:00 am"
-       }
-      ]
-     },
-     {
-      "courtroom": "Courtroom 3, 3rd Floor Rm 307",
-      "times": [
-       {
-        "cases": [
-         {
-          "argument_time": "10 min",
-          "case_num": "24-5369",
-          "case_title": "Tikomaidraubuta, et al. v. Blanche",
-          "case_type": "Immigration",
-          "originating_district": "N. CA"
-         },
-         {
-          "argument_time": "10 min",
-          "case_num": "24-5109",
-          "case_title": "R. S.-R., et al. v. Blanche",
-          "case_type": "Immigration",
-          "originating_district": "N. CA"
-         },
-         {
-          "argument_time": "10 min",
-          "case_num": "24-3107",
-          "case_title": "Tikomaidraubuta, et al. v. Blanche",
-          "case_type": "Immigration",
-          "originating_district": "N. CA"
-         },
-         {
-          "argument_time": "10 min",
-          "case_num": "25-7500",
-          "case_title": "Singh v. Blanche",
-          "case_type": "Immigration",
-          "originating_district": "N. CA"
-         },
-         {
-          "argument_time": "10 min",
-          "case_num": "25-6079",
-          "case_title": "Ortiz-Arriola, et al. v. Blanche",
-          "case_type": "Immigration",
-          "originating_district": "N. CA"
-         },
-         {
-          "argument_time": "10 min",
-          "case_num": "23-905",
-          "case_title": "Rivera-De Barrera, et al. v. Blanche",
-          "case_type": "Immigration",
-          "originating_district": "N. CA"
-         },
-         {
-          "argument_time": "10 min",
-          "case_num": "15-71380",
-          "case_title": "Mohammad Daudi v. Todd Blanche",
-          "case_type": "Immigration",
-          "originating_district": "BIA"
-         },
-         {
-          "argument_time": "10 min",
-          "case_num": "24-5753",
-          "case_title": "Ram, et al. v. Blanche",
-          "case_type": "Immigration",
-          "originating_district": "N. CA"
-         },
-         {
-          "argument_time": "10 min",
-          "case_num": "25-3015",
-          "case_title": "Givovich, et al. v. United States Citizenship and Immigration Services, et al.",
-          "case_type": "Civil",
-          "originating_district": "N. CA"
-         }
-        ],
-        "time": "9:00 am"
-       }
-      ]
-     }
-    ],
-    "hl_code": "SF",
-    "location_display_name": "San Francisco"
-   },
-   {
-    "courtrooms": [
-     {
       "courtroom": "Courtroom 8",
       "times": [
        {
@@ -5784,6 +5891,13 @@
           "originating_district": "N. CA"
          },
          {
+          "argument_time": "20 min",
+          "case_num": "25-4960",
+          "case_title": "Bonhomme v. Open Text, Inc, et al.",
+          "case_type": "Civil",
+          "originating_district": "N. CA"
+         },
+         {
           "argument_time": "15 min",
           "case_num": "25-3807",
           "case_title": "Wasicek, et al. v. Sumo Logic, Inc., et al.",
@@ -5791,9 +5905,9 @@
           "originating_district": "N. CA"
          },
          {
-          "argument_time": "15 min",
-          "case_num": "25-3967",
-          "case_title": "Sinsukthaworn, et al. v. County of Napa, et al.",
+          "argument_time": "20 min",
+          "case_num": "25-7380",
+          "case_title": "WhatsApp, et al. v. NSO Group Technologies Limited, et al.",
           "case_type": "Civil",
           "originating_district": "N. CA"
          },
@@ -5805,16 +5919,9 @@
           "originating_district": "N. CA"
          },
          {
-          "argument_time": "20 min",
-          "case_num": "25-4960",
-          "case_title": "Bonhomme v. Open Text, Inc, et al.",
-          "case_type": "Civil",
-          "originating_district": "N. CA"
-         },
-         {
-          "argument_time": "20 min",
-          "case_num": "25-7380",
-          "case_title": "WhatsApp, et al. v. NSO Group Technologies Limited, et al.",
+          "argument_time": "15 min",
+          "case_num": "25-3967",
+          "case_title": "Sinsukthaworn, et al. v. County of Napa, et al.",
           "case_type": "Civil",
           "originating_district": "N. CA"
          }
@@ -5830,23 +5937,16 @@
         "cases": [
          {
           "argument_time": "15 min",
-          "case_num": "25-4945",
-          "case_title": "Wong, et al. v. Glaxosmithkline, PLC",
-          "case_type": "Civil",
-          "originating_district": "N. CA"
-         },
-         {
-          "argument_time": "15 min",
-          "case_num": "25-4978",
-          "case_title": "Bounthon, et al. v. The Procter and Gamble Company",
-          "case_type": "Civil",
-          "originating_district": "N. CA"
-         },
-         {
-          "argument_time": "15 min",
           "case_num": "25-4419",
           "case_title": "Corbett, et al. v. PharmaCare U.S., Inc.",
           "case_type": "Civil",
+          "originating_district": "S. CA"
+         },
+         {
+          "argument_time": "15 min",
+          "case_num": "25-6304",
+          "case_title": "Ghamelian v. Blanche",
+          "case_type": "Immigration",
           "originating_district": "S. CA"
          },
          {
@@ -5858,10 +5958,17 @@
          },
          {
           "argument_time": "15 min",
-          "case_num": "25-6304",
-          "case_title": "Ghamelian v. Blanche",
-          "case_type": "Immigration",
-          "originating_district": "S. CA"
+          "case_num": "25-4978",
+          "case_title": "Bounthon, et al. v. The Procter and Gamble Company",
+          "case_type": "Civil",
+          "originating_district": "N. CA"
+         },
+         {
+          "argument_time": "15 min",
+          "case_num": "25-4945",
+          "case_title": "Wong, et al. v. Glaxosmithkline, PLC",
+          "case_type": "Civil",
+          "originating_district": "N. CA"
          }
         ],
         "time": "9:00 am"
@@ -6106,6 +6213,184 @@
    {
     "courtrooms": [
      {
+      "courtroom": "Courtroom 3, 3rd Floor Rm 307",
+      "times": [
+       {
+        "cases": [
+         {
+          "argument_time": "15 min",
+          "case_num": "25-6101",
+          "case_title": "The VPS Companies, Inc. v. Arch Specialty Insurance Company, et al.",
+          "case_type": "Civil",
+          "originating_district": "N. CA"
+         },
+         {
+          "argument_time": "15 min",
+          "case_num": "25-4149",
+          "case_title": "Brinson v. Bondi",
+          "case_type": "Civil",
+          "originating_district": "N. CA"
+         },
+         {
+          "argument_time": "10 min",
+          "case_num": "25-5226",
+          "case_title": "Moliere v. Blanche",
+          "case_type": "Immigration",
+          "originating_district": "C. CA"
+         },
+         {
+          "argument_time": "15 min",
+          "case_num": "25-4088",
+          "case_title": "Johnson v. Petaluma Health Center, Inc., et al.",
+          "case_type": "Civil",
+          "originating_district": "N. CA"
+         },
+         {
+          "argument_time": "10 min",
+          "case_num": "20-73228",
+          "case_title": "Flor Quijada v. Todd Blanche",
+          "case_type": "Immigration",
+          "originating_district": "BIA"
+         },
+         {
+          "argument_time": "15 min",
+          "case_num": "25-5238",
+          "case_title": "The VPS Companies, Inc. v. Arch Specialty Insurance Company, et al.",
+          "case_type": "Civil",
+          "originating_district": "N. CA"
+         },
+         {
+          "argument_time": "15 min",
+          "case_num": "25-4090",
+          "case_title": "Johnson v. Petaluma Health Center, Inc., et al.",
+          "case_type": "Civil",
+          "originating_district": "N. CA"
+         },
+         {
+          "argument_time": "10 min",
+          "case_num": "25-7093",
+          "case_title": "Garcia Najera, et al. v. Blanche",
+          "case_type": "Immigration",
+          "originating_district": "N. CA"
+         }
+        ],
+        "time": "9:00 am"
+       }
+      ]
+     },
+     {
+      "courtroom": "Courtroom 1, 3rd Floor Rm 338",
+      "times": [
+       {
+        "cases": [
+         {
+          "argument_time": "20 min",
+          "case_num": "25-7341",
+          "case_title": "Berkeley Homeless Union, et al. v. City of Berkeley, et al.",
+          "case_type": "Civil",
+          "originating_district": "N. CA"
+         },
+         {
+          "argument_time": "20 min",
+          "case_num": "26-2823",
+          "case_title": "Berkeley Homeless Union, et al. v. City of Berkeley, et al.",
+          "case_type": "Civil",
+          "originating_district": "N. CA"
+         },
+         {
+          "argument_time": "20 min",
+          "case_num": "26-2755",
+          "case_title": "Berkeley Homeless Union, et al. v. City of Berkeley, et al.",
+          "case_type": "Civil",
+          "originating_district": "N. CA"
+         },
+         {
+          "argument_time": "20 min",
+          "case_num": "26-842",
+          "case_title": "Berkeley Homeless Union, et al. v. City of Berkeley, et al.",
+          "case_type": "Civil",
+          "originating_district": "N. CA"
+         },
+         {
+          "argument_time": "20 min",
+          "case_num": "26-6170",
+          "case_title": "Berkeley Homeless Union, et al. v. City of Berkeley, et al.",
+          "case_type": "Civil",
+          "originating_district": "N. CA"
+         },
+         {
+          "argument_time": "20 min",
+          "case_num": "26-2820",
+          "case_title": "Berkeley Homeless Union, et al. v. City of Berkeley, et al.",
+          "case_type": "Civil",
+          "originating_district": "N. CA"
+         },
+         {
+          "argument_time": "20 min",
+          "case_num": "26-6177",
+          "case_title": "Berkeley Homeless Union, et al. v. City of Berkeley, et al.",
+          "case_type": "Civil",
+          "originating_district": "N. CA"
+         }
+        ],
+        "time": "2:30 pm"
+       },
+       {
+        "cases": [
+         {
+          "argument_time": "10 min",
+          "case_num": "26-447",
+          "case_title": "Pineda-de Gonzalez, et al. v. Blanche",
+          "case_type": "Immigration",
+          "originating_district": "N. CA"
+         },
+         {
+          "argument_time": "10 min",
+          "case_num": "25-8068",
+          "case_title": "Martin Godinez, et al. v. Blanche",
+          "case_type": "Immigration",
+          "originating_district": "N. CA"
+         },
+         {
+          "argument_time": "15 min",
+          "case_num": "26-3008",
+          "case_title": "Benitez v. GMRI, Inc., et al.",
+          "case_type": "Civil",
+          "originating_district": "S. CA"
+         },
+         {
+          "argument_time": "15 min",
+          "case_num": "26-2626",
+          "case_title": "Black, et al. v. Altria Group, Inc., et al.",
+          "case_type": "Civil",
+          "originating_district": "N. CA"
+         },
+         {
+          "argument_time": "15 min",
+          "case_num": "24-483",
+          "case_title": "Rodriguez-Alvarado v. Blanche",
+          "case_type": "Immigration",
+          "originating_district": "C. CA"
+         },
+         {
+          "argument_time": "15 min",
+          "case_num": "25-7199",
+          "case_title": "Rios, Jr., et al. v. HRB Digital, LLC, et al.",
+          "case_type": "Civil",
+          "originating_district": "N. CA"
+         }
+        ],
+        "time": "9:30 am"
+       }
+      ]
+     }
+    ],
+    "hl_code": "SF",
+    "location_display_name": "San Francisco"
+   },
+   {
+    "courtrooms": [
+     {
       "courtroom": "7th Floor Courtroom 2",
       "times": [
        {
@@ -6335,190 +6620,129 @@
     ],
     "hl_code": "HODC",
     "location_display_name": "Honolulu"
-   },
-   {
-    "courtrooms": [
-     {
-      "courtroom": "Courtroom 1, 3rd Floor Rm 338",
-      "times": [
-       {
-        "cases": [
-         {
-          "argument_time": "20 min",
-          "case_num": "26-842",
-          "case_title": "Berkeley Homeless Union, et al. v. City of Berkeley, et al.",
-          "case_type": "Civil",
-          "originating_district": "N. CA"
-         },
-         {
-          "argument_time": "20 min",
-          "case_num": "26-2823",
-          "case_title": "Berkeley Homeless Union, et al. v. City of Berkeley, et al.",
-          "case_type": "Civil",
-          "originating_district": "N. CA"
-         },
-         {
-          "argument_time": "20 min",
-          "case_num": "26-2820",
-          "case_title": "Berkeley Homeless Union, et al. v. City of Berkeley, et al.",
-          "case_type": "Civil",
-          "originating_district": "N. CA"
-         },
-         {
-          "argument_time": "20 min",
-          "case_num": "26-2755",
-          "case_title": "Berkeley Homeless Union, et al. v. City of Berkeley, et al.",
-          "case_type": "Civil",
-          "originating_district": "N. CA"
-         },
-         {
-          "argument_time": "20 min",
-          "case_num": "25-7341",
-          "case_title": "Berkeley Homeless Union, et al. v. City of Berkeley, et al.",
-          "case_type": "Civil",
-          "originating_district": "N. CA"
-         },
-         {
-          "argument_time": "20 min",
-          "case_num": "26-6170",
-          "case_title": "Berkeley Homeless Union, et al. v. City of Berkeley, et al.",
-          "case_type": "Civil",
-          "originating_district": "N. CA"
-         },
-         {
-          "argument_time": "20 min",
-          "case_num": "26-6177",
-          "case_title": "Berkeley Homeless Union, et al. v. City of Berkeley, et al.",
-          "case_type": "Civil",
-          "originating_district": "N. CA"
-         }
-        ],
-        "time": "2:30 pm"
-       },
-       {
-        "cases": [
-         {
-          "argument_time": "15 min",
-          "case_num": "25-7199",
-          "case_title": "Rios, Jr., et al. v. HRB Digital, LLC, et al.",
-          "case_type": "Civil",
-          "originating_district": "N. CA"
-         },
-         {
-          "argument_time": "15 min",
-          "case_num": "24-483",
-          "case_title": "Rodriguez-Alvarado v. Blanche",
-          "case_type": "Immigration",
-          "originating_district": "C. CA"
-         },
-         {
-          "argument_time": "10 min",
-          "case_num": "26-447",
-          "case_title": "Pineda-de Gonzalez, et al. v. Blanche",
-          "case_type": "Immigration",
-          "originating_district": "N. CA"
-         },
-         {
-          "argument_time": "15 min",
-          "case_num": "26-2626",
-          "case_title": "Black, et al. v. Altria Group, Inc., et al.",
-          "case_type": "Civil",
-          "originating_district": "N. CA"
-         },
-         {
-          "argument_time": "15 min",
-          "case_num": "26-3008",
-          "case_title": "Benitez v. GMRI, Inc., et al.",
-          "case_type": "Civil",
-          "originating_district": "S. CA"
-         },
-         {
-          "argument_time": "10 min",
-          "case_num": "25-8068",
-          "case_title": "Martin Godinez, et al. v. Blanche",
-          "case_type": "Immigration",
-          "originating_district": "N. CA"
-         }
-        ],
-        "time": "9:30 am"
-       }
-      ]
-     },
-     {
-      "courtroom": "Courtroom 3, 3rd Floor Rm 307",
-      "times": [
-       {
-        "cases": [
-         {
-          "argument_time": "15 min",
-          "case_num": "25-4090",
-          "case_title": "Johnson v. Petaluma Health Center, Inc., et al.",
-          "case_type": "Civil",
-          "originating_district": "N. CA"
-         },
-         {
-          "argument_time": "10 min",
-          "case_num": "25-5226",
-          "case_title": "Moliere v. Blanche",
-          "case_type": "Immigration",
-          "originating_district": "C. CA"
-         },
-         {
-          "argument_time": "15 min",
-          "case_num": "25-4088",
-          "case_title": "Johnson v. Petaluma Health Center, Inc., et al.",
-          "case_type": "Civil",
-          "originating_district": "N. CA"
-         },
-         {
-          "argument_time": "15 min",
-          "case_num": "25-4149",
-          "case_title": "Brinson v. Bondi",
-          "case_type": "Civil",
-          "originating_district": "N. CA"
-         },
-         {
-          "argument_time": "10 min",
-          "case_num": "20-73228",
-          "case_title": "Flor Quijada v. Todd Blanche",
-          "case_type": "Immigration",
-          "originating_district": "BIA"
-         },
-         {
-          "argument_time": "10 min",
-          "case_num": "25-7093",
-          "case_title": "Garcia Najera, et al. v. Blanche",
-          "case_type": "Immigration",
-          "originating_district": "N. CA"
-         },
-         {
-          "argument_time": "15 min",
-          "case_num": "25-6101",
-          "case_title": "The VPS Companies, Inc. v. Arch Specialty Insurance Company, et al.",
-          "case_type": "Civil",
-          "originating_district": "N. CA"
-         },
-         {
-          "argument_time": "15 min",
-          "case_num": "25-5238",
-          "case_title": "The VPS Companies, Inc. v. Arch Specialty Insurance Company, et al.",
-          "case_type": "Civil",
-          "originating_district": "N. CA"
-         }
-        ],
-        "time": "9:00 am"
-       }
-      ]
-     }
-    ],
-    "hl_code": "SF",
-    "location_display_name": "San Francisco"
    }
   ]
  },
  {
   "date": "2027-02-12",
   "locations": [
+   {
+    "courtrooms": [
+     {
+      "courtroom": "Courtroom 3, 3rd Floor Rm 307",
+      "times": [
+       {
+        "cases": [
+         {
+          "argument_time": "10 min",
+          "case_num": "25-7680",
+          "case_title": "USA v. Anne",
+          "case_type": "Criminal",
+          "originating_district": "N. CA"
+         },
+         {
+          "argument_time": "10 min",
+          "case_num": "26-185",
+          "case_title": "Tapia, et al. v. Perea, et al.",
+          "case_type": "Civil",
+          "originating_district": "N. CA"
+         },
+         {
+          "argument_time": "10 min",
+          "case_num": "25-2730",
+          "case_title": "Perez-Juarez, et al. v. Blanche",
+          "case_type": "Immigration",
+          "originating_district": "AZ"
+         },
+         {
+          "argument_time": "15 min",
+          "case_num": "25-3718",
+          "case_title": "Avino, et al. v. Crocs, Inc.",
+          "case_type": "Civil",
+          "originating_district": "N. CA"
+         },
+         {
+          "argument_time": "15 min",
+          "case_num": "25-3679",
+          "case_title": "McCarty, et al. v. SMG Holdings I, LLC, et al.",
+          "case_type": "Civil",
+          "originating_district": "N. CA"
+         },
+         {
+          "argument_time": "15 min",
+          "case_num": "25-3736",
+          "case_title": "USA v. iRhythm Technologies, Inc.",
+          "case_type": "Civil",
+          "originating_district": "N. CA"
+         }
+        ],
+        "time": "10:00 am"
+       }
+      ]
+     },
+     {
+      "courtroom": "Courtroom 1, 3rd Floor Rm 338",
+      "times": [
+       {
+        "cases": [
+         {
+          "argument_time": "10 min",
+          "case_num": "24-4627",
+          "case_title": "Ascencio Ortiz, et al. v. Blanche",
+          "case_type": "Immigration",
+          "originating_district": "N. CA"
+         },
+         {
+          "argument_time": "10 min",
+          "case_num": "24-7163",
+          "case_title": "Ascencio Ortiz, et al. v. Blanche",
+          "case_type": "Immigration",
+          "originating_district": "N. CA"
+         },
+         {
+          "argument_time": "10 min",
+          "case_num": "25-3521",
+          "case_title": "Shah v. Constellation Brands, Inc.",
+          "case_type": "Civil",
+          "originating_district": "N. CA"
+         },
+         {
+          "argument_time": "10 min",
+          "case_num": "24-6653",
+          "case_title": "Attre v. Blanche",
+          "case_type": "Immigration",
+          "originating_district": "N. CA"
+         },
+         {
+          "argument_time": "15 min",
+          "case_num": "25-3203",
+          "case_title": "Torres, et al. v. Prudential Financial, Inc., et al.",
+          "case_type": "Civil",
+          "originating_district": "N. CA"
+         },
+         {
+          "argument_time": "10 min",
+          "case_num": "24-4913",
+          "case_title": "Valdovinos-Torres, et al. v. Blanche",
+          "case_type": "Immigration",
+          "originating_district": "W. WA"
+         },
+         {
+          "argument_time": "20 min",
+          "case_num": "25-5438",
+          "case_title": "Hernandez-Silva, et al. v. Instructure, Inc.",
+          "case_type": "Civil",
+          "originating_district": "C. CA"
+         }
+        ],
+        "time": "9:30 am"
+       }
+      ]
+     }
+    ],
+    "hl_code": "SF",
+    "location_display_name": "San Francisco"
+   },
    {
     "courtrooms": [
      {
@@ -6642,123 +6866,6 @@
     ],
     "hl_code": "PAS",
     "location_display_name": "Pasadena"
-   },
-   {
-    "courtrooms": [
-     {
-      "courtroom": "Courtroom 3, 3rd Floor Rm 307",
-      "times": [
-       {
-        "cases": [
-         {
-          "argument_time": "15 min",
-          "case_num": "25-3736",
-          "case_title": "USA v. iRhythm Technologies, Inc.",
-          "case_type": "Civil",
-          "originating_district": "N. CA"
-         },
-         {
-          "argument_time": "15 min",
-          "case_num": "25-3718",
-          "case_title": "Avino, et al. v. Crocs, Inc.",
-          "case_type": "Civil",
-          "originating_district": "N. CA"
-         },
-         {
-          "argument_time": "10 min",
-          "case_num": "26-185",
-          "case_title": "Tapia, et al. v. Perea, et al.",
-          "case_type": "Civil",
-          "originating_district": "N. CA"
-         },
-         {
-          "argument_time": "10 min",
-          "case_num": "25-7680",
-          "case_title": "USA v. Anne",
-          "case_type": "Criminal",
-          "originating_district": "N. CA"
-         },
-         {
-          "argument_time": "15 min",
-          "case_num": "25-3679",
-          "case_title": "McCarty, et al. v. SMG Holdings I, LLC, et al.",
-          "case_type": "Civil",
-          "originating_district": "N. CA"
-         },
-         {
-          "argument_time": "10 min",
-          "case_num": "25-2730",
-          "case_title": "Perez-Juarez, et al. v. Blanche",
-          "case_type": "Immigration",
-          "originating_district": "AZ"
-         }
-        ],
-        "time": "10:00 am"
-       }
-      ]
-     },
-     {
-      "courtroom": "Courtroom 1, 3rd Floor Rm 338",
-      "times": [
-       {
-        "cases": [
-         {
-          "argument_time": "10 min",
-          "case_num": "24-4913",
-          "case_title": "Valdovinos-Torres, et al. v. Blanche",
-          "case_type": "Immigration",
-          "originating_district": "W. WA"
-         },
-         {
-          "argument_time": "20 min",
-          "case_num": "25-5438",
-          "case_title": "Hernandez-Silva, et al. v. Instructure, Inc.",
-          "case_type": "Civil",
-          "originating_district": "C. CA"
-         },
-         {
-          "argument_time": "15 min",
-          "case_num": "25-3203",
-          "case_title": "Torres, et al. v. Prudential Financial, Inc., et al.",
-          "case_type": "Civil",
-          "originating_district": "N. CA"
-         },
-         {
-          "argument_time": "10 min",
-          "case_num": "24-6653",
-          "case_title": "Attre v. Blanche",
-          "case_type": "Immigration",
-          "originating_district": "N. CA"
-         },
-         {
-          "argument_time": "10 min",
-          "case_num": "24-4627",
-          "case_title": "Ascencio Ortiz, et al. v. Blanche",
-          "case_type": "Immigration",
-          "originating_district": "N. CA"
-         },
-         {
-          "argument_time": "10 min",
-          "case_num": "25-3521",
-          "case_title": "Shah v. Constellation Brands, Inc.",
-          "case_type": "Civil",
-          "originating_district": "N. CA"
-         },
-         {
-          "argument_time": "10 min",
-          "case_num": "24-7163",
-          "case_title": "Ascencio Ortiz, et al. v. Blanche",
-          "case_type": "Immigration",
-          "originating_district": "N. CA"
-         }
-        ],
-        "time": "9:30 am"
-       }
-      ]
-     }
-    ],
-    "hl_code": "SF",
-    "location_display_name": "San Francisco"
    },
    {
     "courtrooms": [

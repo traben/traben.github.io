@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T15:32:22+00:00",
+ "generated_at": "2026-12-16T06:02:04+00:00",
  "cases": [
   {
    "id": "dcd-26-cv-477",
@@ -44,6 +44,12 @@
     }
    ],
    "recent": [
+    {
+     "date": "2026-12-15",
+     "entry": 193,
+     "text": "RESPONSE re Order,, Order,,,,,,, filed by JESSICA BOWRON, DOUG BURGUM, DEPARTMENT OF INTERIOR, NATIONAL PARK SERVICE. (Robertson, Michael) (Entered: 12/15/2026)",
+     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289401/gov.uscourts.dcd.289401.193.0.pdf"
+    },
     {
      "date": "2026-12-14",
      "entry": 192,
@@ -97,12 +103,6 @@
      "entry": 185,
      "text": "MOTION for Leave to File (Conditionally) Supplement to Operative Complaint by DC PRESERVATION LEAGUE, ALEX DICKSON, DAVE ROBERTS. (Attachments: # 1 Exhibit A (Proposed Supplement to Operative Complaint))(Bardwell, Will) (Entered: 12/09/2026)",
      "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289401/gov.uscourts.dcd.289401.185.0.pdf"
-    },
-    {
-     "date": "2026-12-09",
-     "entry": 184,
-     "text": "SUPPLEMENTAL MEMORANDUM Combined Supplemental Brief and Conditional Motion for Leave to File a Supplemental Complaint re 72 MOTION for Leave to File by DC PRESERVATION LEAGUE, ALEX DICKSON, DAVE ROBERTS (Attachments: # 1 Exhibit A (Proposed Supplement to Operative Complaint))(Bardwell, Will) Modified event on 12/10/2026 (znmw). (Entered: 12/09/2026)",
-     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289401/gov.uscourts.dcd.289401.184.0.pdf"
     }
    ],
    "brief": {
@@ -263,7 +263,7 @@
     "through": "2026-10-30",
     "author": "Claude (AI)"
    },
-   "updated": "2026-12-15",
+   "updated": "2026-12-16",
    "stale": false
   },
   {
@@ -495,7 +495,7 @@
     "through": "2026-11-09",
     "author": "Claude (AI)"
    },
-   "updated": "2026-12-15",
+   "updated": "2026-12-16",
    "stale": false
   },
   {
@@ -520,13 +520,36 @@
    "status_note": null,
    "listen": null,
    "hearings": [],
-   "deadlines": [],
+   "deadlines": [
+    {
+     "date": "2026-12-17",
+     "what": "Upon consideration of Defendants' Notice 148 and the accompanying Declaration of Jennifer Madello [148-1], the parties shall meet and confer and, by December 17, 2026, file a joint…"
+    }
+   ],
    "recent": [
+    {
+     "date": "2026-12-15",
+     "entry": 149,
+     "text": "ORDER: Upon consideration of the parties' 147 Joint Status Report, and in light of the court's 137 and 138 Orders, Defendants' 31 Motion to Dismiss, the Lemmon Plaintiffs' 36 Motion for Summary Judgment, and Defendants' 44 Cross-Motion for Summary Judgment are DENIED without prejudice. The court adopts the parties' 147 proposed briefing schedule. See Order for further details. Signed by Judge Tanya S. Chutkan on 12/15/2026. (lcmh) (Entered: 12/15/2026)",
+     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289572/gov.uscourts.dcd.289572.149.0_1.pdf"
+    },
+    {
+     "date": "2026-12-15",
+     "entry": null,
+     "text": "MINUTE ORDER: Upon consideration of Defendants' Notice 148 and the accompanying Declaration of Jennifer Madello [148-1], the parties shall meet and confer and, by December 17, 2026, file a joint notice stating whether Plaintiffs object to the activities described in Defendants' Notice and the Madello Declaration. Signed by Judge Tanya S. Chutkan on 12/15/2026. (lcmh)",
+     "doc": null
+    },
     {
      "date": "2026-12-14",
      "entry": 148,
      "text": "NOTICE by JESSICA BOWRON, DOUG BURGUM, DEPARTMENT OF THE INTERIOR, EXECUTIVE OFFICE OF THE PRESIDENT OF THE UNITED STATES, VINCE HALEY, NATIONAL PARK SERVICE, DONALD J. TRUMP (Attachments: # 1 Affidavit of Jennifer Madello)(Sawyer, Michael) (Entered: 12/14/2026)",
      "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289572/gov.uscourts.dcd.289572.148.0.pdf"
+    },
+    {
+     "date": "2026-12-11",
+     "entry": 147,
+     "text": "Joint STATUS REPORT by SHAUN BYRNES, JON GUNDERSEN, MICHAEL LEMMON, CALDER LOTH. (Sansone, Nicolas) (Entered: 12/11/2026)",
+     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289572/gov.uscourts.dcd.289572.147.0.pdf"
     },
     {
      "date": "2026-12-10",
@@ -563,24 +586,6 @@
      "entry": null,
      "text": "DEPOSIT of Bond re 139 in the amount of $ 1.00, Receipt Number 213034. (zjm)",
      "doc": null
-    },
-    {
-     "date": "2026-12-07",
-     "entry": 145,
-     "text": "Transmission of the Notice of Appeal, Order Appealed (Memorandum Opinion), and Docket Sheet to US Court of Appeals. The Court of Appeals docketing fee was not paid because the appeal was filed by the government re 141 Notice of Appeal to DC Circuit Court,. (zjm) (Entered: 12/07/2026)",
-     "doc": null
-    },
-    {
-     "date": "2026-12-04",
-     "entry": 141,
-     "text": "NOTICE OF APPEAL TO DC CIRCUIT COURT as to 101 Order on Motion to Clarify,, Order on Motion to Modify, 140 Memorandum & Opinion, 139 Order on Motion for Preliminary Injunction,,,,,, Order on Motion to Stay, by EXECUTIVE OFFICE OF THE PRESIDENT OF THE UNITED STATES, DEPARTMENT OF THE INTERIOR, VINCE HALEY, DOUG BURGUM, JESSICA BOWRON, NATIONAL PARK SERVICE, DONALD J. TRUMP. Fee Status: No Fee Paid. (Sawyer, Michael) (Entered: 12/04/2026)",
-     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289572/gov.uscourts.dcd.289572.141.0.pdf"
-    },
-    {
-     "date": "2026-12-03",
-     "entry": 144,
-     "text": "REPLY to opposition to motion re 124 Motion for Joinder,,, Motion for Leave to File,, filed by CHRISTOPHER G. KENNEDY, COURTNEY KENNEDY, EDWARD M. KENNEDY, JR, HON. JOSEPH P. KENNEDY, III, KERRY KENNEDY, MAXWELL TAYLOR KENNEDY, RORY KENNEDY, HON. KATHLEEN KENNEDY TOWNSEND. (zjm) (Entered: 12/07/2026)",
-     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289572/gov.uscourts.dcd.289572.144.0.pdf"
     }
    ],
    "brief": {
@@ -725,7 +730,7 @@
     "through": "2026-11-09",
     "author": "Claude (AI)"
    },
-   "updated": "2026-12-15",
+   "updated": "2026-12-16",
    "stale": false
   },
   {
@@ -950,7 +955,7 @@
     "through": "2026-11-09",
     "author": "Claude (AI)"
    },
-   "updated": "2026-12-15",
+   "updated": "2026-12-16",
    "stale": false
   }
  ]
