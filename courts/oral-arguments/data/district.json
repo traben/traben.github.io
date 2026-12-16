@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T09:35:56+00:00",
+ "generated_at": "2026-12-16T21:11:43+00:00",
  "cases": [
   {
    "id": "dcd-26-cv-477",
@@ -45,6 +45,12 @@
    ],
    "recent": [
     {
+     "date": "2026-12-16",
+     "entry": 194,
+     "text": "MOTION to Stay re 189 Order on Motion for Preliminary Injunction, Order on Motion to Stay, 188 Memorandum & Opinion Pending Appeal by JESSICA BOWRON, DOUG BURGUM, DEPARTMENT OF INTERIOR, NATIONAL PARK SERVICE. (Robertson, Michael) (Entered: 12/16/2026)",
+     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289401/gov.uscourts.dcd.289401.194.0_2.pdf"
+    },
+    {
      "date": "2026-12-15",
      "entry": 193,
      "text": "RESPONSE re Order,, Order,,,,,,, filed by JESSICA BOWRON, DOUG BURGUM, DEPARTMENT OF INTERIOR, NATIONAL PARK SERVICE. (Robertson, Michael) (Entered: 12/15/2026)",
@@ -55,12 +61,6 @@
      "entry": 192,
      "text": "Transmission of the Notice of Appeal, Order Appealed (Memorandum Opinion), and Docket Sheet to US Court of Appeals. The Court of Appeals docketing fee was not paid because the appeal was filed by the government re 190 Notice of Interlocutory Appeal,. (znmw) (Entered: 12/14/2026)",
      "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289401/gov.uscourts.dcd.289401.192.0_2.pdf"
-    },
-    {
-     "date": "2026-12-14",
-     "entry": 191,
-     "text": "REPLY re 185 MOTION for Leave to File (Conditionally) Supplement to Operative Complaint filed by DC PRESERVATION LEAGUE, ALEX DICKSON, DAVE ROBERTS. (See Docket Entry 187 to view document). (znmw) (Entered: 12/14/2026)",
-     "doc": null
     },
     {
      "date": "2026-12-14",
@@ -83,8 +83,14 @@
     {
      "date": "2026-12-12",
      "entry": 188,
-     "text": "MEMORANDUM OPINION granting Plaintiffs'  176  Motion for Preliminary Injunction.  See document for details. Signed by Judge Ana C. Reyes on 12/12/2026. (lcacr3)",
+     "text": "MEMORANDUM OPINION granting Plaintiffs' 176 Motion for Preliminary Injunction. See document for details. Signed by Judge Ana C. Reyes on 12/12/2026. (lcacr3) (Entered: 12/12/2026)",
      "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289401/gov.uscourts.dcd.289401.188.0.pdf"
+    },
+    {
+     "date": "2026-12-11",
+     "entry": 191,
+     "text": "REPLY re 185 MOTION for Leave to File (Conditionally) Supplement to Operative Complaint filed by DC PRESERVATION LEAGUE, ALEX DICKSON, DAVE ROBERTS. (See Docket Entry 187 to view document). (znmw) (Entered: 12/14/2026)",
+     "doc": null
     },
     {
      "date": "2026-12-11",
@@ -97,12 +103,6 @@
      "entry": 186,
      "text": "RESPONSE TO ORDER OF THE COURT to the Court's December 9, 2026 Minute Order re 12/9/2026 Minute Order filed by JESSICA BOWRON, DOUG BURGUM, DEPARTMENT OF INTERIOR, NATIONAL PARK SERVICE. (Attachments: # 1 Exhibit Declaration of M. Fils)(Robertson, Michael) Modified event title on 12/14/2026 (znmw). (Entered: 12/11/2026)",
      "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289401/gov.uscourts.dcd.289401.186.0_1.pdf"
-    },
-    {
-     "date": "2026-12-09",
-     "entry": 185,
-     "text": "MOTION for Leave to File (Conditionally) Supplement to Operative Complaint by DC PRESERVATION LEAGUE, ALEX DICKSON, DAVE ROBERTS. (Attachments: # 1 Exhibit A (Proposed Supplement to Operative Complaint))(Bardwell, Will) (Entered: 12/09/2026)",
-     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289401/gov.uscourts.dcd.289401.185.0.pdf"
     }
    ],
    "brief": {
@@ -286,15 +286,6 @@
     "source_label": "Court's site"
    },
    "hearings": [
-    {
-     "date": "2026-11-16",
-     "type": "Status hearing",
-     "time": null,
-     "room": null,
-     "status": "held",
-     "public_line": false,
-     "noticed": "2026-11-16"
-    },
     {
      "date": "2026-12-02",
      "type": "Hearing",
