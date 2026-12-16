@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T09:34:34+00:00",
+ "generated_at": "2026-12-16T16:08:49+00:00",
  "courts": [
   "ca1",
   "ca4",
@@ -10986,6 +10986,138 @@
    "live_note": null
   },
   {
+   "id": "ca2-25-1313-2026-12-16",
+   "court": "ca2",
+   "docket": "25-1313",
+   "title": "Eletson Holdings Inc., Eletson Corporation v. Levona Holdings Ltd.",
+   "date": "2026-12-16",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": "Lynch, Chin, Nardini",
+   "no_argument": true,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2026&m=12&d=16&id=794597274",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-25-176-2026-12-16",
+   "court": "ca2",
+   "docket": "25-176",
+   "title": "In Re: Eletson Holdings Inc.",
+   "date": "2026-12-16",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "5 min per side"
+   ],
+   "panel": "Lynch, Chin, Nardini",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2026&m=12&d=16&id=794597274",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-25-2670-2026-12-16",
+   "court": "ca2",
+   "docket": "25-2670, 25-2672",
+   "title": "In Re: Eletson Holdings Inc.",
+   "date": "2026-12-16",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": "Lynch, Chin, Nardini",
+   "no_argument": true,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2026&m=12&d=16&id=794597274",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-25-445-2026-12-16",
+   "court": "ca2",
+   "docket": "25-445",
+   "title": "Eletson Holdings Inc., Eletson Corporation v. Reed Smith LLP",
+   "date": "2026-12-16",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": "Lynch, Chin, Nardini",
+   "no_argument": true,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2026&m=12&d=16&id=794597274",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-26-2085-2026-12-16",
+   "court": "ca2",
+   "docket": "26-2085, 26-2088",
+   "title": "Eletson Holdings Inc., et al }",
+   "date": "2026-12-16",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "4 min per side"
+   ],
+   "panel": "Lynch, Chin, Nardini",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2026&m=12&d=16&id=794597274",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-26-287-2026-12-16",
+   "court": "ca2",
+   "docket": "26-287",
+   "title": "Apargo Limited, Fentalon Limited, et al v. Levona Holdings Ltd.",
+   "date": "2026-12-16",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "6 min per side"
+   ],
+   "panel": "Lynch, Chin, Nardini",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2026&m=12&d=16&id=794597274",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
    "id": "ca2-25-1113-2026-12-16",
    "court": "ca2",
    "docket": "25-1113",
@@ -11000,7 +11132,7 @@
    "notes": [
     "30 min per side"
    ],
-   "panel": "",
+   "panel": "Lohier, Ch. J., Livingston, Sullivan, Park, Nardini, Menashi, Lee, Robinson, Pérez, Nathan, Merriam, Kahn, Schwartz",
    "no_argument": false,
    "links": {
     "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2026&m=12&d=16&id=789762311",
@@ -11392,6 +11524,117 @@
     "live": "https://video.ibm.com/channel/ggNZ2kD8k2x"
    },
    "live_note": null
+  },
+  {
+   "id": "ca2-24-2680-2026-12-17",
+   "court": "ca2",
+   "docket": "24-2680",
+   "title": "United States of America v. Tony Clanton",
+   "date": "2026-12-17",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": "Livingston, Chin, Merriam",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2026&m=12&d=17&id=794598916",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-25-1728-2026-12-17",
+   "court": "ca2",
+   "docket": "25-1728",
+   "title": "United States of America v. Dylan C. Irvin",
+   "date": "2026-12-17",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": "Livingston, Chin, Merriam",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2026&m=12&d=17&id=794598916",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-25-2428-2026-12-17",
+   "court": "ca2",
+   "docket": "25-2428, 25-2446",
+   "title": "Aldric Saulnier, Gerard Sillam v. Labaton Keller Sucharow LLP, et al",
+   "date": "2026-12-17",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": "Livingston, Chin, Merriam",
+   "no_argument": true,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2026&m=12&d=17&id=794598916",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-25-2465-2026-12-17",
+   "court": "ca2",
+   "docket": "25-2465",
+   "title": "Blue Castle (Cayman)Ltd. v. Dee Chang Yee, et al",
+   "date": "2026-12-17",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": "Livingston, Chin, Merriam",
+   "no_argument": true,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2026&m=12&d=17&id=794598916",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-25-2545-2026-12-17",
+   "court": "ca2",
+   "docket": "25-2545",
+   "title": "40 Days for Life, Oksana Hulinsky v. County of Westchester",
+   "date": "2026-12-17",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": "Livingston, Chin, Merriam",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2026&m=12&d=17&id=794598916",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
   },
   {
    "id": "ca3-26-1458-2026-12-17",
@@ -11836,8 +12079,10 @@
    "room": "USCA Courtroom 31",
    "origin": null,
    "issue": null,
-   "notes": null,
-   "panel": null,
+   "notes": [
+    "10 minutes per side"
+   ],
+   "panel": "Srinivasan, Millett, Rao",
    "no_argument": false,
    "links": {
     "calendar": "https://media.cadc.uscourts.gov/calendar/calendar.php?cal=FutureDates",
@@ -11857,8 +12102,10 @@
    "room": "USCA Courtroom 31",
    "origin": null,
    "issue": null,
-   "notes": null,
-   "panel": null,
+   "notes": [
+    "10 minutes per side"
+   ],
+   "panel": "Srinivasan, Millett, Rao",
    "no_argument": false,
    "links": {
     "calendar": "https://media.cadc.uscourts.gov/calendar/calendar.php?cal=FutureDates",
@@ -11878,9 +12125,11 @@
    "room": "USCA Courtroom 31",
    "origin": null,
    "issue": null,
-   "notes": null,
-   "panel": null,
-   "no_argument": false,
+   "notes": [
+    "To be decided w/o argument pursuant to Rule 34(j)"
+   ],
+   "panel": "Srinivasan, Millett, Rao",
+   "no_argument": true,
    "links": {
     "calendar": "https://media.cadc.uscourts.gov/calendar/calendar.php?cal=FutureDates",
     "live": "https://media.cadc.uscourts.gov/calendar/calendar.php?cal=TodaysSitting"
@@ -12046,6 +12295,117 @@
     "live": "https://video.ibm.com/channel/ggNZ2kD8k2x"
    },
    "live_note": null
+  },
+  {
+   "id": "ca2-25-1222-2026-12-18",
+   "court": "ca2",
+   "docket": "25-1222",
+   "title": "Sanjay Tripathy v. Sharon Frost, George J. Dash, et al",
+   "date": "2026-12-18",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "5 min per side"
+   ],
+   "panel": "Menashi, Nathan, Merriam",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2026&m=12&d=18&id=794599832",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-25-1849-2026-12-18",
+   "court": "ca2",
+   "docket": "25-1849",
+   "title": "Larry Chappell, ERA Chappell et al v. JPMorgan Chase & Co.",
+   "date": "2026-12-18",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "20 min per side"
+   ],
+   "panel": "Menashi, Nathan, Merriam",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2026&m=12&d=18&id=794599832",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-25-2642-2026-12-18",
+   "court": "ca2",
+   "docket": "25-2642",
+   "title": "Michael McGrath v. Marilyn Arroyo, Steven Russo, et al",
+   "date": "2026-12-18",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": "Menashi, Nathan, Merriam",
+   "no_argument": true,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2026&m=12&d=18&id=794599832",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-26-1269-2026-12-18",
+   "court": "ca2",
+   "docket": "26-1269",
+   "title": "United States of America v. Tywan St. Philippe",
+   "date": "2026-12-18",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": "Menashi, Nathan, Merriam",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2026&m=12&d=18&id=794599832",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-26-239-2026-12-18",
+   "court": "ca2",
+   "docket": "26-239",
+   "title": "In Re: Mackernzie R. Alexander",
+   "date": "2026-12-18",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": "Menashi, Nathan, Merriam",
+   "no_argument": true,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2026&m=12&d=18&id=794599832",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
   },
   {
    "id": "ca3-26-1571-2026-12-18",
@@ -12240,8 +12600,10 @@
    "room": "USCA Courtroom 31",
    "origin": null,
    "issue": null,
-   "notes": null,
-   "panel": null,
+   "notes": [
+    "10 minutes per side"
+   ],
+   "panel": "Srinivasan, Rao, Garcia",
    "no_argument": false,
    "links": {
     "calendar": "https://media.cadc.uscourts.gov/calendar/calendar.php?cal=FutureDates",
@@ -12261,8 +12623,10 @@
    "room": "USCA Courtroom 31",
    "origin": null,
    "issue": null,
-   "notes": null,
-   "panel": null,
+   "notes": [
+    "15 minutes per side"
+   ],
+   "panel": "Srinivasan, Rao, Garcia",
    "no_argument": false,
    "links": {
     "calendar": "https://media.cadc.uscourts.gov/calendar/calendar.php?cal=FutureDates",
@@ -12282,14 +12646,129 @@
    "room": "USCA Courtroom 31",
    "origin": null,
    "issue": null,
-   "notes": null,
-   "panel": null,
+   "notes": [
+    "10 minutes per side"
+   ],
+   "panel": "Srinivasan, Rao, Garcia",
    "no_argument": false,
    "links": {
     "calendar": "https://media.cadc.uscourts.gov/calendar/calendar.php?cal=FutureDates",
     "live": "https://media.cadc.uscourts.gov/calendar/calendar.php?cal=TodaysSitting"
    },
    "live_note": "Live audio from the court's Today's Sitting page (also on its YouTube channel)."
+  },
+  {
+   "id": "ca2-23-7203-2027-01-04",
+   "court": "ca2",
+   "docket": "23-7203",
+   "title": "Jerson Alejandro Villalba-Ramirez, et al v. Todd Blanche",
+   "date": "2027-01-04",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": "",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=4&id=793812138",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-25-1617-2027-01-04",
+   "court": "ca2",
+   "docket": "25-1617, 25-1774",
+   "title": "Marsh & McLennan Agency, LLC v. Elmer Rick Ferguson",
+   "date": "2027-01-04",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": "",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=4&id=793812138",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-25-1884-2027-01-04",
+   "court": "ca2",
+   "docket": "25-1884",
+   "title": "United States of America v. Thomas Joslin",
+   "date": "2027-01-04",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": "",
+   "no_argument": true,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=4&id=793812138",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-25-2001-2027-01-04",
+   "court": "ca2",
+   "docket": "25-2001",
+   "title": "James Anthony Adams v. Philip Whitehair",
+   "date": "2027-01-04",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": "",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=4&id=793812138",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-26-895-2027-01-04",
+   "court": "ca2",
+   "docket": "26-895",
+   "title": "Wamel Allah v. Western Funding Incorporated Bank",
+   "date": "2027-01-04",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "5 min per side"
+   ],
+   "panel": "",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=4&id=793812138",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
   },
   {
    "id": "cafc-24-1001-2027-01-04",
@@ -12650,6 +13129,96 @@
     "live": "https://www.cafc.uscourts.gov/home/oral-argument/listen-to-oral-arguments/"
    },
    "live_note": null
+  },
+  {
+   "id": "ca2-25-1941-2027-01-05",
+   "court": "ca2",
+   "docket": "25-1941, 25-2088, 26-872, 26-874",
+   "title": "United States of America v. Sung Kook (Bill) Hwang",
+   "date": "2027-01-05",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": "",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=5&id=793812318",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-25-2860-2027-01-05",
+   "court": "ca2",
+   "docket": "25-2860",
+   "title": "Ohad Shem-Tov v. Julie Campbell, Frank Revoir, et al",
+   "date": "2027-01-05",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "5 min per side"
+   ],
+   "panel": "",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=5&id=793812318",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-25-2879-2027-01-05",
+   "court": "ca2",
+   "docket": "25-2879",
+   "title": "Dalia Esperanza Diaz Morales v. Todd Blanche",
+   "date": "2027-01-05",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": "",
+   "no_argument": true,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=5&id=793812318",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-26-3182-2027-01-05",
+   "court": "ca2",
+   "docket": "26-3182",
+   "title": "Y.X. v. New York City Department et al",
+   "date": "2027-01-05",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": "",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=5&id=793812318",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
   },
   {
    "id": "ca5-25-10703-2027-01-05",
@@ -13048,6 +13617,119 @@
     "live": "https://www.cafc.uscourts.gov/home/oral-argument/listen-to-oral-arguments/"
    },
    "live_note": null
+  },
+  {
+   "id": "ca2-25-2686-2027-01-06",
+   "court": "ca2",
+   "docket": "25-2686",
+   "title": "Flor Marisela Cordova Curillo v. Todd Blanche",
+   "date": "2027-01-06",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": "",
+   "no_argument": true,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=6&id=793812518",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-25-2732-2027-01-06",
+   "court": "ca2",
+   "docket": "25-2732",
+   "title": "Haiyan Chen, Kenya Watson, et al v. Brooke L. Rollins, James C. Miller",
+   "date": "2027-01-06",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": "",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=6&id=793812518",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-25-2977-2027-01-06",
+   "court": "ca2",
+   "docket": "25-2977",
+   "title": "Commonwealth Land Title et al v. 2610 Cropsey Development Corp.",
+   "date": "2027-01-06",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": "",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=6&id=793812518",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-25-3247-2027-01-06",
+   "court": "ca2",
+   "docket": "25-3247",
+   "title": "Gail Houston v. Department of Education Union et al",
+   "date": "2027-01-06",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "5 min per side"
+   ],
+   "panel": "",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=6&id=793812518",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-26-116-2027-01-06",
+   "court": "ca2",
+   "docket": "26-116",
+   "title": "Waggity, LLC v. BarkBox, Inc., Bark, Inc.",
+   "date": "2027-01-06",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": "",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=6&id=793812518",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
   },
   {
    "id": "ca5-25-11258-2027-01-06",
@@ -13497,6 +14179,98 @@
    "live_note": null
   },
   {
+   "id": "ca2-25-1770-2027-01-07",
+   "court": "ca2",
+   "docket": "25-1770",
+   "title": "United States of America v. Joshuwa Diaz",
+   "date": "2027-01-07",
+   "time_local": "14:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": "",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=7&id=793813567",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-25-2413-2027-01-07",
+   "court": "ca2",
+   "docket": "25-2413",
+   "title": "David J. Nastri, Esq. v. Katie Dykes",
+   "date": "2027-01-07",
+   "time_local": "14:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": "",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=7&id=793813567",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-25-886-2027-01-07",
+   "court": "ca2",
+   "docket": "25-886",
+   "title": "May Chen v. Xiyan Zhang, Ameriway et al",
+   "date": "2027-01-07",
+   "time_local": "14:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": "",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=7&id=793813567",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-26-162-2027-01-07",
+   "court": "ca2",
+   "docket": "26-162",
+   "title": "Melanie Hammer, Esq. v. Town of Bedford et al",
+   "date": "2027-01-07",
+   "time_local": "14:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": "",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=7&id=793813567",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
    "id": "ca5-25-30195-2027-01-07",
    "court": "ca5",
    "docket": "25-30195",
@@ -13944,6 +14718,115 @@
    "live_note": null
   },
   {
+   "id": "ca2-25-258-2027-01-08",
+   "court": "ca2",
+   "docket": "25-258",
+   "title": "Joseph Imbriano v. Mark Murray, et al",
+   "date": "2027-01-08",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": "",
+   "no_argument": true,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=8&id=793814487",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-25-2868-2027-01-08",
+   "court": "ca2",
+   "docket": "25-2868",
+   "title": "Negrito Paul Noel v. P.D. Stedman, Steven G. James",
+   "date": "2027-01-08",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": "",
+   "no_argument": true,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=8&id=793814487",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-25-2990-2027-01-08",
+   "court": "ca2",
+   "docket": "25-2990, 25-2991",
+   "title": "China AI Capital Limited v. Felicello Law P.C., et al",
+   "date": "2027-01-08",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "12 min per side"
+   ],
+   "panel": "",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=8&id=793814487",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-25-3144-2027-01-08",
+   "court": "ca2",
+   "docket": "25-3144",
+   "title": "United States of America v. Brian Joseph Garrio",
+   "date": "2027-01-08",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": "",
+   "no_argument": true,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=8&id=793814487",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-26-1246-2027-01-08",
+   "court": "ca2",
+   "docket": "26-1246",
+   "title": "Willie Maddix v. City of New York",
+   "date": "2027-01-08",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": "",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=8&id=793814487",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
    "id": "ca5-25-11227-2027-01-08",
    "court": "ca5",
    "docket": "25-11227",
@@ -14291,6 +15174,230 @@
     "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
    },
    "live_note": null
+  },
+  {
+   "id": "ca2-25-1540-2027-01-11",
+   "court": "ca2",
+   "docket": "25-1540",
+   "title": "Maurice Oparaji v. Teacher’s Retirement System, et al",
+   "date": "2027-01-11",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": "",
+   "no_argument": true,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=11&id=796849159",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-25-1854-2027-01-11",
+   "court": "ca2",
+   "docket": "25-1854",
+   "title": "David Berger, et al v. Xinbao Wang, et al",
+   "date": "2027-01-11",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "6 min per side"
+   ],
+   "panel": "",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=11&id=796920719",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-25-2055-2027-01-11",
+   "court": "ca2",
+   "docket": "25-2055",
+   "title": "Basilia Ricciardo v. NYU Hospitals Center, et al",
+   "date": "2027-01-11",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": "",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=11&id=796849159",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-25-2190-2027-01-11",
+   "court": "ca2",
+   "docket": "25-2190",
+   "title": "United States of America v. Paul Geer",
+   "date": "2027-01-11",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": "",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=11&id=796920719",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-25-2220-2027-01-11",
+   "court": "ca2",
+   "docket": "25-2220",
+   "title": "Cruz Yesenia Diaz Gonzalez, et al v. Todd Blanche",
+   "date": "2027-01-11",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": "",
+   "no_argument": true,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=11&id=796849159",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-25-3041-2027-01-11",
+   "court": "ca2",
+   "docket": "25-3041",
+   "title": "United States of America v. Leo Bonilla",
+   "date": "2027-01-11",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": "",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=11&id=796849159",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-26-269-2027-01-11",
+   "court": "ca2",
+   "docket": "26-269",
+   "title": "Beijing CRS Metallurgical Machinery et al v. Orient Commercial Joint Stock Bank",
+   "date": "2027-01-11",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": "",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=11&id=796920719",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-26-387-2027-01-11",
+   "court": "ca2",
+   "docket": "26-387",
+   "title": "United States of America v. State of New York, et al",
+   "date": "2027-01-11",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "12 min per side"
+   ],
+   "panel": "",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=11&id=796920719",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-26-449-2027-01-11",
+   "court": "ca2",
+   "docket": "26-449",
+   "title": "Jefferson Li, Joseph Diaz, et al v. David Hink",
+   "date": "2027-01-11",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": "",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=11&id=796920719",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-26-523-2027-01-11",
+   "court": "ca2",
+   "docket": "26-523",
+   "title": "Oliver Bruckauf, et al v. Melissa Aviles-Ramos, et al",
+   "date": "2027-01-11",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": "",
+   "no_argument": true,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=11&id=796849159",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
   },
   {
    "id": "ca5-26-60126-2027-01-11",
@@ -15028,6 +16135,163 @@
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
   {
+   "id": "ca2-25-1925-2027-01-12",
+   "court": "ca2",
+   "docket": "25-1925",
+   "title": "United States of America v. Hakeem Baldeo",
+   "date": "2027-01-12",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": "",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=12&id=796920937",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-25-2005-2027-01-12",
+   "court": "ca2",
+   "docket": "25-2005",
+   "title": "United States of America v. Joseph W. Peeples III",
+   "date": "2027-01-12",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": "",
+   "no_argument": true,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=12&id=796920937",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-25-2224-2027-01-12",
+   "court": "ca2",
+   "docket": "25-2224",
+   "title": "United States of America v. Alberto Alfonso Jaramillo Ramirez",
+   "date": "2027-01-12",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": "",
+   "no_argument": true,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=12&id=796849780",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-25-2800-2027-01-12",
+   "court": "ca2",
+   "docket": "25-2800",
+   "title": "Paul Severt v. UiPath, Inc., Daniel Dines, et al",
+   "date": "2027-01-12",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": "",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=12&id=796849780",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-26-1114-2027-01-12",
+   "court": "ca2",
+   "docket": "26-1114",
+   "title": "Ahmed S. Khalil v. Scott Salisbury",
+   "date": "2027-01-12",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "5 min per side"
+   ],
+   "panel": "",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=12&id=796849780",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-26-506-2027-01-12",
+   "court": "ca2",
+   "docket": "26-506",
+   "title": "In Re: Vilma Louise Johnson",
+   "date": "2027-01-12",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": "",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=12&id=796920937",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-26-517-2027-01-12",
+   "court": "ca2",
+   "docket": "26-517",
+   "title": "Joshua Hastings v. TD Bank N.A.",
+   "date": "2027-01-12",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": "",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=12&id=796849780",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
    "id": "ca8-25-2363-2027-01-12",
    "court": "ca8",
    "docket": "25-2363",
@@ -15700,6 +16964,316 @@
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
   {
+   "id": "cadc-25-7144-2027-01-12",
+   "court": "cadc",
+   "docket": "25-7144",
+   "title": "Namig Baker v. Islamic Republic of Iran",
+   "date": "2027-01-12",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Washington, DC",
+   "room": "USCA Courtroom 31",
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": "Millett, Childs, Garcia",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://media.cadc.uscourts.gov/calendar/calendar.php?cal=FutureDates",
+    "live": "https://media.cadc.uscourts.gov/calendar/calendar.php?cal=TodaysSitting"
+   },
+   "live_note": "Live audio from the court's Today's Sitting page (also on its YouTube channel)."
+  },
+  {
+   "id": "cadc-25-7209-2027-01-12",
+   "court": "cadc",
+   "docket": "25-7209",
+   "title": "Alexander Gallo v. DC",
+   "date": "2027-01-12",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Washington, DC",
+   "room": "USCA Courtroom 31",
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": "Millett, Childs, Garcia",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://media.cadc.uscourts.gov/calendar/calendar.php?cal=FutureDates",
+    "live": "https://media.cadc.uscourts.gov/calendar/calendar.php?cal=TodaysSitting"
+   },
+   "live_note": "Live audio from the court's Today's Sitting page (also on its YouTube channel)."
+  },
+  {
+   "id": "cadc-26-5077-2027-01-12",
+   "court": "cadc",
+   "docket": "26-5077",
+   "title": "Jason Leopold v. DOJ",
+   "date": "2027-01-12",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Washington, DC",
+   "room": "USCA Courtroom 31",
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": "Millett, Childs, Garcia",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://media.cadc.uscourts.gov/calendar/calendar.php?cal=FutureDates",
+    "live": "https://media.cadc.uscourts.gov/calendar/calendar.php?cal=TodaysSitting"
+   },
+   "live_note": "Live audio from the court's Today's Sitting page (also on its YouTube channel)."
+  },
+  {
+   "id": "ca2-24-2323-2027-01-13",
+   "court": "ca2",
+   "docket": "24-2323",
+   "title": "United States of America v. Fred Mastronianni",
+   "date": "2027-01-13",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": "",
+   "no_argument": true,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=13&id=796850140",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-24-2722-2027-01-13",
+   "court": "ca2",
+   "docket": "24-2722, 26-511",
+   "title": "Northern Metropolitan Foundation, et al v. RSUI Indemnity Company",
+   "date": "2027-01-13",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": "",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=13&id=796850140",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-25-1050-2027-01-13",
+   "court": "ca2",
+   "docket": "25-1050",
+   "title": "United States of America v. Charles Brennan",
+   "date": "2027-01-13",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": "",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=13&id=796921213",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-25-1400-2027-01-13",
+   "court": "ca2",
+   "docket": "25-1400",
+   "title": "George Manning v. Commissioner of Social Security",
+   "date": "2027-01-13",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": "",
+   "no_argument": true,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=13&id=796921213",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-25-2311-2027-01-13",
+   "court": "ca2",
+   "docket": "25-2311",
+   "title": "Luis Salaman v. David Carney, et al",
+   "date": "2027-01-13",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "8 min per side"
+   ],
+   "panel": "",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=13&id=796850140",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-25-2312-2027-01-13",
+   "court": "ca2",
+   "docket": "25-2312",
+   "title": "Jahkeem Moye, et al v. Longwood Central School District, et al",
+   "date": "2027-01-13",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": "",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=13&id=796850140",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-26-1379-2027-01-13",
+   "court": "ca2",
+   "docket": "26-1379",
+   "title": "Rafael Polanco, et al v. WPP Group USA, Inc., et al",
+   "date": "2027-01-13",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": "",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=13&id=796921213",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-26-158-2027-01-13",
+   "court": "ca2",
+   "docket": "26-158",
+   "title": "DoorDash, Inc. Uber Technologies, Inc., v. City of New York",
+   "date": "2027-01-13",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": "",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=13&id=796921213",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-26-189-2027-01-13",
+   "court": "ca2",
+   "docket": "26-189",
+   "title": "Ingrid Paola Sauceda Henriquez v. Markwayne Mullin, et al",
+   "date": "2027-01-13",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": "",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=13&id=796921213",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-26-458-2027-01-13",
+   "court": "ca2",
+   "docket": "26-458",
+   "title": "William Barnickle v. Mather Hospital, Northwell Health, Inc.",
+   "date": "2027-01-13",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": "",
+   "no_argument": true,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=13&id=796850140",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-26-849-2027-01-13",
+   "court": "ca2",
+   "docket": "26-849",
+   "title": "K.I. v. Ann Marie T. Sullivan M.D., et al",
+   "date": "2027-01-13",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": "",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=13&id=796850140",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
    "id": "ca8-25-1364-2027-01-13",
    "court": "ca8",
    "docket": "25-1364",
@@ -16354,6 +17928,226 @@
     "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca2-25-2248-2027-01-14",
+   "court": "ca2",
+   "docket": "25-2248",
+   "title": "Marleni Maribel Santizo Aguilar v. Todd Blanche, US Atty General",
+   "date": "2027-01-14",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": "",
+   "no_argument": true,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=14&id=796921531",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-25-618-2027-01-14",
+   "court": "ca2",
+   "docket": "25-618",
+   "title": "United States of America v. Lingwu Chen",
+   "date": "2027-01-14",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": "",
+   "no_argument": true,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=14&id=796921531",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-25-619-2027-01-14",
+   "court": "ca2",
+   "docket": "25-619",
+   "title": "United States of America v. Christopher Mulkern",
+   "date": "2027-01-14",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": "",
+   "no_argument": true,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=14&id=796921531",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-26-1004-2027-01-14",
+   "court": "ca2",
+   "docket": "26-1004",
+   "title": "Kyle Bragg, et al v. Triangle Services, Inc.",
+   "date": "2027-01-14",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": "",
+   "no_argument": true,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=14&id=796921531",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-26-610-2027-01-14",
+   "court": "ca2",
+   "docket": "26-610",
+   "title": "Andrew Valles v. Attorney General of the United States",
+   "date": "2027-01-14",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": "",
+   "no_argument": true,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=14&id=796921531",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-25-3029-2027-01-14",
+   "court": "ca2",
+   "docket": "25-3029",
+   "title": "Jhon Rodriguez Orellana v. Kenneth Genalo, et al",
+   "date": "2027-01-14",
+   "time_local": "12:30",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": "",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=14&id=796852047",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-25-3078-2027-01-14",
+   "court": "ca2",
+   "docket": "25-3078",
+   "title": "United States of America v. Philip Priolo",
+   "date": "2027-01-14",
+   "time_local": "12:30",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": "",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=14&id=796852047",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-26-2079-2027-01-14",
+   "court": "ca2",
+   "docket": "26-2079",
+   "title": "Uber Technologies, Inc., et al v. City of New York",
+   "date": "2027-01-14",
+   "time_local": "12:30",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": "",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=14&id=796852047",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-26-2082-2027-01-14",
+   "court": "ca2",
+   "docket": "26-2082",
+   "title": "Lyft, Inc. v. City of New York",
+   "date": "2027-01-14",
+   "time_local": "12:30",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": "",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=14&id=796852047",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-26-393-2027-01-14",
+   "court": "ca2",
+   "docket": "26-393",
+   "title": "Town of Islip, NY v. Thomas Datre Sr., Clara Datre, et al",
+   "date": "2027-01-14",
+   "time_local": "12:30",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": "",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=14&id=796852047",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
   },
   {
    "id": "ca8-26-1341-2027-01-14",
@@ -17115,6 +18909,161 @@
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
   {
+   "id": "cadc-26-5054-2027-01-14",
+   "court": "cadc",
+   "docket": "26-5054",
+   "title": "Greiner Orthopedics, LLC v. Robert Kennedy Jr.",
+   "date": "2027-01-14",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Washington, DC",
+   "room": "USCA Courtroom 31",
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": "Katsas, Childs, Pan",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://media.cadc.uscourts.gov/calendar/calendar.php?cal=FutureDates",
+    "live": "https://media.cadc.uscourts.gov/calendar/calendar.php?cal=TodaysSitting"
+   },
+   "live_note": "Live audio from the court's Today's Sitting page (also on its YouTube channel)."
+  },
+  {
+   "id": "cadc-26-5088-2027-01-14",
+   "court": "cadc",
+   "docket": "26-5088",
+   "title": "Angela DiNapoli v. Robert Kennedy, Jr.",
+   "date": "2027-01-14",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Washington, DC",
+   "room": "USCA Courtroom 31",
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": "Katsas, Childs, Pan",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://media.cadc.uscourts.gov/calendar/calendar.php?cal=FutureDates",
+    "live": "https://media.cadc.uscourts.gov/calendar/calendar.php?cal=TodaysSitting"
+   },
+   "live_note": "Live audio from the court's Today's Sitting page (also on its YouTube channel)."
+  },
+  {
+   "id": "cadc-26-7034-2027-01-14",
+   "court": "cadc",
+   "docket": "26-7034",
+   "title": "Ted Edwards v. Federal Republic of Nigeria",
+   "date": "2027-01-14",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Washington, DC",
+   "room": "USCA Courtroom 31",
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": "Katsas, Childs, Pan",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://media.cadc.uscourts.gov/calendar/calendar.php?cal=FutureDates",
+    "live": "https://media.cadc.uscourts.gov/calendar/calendar.php?cal=TodaysSitting"
+   },
+   "live_note": "Live audio from the court's Today's Sitting page (also on its YouTube channel)."
+  },
+  {
+   "id": "ca2-25-2258-2027-01-15",
+   "court": "ca2",
+   "docket": "25-2258",
+   "title": "Evans Ganthier v. Superintendent, Green Haven, et al",
+   "date": "2027-01-15",
+   "time_local": "13:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": "",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=15&id=796852374",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-25-3251-2027-01-15",
+   "court": "ca2",
+   "docket": "25-3251",
+   "title": "United States of America v. Neal Mena",
+   "date": "2027-01-15",
+   "time_local": "13:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": "",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=15&id=796852374",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-26-103-2027-01-15",
+   "court": "ca2",
+   "docket": "26-103",
+   "title": "Abdoulaye Toure v. Chelsea Cassino, et al",
+   "date": "2027-01-15",
+   "time_local": "13:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": "",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=15&id=796852374",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-26-370-2027-01-15",
+   "court": "ca2",
+   "docket": "26-370",
+   "title": "Thomas G. Donlon v. City of New York, Eric Adams, et al",
+   "date": "2027-01-15",
+   "time_local": "13:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": "",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=15&id=796852374",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
    "id": "ca8-25-3439-2027-01-15",
    "court": "ca8",
    "docket": "25-3439",
@@ -17703,6 +19652,69 @@
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
   {
+   "id": "cadc-25-3095-2027-01-15",
+   "court": "cadc",
+   "docket": "25-3095",
+   "title": "USA v. Kenneth Hampton",
+   "date": "2027-01-15",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Washington, DC",
+   "room": "USCA Courtroom 31",
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": "Katsas, Rao, Garcia",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://media.cadc.uscourts.gov/calendar/calendar.php?cal=FutureDates",
+    "live": "https://media.cadc.uscourts.gov/calendar/calendar.php?cal=TodaysSitting"
+   },
+   "live_note": "Live audio from the court's Today's Sitting page (also on its YouTube channel)."
+  },
+  {
+   "id": "cadc-25-5285-2027-01-15",
+   "court": "cadc",
+   "docket": "25-5285",
+   "title": "Shira Perlmutter v. Todd Blanche",
+   "date": "2027-01-15",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Washington, DC",
+   "room": "USCA Courtroom 31",
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": "Katsas, Rao, Garcia",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://media.cadc.uscourts.gov/calendar/calendar.php?cal=FutureDates",
+    "live": "https://media.cadc.uscourts.gov/calendar/calendar.php?cal=TodaysSitting"
+   },
+   "live_note": "Live audio from the court's Today's Sitting page (also on its YouTube channel)."
+  },
+  {
+   "id": "cadc-26-1068-2027-01-15",
+   "court": "cadc",
+   "docket": "26-1068",
+   "title": "ExxonMobil Oil Corporation v. FERC",
+   "date": "2027-01-15",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Washington, DC",
+   "room": "USCA Courtroom 31",
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": "Katsas, Rao, Garcia",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://media.cadc.uscourts.gov/calendar/calendar.php?cal=FutureDates",
+    "live": "https://media.cadc.uscourts.gov/calendar/calendar.php?cal=TodaysSitting"
+   },
+   "live_note": "Live audio from the court's Today's Sitting page (also on its YouTube channel)."
+  },
+  {
    "id": "ca10-25-2107-2027-01-19",
    "court": "ca10",
    "docket": "25-2107",
@@ -18149,6 +20161,138 @@
    "live_note": null
   },
   {
+   "id": "ca2-25-3049-2027-01-19",
+   "court": "ca2",
+   "docket": "25-3049",
+   "title": "Stephen R. Jones v. First Advantage Background et al",
+   "date": "2027-01-19",
+   "time_local": "14:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": "",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=19&id=796742814",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-25-3129-2027-01-19",
+   "court": "ca2",
+   "docket": "25-3129, 25-3132, 25-3135",
+   "title": "Brian Pfail v. County of Nassau, Jonathan et al",
+   "date": "2027-01-19",
+   "time_local": "14:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": "",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=19&id=796742814",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-26-785-2027-01-19",
+   "court": "ca2",
+   "docket": "26-785",
+   "title": "United States of America v. Norman Seabrook",
+   "date": "2027-01-19",
+   "time_local": "14:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": "",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=19&id=796742814",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "cadc-26-1112-2027-01-19",
+   "court": "cadc",
+   "docket": "26-1112",
+   "title": "Andrew Maguire v. CFTC",
+   "date": "2027-01-19",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Washington, DC",
+   "room": "USCA Courtroom 31",
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://media.cadc.uscourts.gov/calendar/calendar.php?cal=FutureDates",
+    "live": "https://media.cadc.uscourts.gov/calendar/calendar.php?cal=TodaysSitting"
+   },
+   "live_note": "Live audio from the court's Today's Sitting page (also on its YouTube channel)."
+  },
+  {
+   "id": "cadc-26-5028-2027-01-19",
+   "court": "cadc",
+   "docket": "26-5028",
+   "title": "FTC v. Meta Platforms, Inc.",
+   "date": "2027-01-19",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Washington, DC",
+   "room": "USCA Courtroom 31",
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://media.cadc.uscourts.gov/calendar/calendar.php?cal=FutureDates",
+    "live": "https://media.cadc.uscourts.gov/calendar/calendar.php?cal=TodaysSitting"
+   },
+   "live_note": "Live audio from the court's Today's Sitting page (also on its YouTube channel)."
+  },
+  {
+   "id": "cadc-26-7049-2027-01-19",
+   "court": "cadc",
+   "docket": "26-7049",
+   "title": "Barbara J. Lee v. Donald Trump",
+   "date": "2027-01-19",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Washington, DC",
+   "room": "USCA Courtroom 31",
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://media.cadc.uscourts.gov/calendar/calendar.php?cal=FutureDates",
+    "live": "https://media.cadc.uscourts.gov/calendar/calendar.php?cal=TodaysSitting"
+   },
+   "live_note": "Live audio from the court's Today's Sitting page (also on its YouTube channel)."
+  },
+  {
    "id": "ca10-25-2067-2027-01-20",
    "court": "ca10",
    "docket": "25-2067",
@@ -18453,6 +20597,142 @@
    "live_note": null
   },
   {
+   "id": "ca2-24-1504-2027-01-20",
+   "court": "ca2",
+   "docket": "24-1504",
+   "title": "Kimberly A. Kenneson v. Donal Parker, Robert Milslagle, et al",
+   "date": "2027-01-20",
+   "time_local": "14:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "5 min per side"
+   ],
+   "panel": "",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=20&id=796743151",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-25-1998-2027-01-20",
+   "court": "ca2",
+   "docket": "25-1998",
+   "title": "United States of America v. James Ida",
+   "date": "2027-01-20",
+   "time_local": "14:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": "",
+   "no_argument": true,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=20&id=796743151",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-25-2568-2027-01-20",
+   "court": "ca2",
+   "docket": "25-2568",
+   "title": "Robert Adams, Jr. v. City of Syracuse, Ryan Brimmer, et al",
+   "date": "2027-01-20",
+   "time_local": "14:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": "",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=20&id=796743151",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-25-2597-2027-01-20",
+   "court": "ca2",
+   "docket": "25-2597, 25-2690",
+   "title": "Mt. Hawley Insurance Company v. Empire ECS LLC",
+   "date": "2027-01-20",
+   "time_local": "14:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "14 min per side"
+   ],
+   "panel": "",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=20&id=796743151",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-25-3263-2027-01-20",
+   "court": "ca2",
+   "docket": "25-3263",
+   "title": "Hortencia Romero Meza, Salomon et al v. Todd Blanche",
+   "date": "2027-01-20",
+   "time_local": "14:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": "",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=20&id=796743151",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-26-1167-2027-01-20",
+   "court": "ca2",
+   "docket": "26-1167",
+   "title": "Florence Ayala, Christine Bailey v. JetBlue Airways Corporation",
+   "date": "2027-01-20",
+   "time_local": "14:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": "",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=20&id=796743151",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
    "id": "ca5-24-50564-2027-01-20",
    "court": "ca5",
    "docket": "24-50564",
@@ -18543,6 +20823,69 @@
     "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "cadc-26-5083-2027-01-20",
+   "court": "cadc",
+   "docket": "26-5083",
+   "title": "US Inventor, Inc. v. PATO",
+   "date": "2027-01-20",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Washington, DC",
+   "room": "USCA Courtroom 31",
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://media.cadc.uscourts.gov/calendar/calendar.php?cal=FutureDates",
+    "live": "https://media.cadc.uscourts.gov/calendar/calendar.php?cal=TodaysSitting"
+   },
+   "live_note": "Live audio from the court's Today's Sitting page (also on its YouTube channel)."
+  },
+  {
+   "id": "cadc-26-7062-2027-01-20",
+   "court": "cadc",
+   "docket": "26-7062",
+   "title": "Jason Donner v. Fox News Network LLC",
+   "date": "2027-01-20",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Washington, DC",
+   "room": "USCA Courtroom 31",
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://media.cadc.uscourts.gov/calendar/calendar.php?cal=FutureDates",
+    "live": "https://media.cadc.uscourts.gov/calendar/calendar.php?cal=TodaysSitting"
+   },
+   "live_note": "Live audio from the court's Today's Sitting page (also on its YouTube channel)."
+  },
+  {
+   "id": "cadc-26-7063-2027-01-20",
+   "court": "cadc",
+   "docket": "26-7063",
+   "title": "Dominican Republic v. Michael Lee-Chin",
+   "date": "2027-01-20",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Washington, DC",
+   "room": "USCA Courtroom 31",
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://media.cadc.uscourts.gov/calendar/calendar.php?cal=FutureDates",
+    "live": "https://media.cadc.uscourts.gov/calendar/calendar.php?cal=TodaysSitting"
+   },
+   "live_note": "Live audio from the court's Today's Sitting page (also on its YouTube channel)."
   },
   {
    "id": "ca10-25-1362-2027-01-21",
@@ -18889,6 +21232,142 @@
    "live_note": null
   },
   {
+   "id": "ca2-24-3320-2027-01-21",
+   "court": "ca2",
+   "docket": "24-3320",
+   "title": "United States of America v. Nelson Olivo",
+   "date": "2027-01-21",
+   "time_local": "14:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": "",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=21&id=796743550",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-25-1719-2027-01-21",
+   "court": "ca2",
+   "docket": "25-1719",
+   "title": "Patricia A. Frentzel, Nancy J. Anderson, et al v. Ralph M. Mohr",
+   "date": "2027-01-21",
+   "time_local": "14:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "7 min per side"
+   ],
+   "panel": "",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=21&id=796743550",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-25-1846-2027-01-21",
+   "court": "ca2",
+   "docket": "25-1846",
+   "title": "Arnold Levine, Allen S. Popper v. Association of Legal Aid Attorneys et al",
+   "date": "2027-01-21",
+   "time_local": "14:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "9 min per side"
+   ],
+   "panel": "",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=21&id=796743550",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-25-3095-2027-01-21",
+   "court": "ca2",
+   "docket": "25-3095",
+   "title": "Gladys Pamela Mendia Quezada, et al v. Todd Blanche",
+   "date": "2027-01-21",
+   "time_local": "14:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": "",
+   "no_argument": true,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=21&id=796743550",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-26-170-2027-01-21",
+   "court": "ca2",
+   "docket": "26-170",
+   "title": "United States of America. v. Edwin Morones",
+   "date": "2027-01-21",
+   "time_local": "14:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": "",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=21&id=796743550",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-26-99-2027-01-21",
+   "court": "ca2",
+   "docket": "26-99",
+   "title": "Sonny Lasquite v. United States of America",
+   "date": "2027-01-21",
+   "time_local": "14:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": "",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=21&id=796743550",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
    "id": "ca5-24-50721-2027-01-21",
    "court": "ca5",
    "docket": "24-50721",
@@ -18910,6 +21389,69 @@
     "live": "https://www.ca5.uscourts.gov/live-streams"
    },
    "live_note": null
+  },
+  {
+   "id": "cadc-24-3020-2027-01-21",
+   "court": "cadc",
+   "docket": "24-3020",
+   "title": "USA v. Andra Vance",
+   "date": "2027-01-21",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Washington, DC",
+   "room": "USCA Courtroom 31",
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://media.cadc.uscourts.gov/calendar/calendar.php?cal=FutureDates",
+    "live": "https://media.cadc.uscourts.gov/calendar/calendar.php?cal=TodaysSitting"
+   },
+   "live_note": "Live audio from the court's Today's Sitting page (also on its YouTube channel)."
+  },
+  {
+   "id": "cadc-26-1054-2027-01-21",
+   "court": "cadc",
+   "docket": "26-1054",
+   "title": "Robert Levine v. FAA",
+   "date": "2027-01-21",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Washington, DC",
+   "room": "USCA Courtroom 31",
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://media.cadc.uscourts.gov/calendar/calendar.php?cal=FutureDates",
+    "live": "https://media.cadc.uscourts.gov/calendar/calendar.php?cal=TodaysSitting"
+   },
+   "live_note": "Live audio from the court's Today's Sitting page (also on its YouTube channel)."
+  },
+  {
+   "id": "cadc-26-5095-2027-01-21",
+   "court": "cadc",
+   "docket": "26-5095",
+   "title": "Patricia Broullire v. Peter Ingle",
+   "date": "2027-01-21",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Washington, DC",
+   "room": "USCA Courtroom 31",
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://media.cadc.uscourts.gov/calendar/calendar.php?cal=FutureDates",
+    "live": "https://media.cadc.uscourts.gov/calendar/calendar.php?cal=TodaysSitting"
+   },
+   "live_note": "Live audio from the court's Today's Sitting page (also on its YouTube channel)."
   },
   {
    "id": "ca10-25-2135-2027-01-22",
@@ -19136,6 +21678,182 @@
    "live_note": null
   },
   {
+   "id": "ca2-23-7670-2027-01-22",
+   "court": "ca2",
+   "docket": "23-7670",
+   "title": "United States of America v. Ruslan Maratovich Asainov",
+   "date": "2027-01-22",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": "",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=22&id=796744276",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-25-1241-2027-01-22",
+   "court": "ca2",
+   "docket": "25-1241",
+   "title": "Bouazza Ouaziz v. Katherine Chung",
+   "date": "2027-01-22",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": "",
+   "no_argument": true,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=22&id=796744276",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-25-812-2027-01-22",
+   "court": "ca2",
+   "docket": "25-812",
+   "title": "In Re: John Alan Sakon",
+   "date": "2027-01-22",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "6 min per side"
+   ],
+   "panel": "",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=22&id=796744276",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-26-141-2027-01-22",
+   "court": "ca2",
+   "docket": "26-141",
+   "title": "Michael McGregor, Zachary et al v. County of Suffolk, Rodney Harrison, et al",
+   "date": "2027-01-22",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": "",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=22&id=796744276",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-26-847-2027-01-22",
+   "court": "ca2",
+   "docket": "26-847",
+   "title": "Upsolve, Inc., John-Udo-Okon v. Letitia James",
+   "date": "2027-01-22",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": "",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=22&id=796744276",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "cadc-26-5355-2027-01-22",
+   "court": "cadc",
+   "docket": "26-5355",
+   "title": "Advocates for Human Rights v. Todd Blanche",
+   "date": "2027-01-22",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Washington, DC",
+   "room": "USCA Courtroom 31",
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://media.cadc.uscourts.gov/calendar/calendar.php?cal=FutureDates",
+    "live": "https://media.cadc.uscourts.gov/calendar/calendar.php?cal=TodaysSitting"
+   },
+   "live_note": "Live audio from the court's Today's Sitting page (also on its YouTube channel)."
+  },
+  {
+   "id": "cadc-26-7023-2027-01-22",
+   "court": "cadc",
+   "docket": "26-7023",
+   "title": "Sigma Constructores, S.A. v. Republic of Guatemala",
+   "date": "2027-01-22",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Washington, DC",
+   "room": "USCA Courtroom 31",
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://media.cadc.uscourts.gov/calendar/calendar.php?cal=FutureDates",
+    "live": "https://media.cadc.uscourts.gov/calendar/calendar.php?cal=TodaysSitting"
+   },
+   "live_note": "Live audio from the court's Today's Sitting page (also on its YouTube channel)."
+  },
+  {
+   "id": "cadc-26-7032-2027-01-22",
+   "court": "cadc",
+   "docket": "26-7032",
+   "title": "Frederick Douglass Foundation, Inc. v. DC",
+   "date": "2027-01-22",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Washington, DC",
+   "room": "USCA Courtroom 31",
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://media.cadc.uscourts.gov/calendar/calendar.php?cal=FutureDates",
+    "live": "https://media.cadc.uscourts.gov/calendar/calendar.php?cal=TodaysSitting"
+   },
+   "live_note": "Live audio from the court's Today's Sitting page (also on its YouTube channel)."
+  },
+  {
    "id": "ca10-26-1142-2027-01-25",
    "court": "ca10",
    "docket": "26-1142",
@@ -19157,6 +21875,228 @@
     "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
    },
    "live_note": null
+  },
+  {
+   "id": "ca2-24-951-2027-01-25",
+   "court": "ca2",
+   "docket": "24-951",
+   "title": "United States of America v. Wayne Hicks",
+   "date": "2027-01-25",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": "",
+   "no_argument": true,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=25&id=796849143",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-25-3072-2027-01-25",
+   "court": "ca2",
+   "docket": "25-3072",
+   "title": "Alcazar Capital Partners Company v. Kurdistan Regional Government et al",
+   "date": "2027-01-25",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": "",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=25&id=796849143",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-26-482-2027-01-25",
+   "court": "ca2",
+   "docket": "26-482",
+   "title": "Laurie Konecky Watt v. AvalonBay Communities, Inc.",
+   "date": "2027-01-25",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": "",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=25&id=796849143",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-26-744-2027-01-25",
+   "court": "ca2",
+   "docket": "26-744",
+   "title": "Binance, Changpeng Zhao v. Cory Hardin, David Muhammad, et al",
+   "date": "2027-01-25",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": "",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=25&id=796849143",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "cadc-25-1252-2027-01-25",
+   "court": "cadc",
+   "docket": "25-1252",
+   "title": "Central Jersey Safe Energy Coalition v. FERC",
+   "date": "2027-01-25",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Washington, DC",
+   "room": "USCA Courtroom 31",
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://media.cadc.uscourts.gov/calendar/calendar.php?cal=FutureDates",
+    "live": "https://media.cadc.uscourts.gov/calendar/calendar.php?cal=TodaysSitting"
+   },
+   "live_note": "Live audio from the court's Today's Sitting page (also on its YouTube channel)."
+  },
+  {
+   "id": "cadc-25-3054-2027-01-25",
+   "court": "cadc",
+   "docket": "25-3054",
+   "title": "USA v. Jonathan Franklin",
+   "date": "2027-01-25",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Washington, DC",
+   "room": "USCA Courtroom 31",
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://media.cadc.uscourts.gov/calendar/calendar.php?cal=FutureDates",
+    "live": "https://media.cadc.uscourts.gov/calendar/calendar.php?cal=TodaysSitting"
+   },
+   "live_note": "Live audio from the court's Today's Sitting page (also on its YouTube channel)."
+  },
+  {
+   "id": "cadc-26-7057-2027-01-25",
+   "court": "cadc",
+   "docket": "26-7057",
+   "title": "Anthony Bobulinski v. Cassidy Hutchinson",
+   "date": "2027-01-25",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Washington, DC",
+   "room": "USCA Courtroom 31",
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://media.cadc.uscourts.gov/calendar/calendar.php?cal=FutureDates",
+    "live": "https://media.cadc.uscourts.gov/calendar/calendar.php?cal=TodaysSitting"
+   },
+   "live_note": "Live audio from the court's Today's Sitting page (also on its YouTube channel)."
+  },
+  {
+   "id": "ca2-24-1188-2027-01-26",
+   "court": "ca2",
+   "docket": "24-1188, 24-1453, 24-1411",
+   "title": "United States of America v. Jason Cox",
+   "date": "2027-01-26",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "14 min per side"
+   ],
+   "panel": "",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=26&id=796850788",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-25-2826-2027-01-26",
+   "court": "ca2",
+   "docket": "25-2826",
+   "title": "David T. Silva, Gerrod T. Smith, et al v. Brian Farrish, Jamie Greenwood, et al",
+   "date": "2027-01-26",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": "",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=26&id=796850788",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-26-255-2027-01-26",
+   "court": "ca2",
+   "docket": "26-255",
+   "title": "Russell J. Baker, Wade st. Germain, et al v. Joseph Peters, Joseph Peters, Jr.",
+   "date": "2027-01-26",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "12 min per side"
+   ],
+   "panel": "",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=26&id=796850788",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
   },
   {
    "id": "ca4-25-1989-2027-01-26",
@@ -19557,6 +22497,138 @@
     "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
    },
    "live_note": null
+  },
+  {
+   "id": "ca2-26-1141-2027-01-27",
+   "court": "ca2",
+   "docket": "26-1141",
+   "title": "Assets Recovery 23, LLC v. Khalil Gasper, Marlenea Gasper",
+   "date": "2027-01-27",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": "",
+   "no_argument": true,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=27&id=796852836",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-26-152-2027-01-27",
+   "court": "ca2",
+   "docket": "26-152",
+   "title": "United States of America v. Marquise Pompey",
+   "date": "2027-01-27",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": "",
+   "no_argument": true,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=27&id=796852836",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-26-1733-2027-01-27",
+   "court": "ca2",
+   "docket": "26-1733",
+   "title": "Ruben Mendez v. Grovehouse Hospitality, et al",
+   "date": "2027-01-27",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": "",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=27&id=796852836",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-26-192-2027-01-27",
+   "court": "ca2",
+   "docket": "26-192",
+   "title": "Maria Clememcia Yanchatuna Guangasi v. Todd Blanche",
+   "date": "2027-01-27",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": "",
+   "no_argument": true,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=27&id=796852836",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-26-392-2027-01-27",
+   "court": "ca2",
+   "docket": "26-392",
+   "title": "Gabino Genao v. City of New York, Harvey, et al",
+   "date": "2027-01-27",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": "",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=27&id=796852836",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-26-558-2027-01-27",
+   "court": "ca2",
+   "docket": "26-558, 26-1335",
+   "title": "United States of America v. Braden John Karony",
+   "date": "2027-01-27",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": "",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=27&id=796852836",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
   },
   {
    "id": "ca3-26-1653-2027-01-27",
@@ -20086,6 +23158,119 @@
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
   {
+   "id": "ca2-24-2624-2027-01-28",
+   "court": "ca2",
+   "docket": "24-2624",
+   "title": "Galo V. Lopez et al v. Kevin Wolensky, Katherine Gorey",
+   "date": "2027-01-28",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": "",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=28&id=796854355",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-25-1786-2027-01-28",
+   "court": "ca2",
+   "docket": "25-1786, 25-1919",
+   "title": "United States of America v. Austin Morrishow",
+   "date": "2027-01-28",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": "",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=28&id=796854355",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-25-2889-2027-01-28",
+   "court": "ca2",
+   "docket": "25-2889",
+   "title": "Fernando Fernandez v. Frank Bisignano",
+   "date": "2027-01-28",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": "",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=28&id=796854355",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-26-1174-2027-01-28",
+   "court": "ca2",
+   "docket": "26-1174",
+   "title": "Samuel Sorel v. New York City Department et al",
+   "date": "2027-01-28",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": "",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=28&id=796854355",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-26-801-2027-01-28",
+   "court": "ca2",
+   "docket": "26-801",
+   "title": "Anudeep Meka v. Deloitte, LLP, Deloitte Consulting, LLP",
+   "date": "2027-01-28",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": "",
+   "no_argument": true,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=28&id=796854355",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
    "id": "ca4-24-2251-2027-01-28",
    "court": "ca4",
    "docket": "24-2251",
@@ -20464,6 +23649,140 @@
     "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
    },
    "live_note": null
+  },
+  {
+   "id": "cadc-26-5023-2027-01-28",
+   "court": "cadc",
+   "docket": "26-5023",
+   "title": "USA v. Google LLC",
+   "date": "2027-01-28",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Washington, DC",
+   "room": "USCA Courtroom 31",
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://media.cadc.uscourts.gov/calendar/calendar.php?cal=FutureDates",
+    "live": "https://media.cadc.uscourts.gov/calendar/calendar.php?cal=TodaysSitting"
+   },
+   "live_note": "Live audio from the court's Today's Sitting page (also on its YouTube channel)."
+  },
+  {
+   "id": "ca2-24-2269-2027-01-29",
+   "court": "ca2",
+   "docket": "24-2269",
+   "title": "United States of America v. Alfred Laford",
+   "date": "2027-01-29",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": "",
+   "no_argument": true,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=29&id=796856146",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-25-1064-2027-01-29",
+   "court": "ca2",
+   "docket": "25-1064",
+   "title": "Mendel Stern, Yoel Fried, et al v. Highland Lake Homeowners et al",
+   "date": "2027-01-29",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": "",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=29&id=796856146",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-25-19-2027-01-29",
+   "court": "ca2",
+   "docket": "25-19",
+   "title": "United States of America v. Angela Burdorf",
+   "date": "2027-01-29",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": "",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=29&id=796856146",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-25-698-2027-01-29",
+   "court": "ca2",
+   "docket": "25-698",
+   "title": "McCarter & English LLP v. Jarrow Formulas, Inc.",
+   "date": "2027-01-29",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": "",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=29&id=796856146",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca2-26-1429-2027-01-29",
+   "court": "ca2",
+   "docket": "26-1429",
+   "title": "Eitan Bracha, et al v. United Airlines, Inc.",
+   "date": "2027-01-29",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "New York, NY",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": [
+    "8 min per side"
+   ],
+   "panel": "",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.huntcal.com/cal/eventview/USCA2/USCA2?yr=2027&m=1&d=29&id=796856146",
+    "live": "https://ww2.ca2.uscourts.gov/court.html"
+   },
+   "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
   },
   {
    "id": "ca4-24-6218-2027-01-29",
@@ -29477,7 +32796,7 @@
   }
  ],
  "manual_refreshed": {
-  "cadc": "2026-11-04T01:36:05+00:00",
-  "ca2": "2026-11-04T03:48:18+00:00"
+  "cadc": "2026-12-16T16:06:01+00:00",
+  "ca2": "2026-12-16T16:08:49+00:00"
  }
 }
