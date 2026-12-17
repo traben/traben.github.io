@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T01:52:19+00:00",
+ "generated_at": "2026-12-17T18:00:04+00:00",
  "courts": [
   "ca1",
   "ca4",
@@ -428,27 +428,6 @@
    ],
    "panel": null,
    "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-12-03&loc=HODC",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
-   },
-   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
-  },
-  {
-   "id": "ca9-25-7147-2026-12-03",
-   "court": "ca9",
-   "docket": "25-7147",
-   "title": "Jalalon v. Blanche",
-   "date": "2026-12-03",
-   "time_local": "09:30",
-   "tz": "Pacific/Honolulu",
-   "location": "Honolulu",
-   "room": "Courtroom 8",
-   "origin": "Immigration · HI",
-   "issue": null,
-   "notes": null,
-   "panel": null,
-   "no_argument": true,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-12-03&loc=HODC",
     "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
@@ -1435,29 +1414,6 @@
    "no_argument": true,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-12-07&loc=SJDC",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
-   },
-   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
-  },
-  {
-   "id": "ca9-25-7405-2026-12-07",
-   "court": "ca9",
-   "docket": "25-7405",
-   "title": "Bretches v. USA",
-   "date": "2026-12-07",
-   "time_local": "09:00",
-   "tz": "America/Phoenix",
-   "location": "Phoenix",
-   "room": "Ceremonial Courtroom",
-   "origin": "Civil · AZ",
-   "issue": null,
-   "notes": [
-    "15 min per side"
-   ],
-   "panel": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-12-07&loc=PHX",
     "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
@@ -3350,27 +3306,6 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-12-08&loc=PAS",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
-   },
-   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
-  },
-  {
-   "id": "ca9-26-428-2026-12-08",
-   "court": "ca9",
-   "docket": "26-428",
-   "title": "Monroy Hernandez v. Blanche",
-   "date": "2026-12-08",
-   "time_local": "09:00",
-   "tz": "America/Phoenix",
-   "location": "Phoenix",
-   "room": "Ceremonial Courtroom",
-   "origin": "Immigration · AZ",
-   "issue": null,
-   "notes": null,
-   "panel": null,
-   "no_argument": true,
-   "links": {
-    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-12-08&loc=PHX",
     "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
@@ -7373,9 +7308,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca4.uscourts.gov/cal/internetcalDec82026.pdf",
-    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments",
-    "recording": "https://storage.courtlistener.com/mp3/2026/12/11/united_states_v._robert_overstreet_ii_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/108172/united-states-v-robert-overstreet-ii/"
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
    },
    "live_note": null
   },
@@ -7527,9 +7460,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca4.uscourts.gov/cal/internetcalDec82026.pdf",
-    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments",
-    "recording": "https://storage.courtlistener.com/mp3/2026/12/11/united_states_v._norman_goins_jr._cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/108173/united-states-v-norman-goins-jr/"
+    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
    },
    "live_note": null
   },
@@ -7695,9 +7626,7 @@
    "links": {
     "calendar": "https://media.ca7.uscourts.gov/cgi-bin/oralArgCal/getOralArgCalendar.pl?DateKey=2026-12-11&CourtRoom=both",
     "live": "https://www.youtube.com/channel/UCWvXsHlWdsIJHy3R_znCUsA/streams",
-    "docket": "https://ecf.ca7.uscourts.gov/n/beam/servlet/TransportRoom?servlet=CaseSummary.jsp&caseNum=26-1599&incOrigDkt=Y&incDktEntries=Y",
-    "recording": "https://storage.courtlistener.com/mp3/2026/12/11/dimpleben_kothari_v._director_of_u.s._citizenship_a_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/108162/dimpleben-kothari-v-director-of-us-citizenship-a/"
+    "docket": "https://ecf.ca7.uscourts.gov/n/beam/servlet/TransportRoom?servlet=CaseSummary.jsp&caseNum=26-1599&incOrigDkt=Y&incDktEntries=Y"
    },
    "live_note": "The 7th Circuit streams arguments live on YouTube."
   },
@@ -7722,9 +7651,7 @@
    "links": {
     "calendar": "https://media.ca7.uscourts.gov/cgi-bin/oralArgCal/getOralArgCalendar.pl?DateKey=2026-12-11&CourtRoom=both",
     "live": "https://www.youtube.com/channel/UCWvXsHlWdsIJHy3R_znCUsA/streams",
-    "docket": "https://ecf.ca7.uscourts.gov/n/beam/servlet/TransportRoom?servlet=CaseSummary.jsp&caseNum=26-2094&incOrigDkt=Y&incDktEntries=Y",
-    "recording": "https://storage.courtlistener.com/mp3/2026/12/11/bbcc_llc_v._the_community_of_bishops_bay_l_cl_1.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/108163/bbcc-llc-v-the-community-of-bishops-bay-l/"
+    "docket": "https://ecf.ca7.uscourts.gov/n/beam/servlet/TransportRoom?servlet=CaseSummary.jsp&caseNum=26-2094&incOrigDkt=Y&incDktEntries=Y"
    },
    "live_note": "The 7th Circuit streams arguments live on YouTube."
   },
@@ -7873,9 +7800,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-12-11&loc=SJDC",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
-    "recording": "https://storage.courtlistener.com/mp3/2026/12/11/whyte_monkee_productions_llc_v._netflix_inc._cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/108167/whyte-monkee-productions-llc-et-al-v-netflix-inc/"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -7898,9 +7823,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-12-11&loc=PAS",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
-    "recording": "https://storage.courtlistener.com/mp3/2026/12/11/ak_futures_llc_v._tbh_supply_llc_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/108171/ak-futures-llc-v-tbh-supply-llc/"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -7923,9 +7846,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-12-11&loc=SF",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
-    "recording": "https://storage.courtlistener.com/mp3/2026/12/11/tsi_akim_maidu_of_taylorsville_rancheria_v._united_states_department_of_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/108165/tsi-akim-maidu-of-taylorsville-rancheria-v-united-states-department-of-the/"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -7948,9 +7869,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-12-11&loc=PAS",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
-    "recording": "https://storage.courtlistener.com/mp3/2026/12/11/stenhouse_v._county_of_los_angeles_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/108170/stenhouse-v-county-of-los-angeles-et-al/"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -7973,9 +7892,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-12-11&loc=PAS",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
-    "recording": "https://storage.courtlistener.com/mp3/2026/12/11/travelers_property_casualty_company_of_america_v._liberty_mutual_fire_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/108169/travelers-property-casualty-company-of-america-v-liberty-mutual-fire/"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -8086,9 +8003,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-12-11&loc=SF",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
-    "recording": "https://storage.courtlistener.com/mp3/2026/12/11/schoenmann_v._united_states_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/108164/schoenmann-v-united-states/"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -8111,9 +8026,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-12-11&loc=PAS",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
-    "recording": "https://storage.courtlistener.com/mp3/2026/12/11/intelometry_inc._v._calpine_energy_solutions_llc_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/108168/intelometry-inc-v-calpine-energy-solutions-llc/"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -8136,9 +8049,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-12-11&loc=SF",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
-    "recording": "https://storage.courtlistener.com/mp3/2026/12/11/one_fair_wage_inc._v._darden_restaurants_inc._cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/108166/one-fair-wage-inc-v-darden-restaurants-inc/"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -9862,7 +9773,9 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca11.uscourts.gov/sites/default/files/oral_arguments/cal4%28Rev.5%29.pdf",
-    "live": "https://video.ibm.com/channel/YU85EeK2Fms"
+    "live": "https://video.ibm.com/channel/YU85EeK2Fms",
+    "recording": "https://storage.courtlistener.com/mp3/2026/12/16/robert_keaton_v._james_cartwright_cl.mp3",
+    "recording_page": "https://www.courtlistener.com/audio/108335/robert-keaton-v-james-cartwright/"
    },
    "live_note": null
   },
@@ -9902,7 +9815,9 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca11.uscourts.gov/sites/default/files/oral_arguments/cal4%28Rev.5%29.pdf",
-    "live": "https://video.ibm.com/channel/YU85EeK2Fms"
+    "live": "https://video.ibm.com/channel/YU85EeK2Fms",
+    "recording": "https://storage.courtlistener.com/mp3/2026/12/16/united_states_v._aaron_green_jr._cl.mp3",
+    "recording_page": "https://www.courtlistener.com/audio/108334/united-states-v-aaron-green-jr/"
    },
    "live_note": null
   },
@@ -9922,7 +9837,9 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca11.uscourts.gov/sites/default/files/oral_arguments/cal4%28Rev.5%29.pdf",
-    "live": "https://video.ibm.com/channel/YU85EeK2Fms"
+    "live": "https://video.ibm.com/channel/YU85EeK2Fms",
+    "recording": "https://storage.courtlistener.com/mp3/2026/12/16/rhomas_chastain_v._blue_line_solutions_llc_cl.mp3",
+    "recording_page": "https://www.courtlistener.com/audio/108336/thomas-chastain-v-blue-line-solutions-llc/"
    },
    "live_note": null
   },
@@ -9967,26 +9884,6 @@
     "live": "https://video.ibm.com/channel/ggNZ2kD8k2x",
     "recording": "https://storage.courtlistener.com/mp3/2026/12/16/hayes_medical_staffing_llc_appelleecross_v._amy_eichelberg_cl.mp3",
     "recording_page": "https://www.courtlistener.com/audio/108307/hayes-medical-staffing-llc-v-allison-patierno/"
-   },
-   "live_note": null
-  },
-  {
-   "id": "ca11-25-10417-2026-12-16",
-   "court": "ca11",
-   "docket": "25-10417",
-   "title": "CALVIN L. STALLWORTH, Appellee, v. WARDEN, HOLMAN CORRECTIONAL FACILITY, Appellant.",
-   "date": "2026-12-16",
-   "time_local": "15:00",
-   "tz": "America/New_York",
-   "location": "Atlanta",
-   "room": "Courtroom",
-   "origin": null,
-   "issue": null,
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca11.uscourts.gov/sites/default/files/special_hearings/25-10417_CAL_Stallworth.pdf",
-    "live": "https://video.ibm.com/channel/ggNZ2kD8k2x"
    },
    "live_note": null
   },
@@ -11140,7 +11037,9 @@
    "no_argument": false,
    "links": {
     "calendar": "https://media.cadc.uscourts.gov/calendar/calendar.php?cal=FutureDates",
-    "live": "https://media.cadc.uscourts.gov/calendar/calendar.php?cal=TodaysSitting"
+    "live": "https://media.cadc.uscourts.gov/calendar/calendar.php?cal=TodaysSitting",
+    "recording": "https://storage.courtlistener.com/mp3/2026/12/17/paul_brundage_v._robert_kennedy_jr._cl_1.mp3",
+    "recording_page": "https://www.courtlistener.com/audio/108337/paul-brundage-v-robert-kennedy-jr/"
    },
    "live_note": "Live audio from the court's Today's Sitting page (also on its YouTube channel)."
   },
@@ -15022,11 +14921,9 @@
    "room": "Courtroom 1",
    "origin": "Immigration · S. CA",
    "issue": null,
-   "notes": [
-    "10 min per side"
-   ],
+   "notes": null,
    "panel": null,
-   "no_argument": false,
+   "no_argument": true,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-01-11&loc=PAS",
     "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
@@ -15108,11 +15005,9 @@
    "room": "Courtroom 1",
    "origin": "Immigration · C. CA",
    "issue": null,
-   "notes": [
-    "10 min per side"
-   ],
+   "notes": null,
    "panel": null,
-   "no_argument": false,
+   "no_argument": true,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-01-11&loc=PAS",
     "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
@@ -18512,11 +18407,9 @@
    "room": "Courtroom 3",
    "origin": "Immigration · BIA",
    "issue": null,
-   "notes": [
-    "15 min per side"
-   ],
+   "notes": null,
    "panel": null,
-   "no_argument": false,
+   "no_argument": true,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-01-15&loc=PAS",
     "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
@@ -30788,11 +30681,9 @@
    "room": "Courtroom 1",
    "origin": "Immigration · C. CA",
    "issue": null,
-   "notes": [
-    "10 min per side"
-   ],
+   "notes": null,
    "panel": null,
-   "no_argument": false,
+   "no_argument": true,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-02-12&loc=PAS",
     "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
@@ -30949,11 +30840,9 @@
    "room": "Ste 220",
    "origin": "Immigration · BIA",
    "issue": null,
-   "notes": [
-    "10 min per side"
-   ],
+   "notes": null,
    "panel": null,
-   "no_argument": false,
+   "no_argument": true,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-02-17&loc=ELCEN",
     "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
@@ -30972,11 +30861,9 @@
    "room": "Ste 220",
    "origin": "Immigration · S. CA",
    "issue": null,
-   "notes": [
-    "10 min per side"
-   ],
+   "notes": null,
    "panel": null,
-   "no_argument": false,
+   "no_argument": true,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-02-17&loc=ELCEN",
     "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"

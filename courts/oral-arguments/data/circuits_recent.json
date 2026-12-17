@@ -1,8 +1,98 @@
 {
-  "generated_at": "2026-12-17T01:49:49+00:00",
+  "generated_at": "2026-12-17T17:57:49+00:00",
   "window_days": 10,
   "source": "CourtListener oral argument search (Free Law Project)",
   "cases": [
+    {
+      "id": "cl-108346",
+      "court": "ca6",
+      "docket": "26-3253",
+      "title": "Compound Property Mgmt v. Build Realty Inc",
+      "date": "2026-12-17",
+      "duration_sec": 1600,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/17/compound_property_mgmt_v._build_realty_inc_cl.mp3",
+      "page": "https://www.courtlistener.com/audio/108346/compound-property-management-llc-v-build-realty-inc/"
+    },
+    {
+      "id": "cl-108345",
+      "court": "ca6",
+      "docket": "26-3366",
+      "title": "Francis Murphy v. Evan McKnight",
+      "date": "2026-12-17",
+      "duration_sec": 1610,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/17/francis_murphy_v._evan_mcknight_cl.mp3",
+      "page": "https://www.courtlistener.com/audio/108345/francis-murphy-v-evan-mcknight/"
+    },
+    {
+      "id": "cl-108344",
+      "court": "ca6",
+      "docket": "25-3034",
+      "title": "Jessica Groves v. Warden Dayton Corr Inst",
+      "date": "2026-12-17",
+      "duration_sec": 2037,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/17/jessica_groves_v._warden_dayton_corr_inst_cl.mp3",
+      "page": "https://www.courtlistener.com/audio/108344/jessica-groves-v-warden-dayton-correctional-institution/"
+    },
+    {
+      "id": "cl-108343",
+      "court": "ca6",
+      "docket": "26-3066",
+      "title": "MD Auto Group LLC v. Nissan North America Inc",
+      "date": "2026-12-17",
+      "duration_sec": 1808,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/17/md_auto_group_llc_v._nissan_north_america_inc_cl.mp3",
+      "page": "https://www.courtlistener.com/audio/108343/md-auto-group-llc-v-nissan-north-america-inc/"
+    },
+    {
+      "id": "cl-108342",
+      "court": "ca6",
+      "docket": "25-1573",
+      "title": "MI v. Brian Keely",
+      "date": "2026-12-17",
+      "duration_sec": 3010,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/17/mi_v._brian_keely_cl.mp3",
+      "page": "https://www.courtlistener.com/audio/108342/mi-v-brian-keely/"
+    },
+    {
+      "id": "cl-108341",
+      "court": "ca6",
+      "docket": "26-5437",
+      "title": "Mark Whaley v. Definitive Roofing",
+      "date": "2026-12-17",
+      "duration_sec": 1959,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/17/mark_whaley_v._definitive_roofing_cl.mp3",
+      "page": "https://www.courtlistener.com/audio/108341/mark-whaley-v-definitive-roofing/"
+    },
+    {
+      "id": "cl-108339",
+      "court": "ca6",
+      "docket": "26-1296",
+      "title": "United States v. Ees Coke Battery LLC",
+      "date": "2026-12-17",
+      "duration_sec": 1941,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/17/united_states_v._ees_coke_battery_llc_cl.mp3",
+      "page": "https://www.courtlistener.com/audio/108339/united-states-v-ees-coke-battery-llc/"
+    },
+    {
+      "id": "cl-108338",
+      "court": "ca6",
+      "docket": "25-1907",
+      "title": "United States v. Sophie Toya",
+      "date": "2026-12-17",
+      "duration_sec": 1652,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/17/united_states_v._sophie_toya_cl.mp3",
+      "page": "https://www.courtlistener.com/audio/108338/united-states-v-sophie-toya/"
+    },
+    {
+      "id": "cl-108337",
+      "court": "cadc",
+      "docket": "26-5004",
+      "title": "Paul Brundage v. Robert Kennedy, Jr.",
+      "date": "2026-12-17",
+      "duration_sec": 1293,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/17/paul_brundage_v._robert_kennedy_jr._cl_1.mp3",
+      "page": "https://www.courtlistener.com/audio/108337/paul-brundage-v-robert-kennedy-jr/"
+    },
     {
       "id": "cl-108308",
       "court": "ca11",
@@ -24,6 +114,26 @@
       "page": "https://www.courtlistener.com/audio/108307/hayes-medical-staffing-llc-v-allison-patierno/"
     },
     {
+      "id": "cl-108336",
+      "court": "ca11",
+      "docket": "25-12664",
+      "title": "Rhomas Chastain v. Blue Line Solutions, LLC",
+      "date": "2026-12-16",
+      "duration_sec": 2119,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/16/rhomas_chastain_v._blue_line_solutions_llc_cl.mp3",
+      "page": "https://www.courtlistener.com/audio/108336/thomas-chastain-v-blue-line-solutions-llc/"
+    },
+    {
+      "id": "cl-108335",
+      "court": "ca11",
+      "docket": "25-10572",
+      "title": "Robert Keaton v. James Cartwright",
+      "date": "2026-12-16",
+      "duration_sec": 1638,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/16/robert_keaton_v._james_cartwright_cl.mp3",
+      "page": "https://www.courtlistener.com/audio/108335/robert-keaton-v-james-cartwright/"
+    },
+    {
       "id": "cl-108306",
       "court": "ca11",
       "docket": "25-13096",
@@ -32,6 +142,16 @@
       "duration_sec": 1995,
       "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/16/the_prudential_insurance_company_of_america_appelleecross_v._carol_cl.mp3",
       "page": "https://www.courtlistener.com/audio/108306/the-prudential-insurance-company-of-america-v-carol-gardina/"
+    },
+    {
+      "id": "cl-108334",
+      "court": "ca11",
+      "docket": "25-12636",
+      "title": "United States v. Aaron Green, Jr.",
+      "date": "2026-12-16",
+      "duration_sec": 2311,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/16/united_states_v._aaron_green_jr._cl.mp3",
+      "page": "https://www.courtlistener.com/audio/108334/united-states-v-aaron-green-jr/"
     },
     {
       "id": "cl-108310",
@@ -1062,126 +1182,6 @@
       "duration_sec": 2026,
       "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/11/united_states_v._javon_randolph_cl.mp3",
       "page": "https://www.courtlistener.com/audio/108174/united-states-v-javon-randolph/"
-    },
-    {
-      "id": "cl-108173",
-      "court": "ca4",
-      "docket": "25-4658",
-      "title": "United States v. Norman Goins, Jr.",
-      "date": "2026-12-11",
-      "duration_sec": 1751,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/11/united_states_v._norman_goins_jr._cl.mp3",
-      "page": "https://www.courtlistener.com/audio/108173/united-states-v-norman-goins-jr/"
-    },
-    {
-      "id": "cl-108172",
-      "court": "ca4",
-      "docket": "24-4121",
-      "title": "United States v. Robert Overstreet, II",
-      "date": "2026-12-11",
-      "duration_sec": 2172,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/11/united_states_v._robert_overstreet_ii_cl.mp3",
-      "page": "https://www.courtlistener.com/audio/108172/united-states-v-robert-overstreet-ii/"
-    },
-    {
-      "id": "cl-108163",
-      "court": "ca7",
-      "docket": "26-2094",
-      "title": "BBCC, LLC v. The Community of Bishops Bay L",
-      "date": "2026-12-11",
-      "duration_sec": 1788,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/11/bbcc_llc_v._the_community_of_bishops_bay_l_cl_1.mp3",
-      "page": "https://www.courtlistener.com/audio/108163/bbcc-llc-v-the-community-of-bishops-bay-l/"
-    },
-    {
-      "id": "cl-108162",
-      "court": "ca7",
-      "docket": "26-1599",
-      "title": "Dimpleben Kothari v. Director of U.S. Citizenship a",
-      "date": "2026-12-11",
-      "duration_sec": 1802,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/11/dimpleben_kothari_v._director_of_u.s._citizenship_a_cl.mp3",
-      "page": "https://www.courtlistener.com/audio/108162/dimpleben-kothari-v-director-of-us-citizenship-a/"
-    },
-    {
-      "id": "cl-108171",
-      "court": "ca9",
-      "docket": "25-2399",
-      "title": "AK Futures, LLC v. TBH Supply, LLC",
-      "date": "2026-12-11",
-      "duration_sec": 1602,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/11/ak_futures_llc_v._tbh_supply_llc_cl.mp3",
-      "page": "https://www.courtlistener.com/audio/108171/ak-futures-llc-v-tbh-supply-llc/"
-    },
-    {
-      "id": "cl-108168",
-      "court": "ca9",
-      "docket": "26-2445",
-      "title": "Intelometry, Inc. v. Calpine Energy Solutions, LLC",
-      "date": "2026-12-11",
-      "duration_sec": 2005,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/11/intelometry_inc._v._calpine_energy_solutions_llc_cl.mp3",
-      "page": "https://www.courtlistener.com/audio/108168/intelometry-inc-v-calpine-energy-solutions-llc/"
-    },
-    {
-      "id": "cl-108166",
-      "court": "ca9",
-      "docket": "24-2835",
-      "title": "One Fair Wage, Inc. v. Darden Restaurants, Inc.",
-      "date": "2026-12-11",
-      "duration_sec": 2493,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/11/one_fair_wage_inc._v._darden_restaurants_inc._cl.mp3",
-      "page": "https://www.courtlistener.com/audio/108166/one-fair-wage-inc-v-darden-restaurants-inc/"
-    },
-    {
-      "id": "cl-108164",
-      "court": "ca9",
-      "docket": "26-1667",
-      "title": "Schoenmann v. United States",
-      "date": "2026-12-11",
-      "duration_sec": 1908,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/11/schoenmann_v._united_states_cl.mp3",
-      "page": "https://www.courtlistener.com/audio/108164/schoenmann-v-united-states/"
-    },
-    {
-      "id": "cl-108170",
-      "court": "ca9",
-      "docket": "25-3419",
-      "title": "Stenhouse v. County of Los Angeles",
-      "date": "2026-12-11",
-      "duration_sec": 2095,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/11/stenhouse_v._county_of_los_angeles_cl.mp3",
-      "page": "https://www.courtlistener.com/audio/108170/stenhouse-v-county-of-los-angeles-et-al/"
-    },
-    {
-      "id": "cl-108169",
-      "court": "ca9",
-      "docket": "25-3574",
-      "title": "Travelers Property Casualty Company of America v. Liberty Mutual Fire Insurance Company",
-      "date": "2026-12-11",
-      "duration_sec": 2505,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/11/travelers_property_casualty_company_of_america_v._liberty_mutual_fire_cl.mp3",
-      "page": "https://www.courtlistener.com/audio/108169/travelers-property-casualty-company-of-america-v-liberty-mutual-fire/"
-    },
-    {
-      "id": "cl-108165",
-      "court": "ca9",
-      "docket": "25-3337",
-      "title": "Tsi Akim Maidu of Taylorsville Rancheria v. United States Department of the Interior",
-      "date": "2026-12-11",
-      "duration_sec": 2925,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/11/tsi_akim_maidu_of_taylorsville_rancheria_v._united_states_department_of_cl.mp3",
-      "page": "https://www.courtlistener.com/audio/108165/tsi-akim-maidu-of-taylorsville-rancheria-v-united-states-department-of-the/"
-    },
-    {
-      "id": "cl-108167",
-      "court": "ca9",
-      "docket": "24-7872",
-      "title": "Whyte Monkee Productions, LLC v. Netflix, Inc.",
-      "date": "2026-12-11",
-      "duration_sec": 2494,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/11/whyte_monkee_productions_llc_v._netflix_inc._cl.mp3",
-      "page": "https://www.courtlistener.com/audio/108167/whyte-monkee-productions-llc-et-al-v-netflix-inc/"
     }
   ]
 }
