@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T21:11:43+00:00",
+ "generated_at": "2026-12-17T01:53:38+00:00",
  "cases": [
   {
    "id": "dcd-26-cv-477",
@@ -263,7 +263,7 @@
     "through": "2026-10-30",
     "author": "Claude (AI)"
    },
-   "updated": "2026-12-16",
+   "updated": "2026-12-17",
    "stale": false
   },
   {
@@ -307,6 +307,18 @@
     }
    ],
    "recent": [
+    {
+     "date": "2026-12-16",
+     "entry": 343,
+     "text": "ORDER as to Michael Rabbitt, Katherine Marie Abughazaleh, Andre Martin, Brian Straw: In-person settlement conference on Hyde Amendment fees as to Michael Rabbitt, Katherine Marie Abughazaleh, Andre Martin, and Brian Straw held on 12/14/2026 and concluded. The settlement negotiations are ongoing. Counsel are to send a joint email to Magistrate Judge McShain's chambers (to Chambers_McShain@ilnd.uscourts.gov) to update on settlement negotiations as outlined at the conclusion of the settlement conference. Signed by the Honorable Heather K. McShain on 12/14/2026. Mailed notice. (axk, ) (Entered: 12…",
+     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488593/gov.uscourts.ilnd.488593.343.0.pdf"
+    },
+    {
+     "date": "2026-12-16",
+     "entry": 342,
+     "text": "ORDER as to Michael Rabbitt, Katherine Marie Abughazaleh, Andre Martin, Brian Straw: Ex parte and off-the-record telephone conference held with counsel for the United States on 12/11/2026, regarding settlement of Hyde Amendment fees. Signed by the Honorable Heather K. McShain on 12/11/2026. Mailed notice. (axk, ) (Entered: 12/16/2026)",
+     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488593/gov.uscourts.ilnd.488593.342.0.pdf"
+    },
     {
      "date": "2026-12-11",
      "entry": 341,
@@ -354,18 +366,6 @@
      "entry": 334,
      "text": "NOTICE of Motion by Darryl A. Goldberg for presentment of motion for leave to, 333 before Honorable April M. Perry on 12/2/2026 at 08:00 AM. (Goldberg, Darryl) (Entered: 12/01/2026)",
      "doc": "https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488591/gov.uscourts.ilnd.488591.334.0.pdf"
-    },
-    {
-     "date": "2026-12-01",
-     "entry": 333,
-     "text": "MOTION by USA for leave as to Michael Rabbitt, Katherine Marie Abughazaleh, Andre Martin, Catherine Sharp, Brian Straw, Joselyn Walsh Motion of Andrew S. Boutros for Leave to Intervene Presented before District Judge (Goldberg, Darryl) (Entered: 12/01/2026)",
-     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488593/gov.uscourts.ilnd.488593.333.0.pdf"
-    },
-    {
-     "date": "2026-12-01",
-     "entry": 332,
-     "text": "ATTORNEY Appearance for USA byDarryl A. Goldberg for non-party intervenor Andrew S. Boutros (Goldberg, Darryl) (Entered: 12/01/2026)",
-     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488591/gov.uscourts.ilnd.488591.332.0.pdf"
     }
    ],
    "brief": {
@@ -486,7 +486,7 @@
     "through": "2026-11-09",
     "author": "Claude (AI)"
    },
-   "updated": "2026-12-16",
+   "updated": "2026-12-17",
    "stale": false
   },
   {
@@ -721,7 +721,7 @@
     "through": "2026-11-09",
     "author": "Claude (AI)"
    },
-   "updated": "2026-12-16",
+   "updated": "2026-12-17",
    "stale": false
   },
   {
@@ -946,7 +946,7 @@
     "through": "2026-11-09",
     "author": "Claude (AI)"
    },
-   "updated": "2026-12-16",
+   "updated": "2026-12-17",
    "stale": false
   }
  ]
