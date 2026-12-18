@@ -1,5 +1,5 @@
 {
- "today": "2026-12-17",
+ "today": "2026-12-18",
  "days": [
   {
    "date": "2026-12-01",
@@ -980,17 +980,6 @@
        "nature": "Criminal",
        "natureClass": "crim",
        "origin": "Western District of Louisiana, Shreveport",
-       "perSide": 20,
-       "submitted": false,
-       "specialNote": null
-      },
-      {
-       "time": "09:00",
-       "docket": "26-20060",
-       "caption": "Houston Pilots v. Galveston-Texas City Pilots, Et Al., Appellants.",
-       "nature": "Civil",
-       "natureClass": "civ",
-       "origin": "Southern District of Texas, Houston",
        "perSide": 20,
        "submitted": false,
        "specialNote": null

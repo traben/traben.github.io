@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T00:44:15+00:00",
+ "generated_at": "2026-12-18T17:49:51+00:00",
  "cases": [
   {
    "id": "dcd-26-cv-477",
@@ -39,6 +39,12 @@
    ],
    "deadlines": [],
    "recent": [
+    {
+     "date": "2026-12-17",
+     "entry": 196,
+     "text": "MOTION for Extension of Time to File Response/Reply as to 75 First MOTION for Summary Judgment and RESPONSE IN OPPOSITION TO PLAINTIFFS RULE 15 MOTION by DC PRESERVATION LEAGUE, ALEX DICKSON, DAVE ROBERTS. (Attachments: # 1 Text of Proposed Order)(Samburg, Mark) (Entered: 12/17/2026)",
+     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289401/gov.uscourts.dcd.289401.196.0.pdf"
+    },
     {
      "date": "2026-12-17",
      "entry": 195,
@@ -92,12 +98,6 @@
      "entry": 191,
      "text": "REPLY re 185 MOTION for Leave to File (Conditionally) Supplement to Operative Complaint filed by DC PRESERVATION LEAGUE, ALEX DICKSON, DAVE ROBERTS. (See Docket Entry 187 to view document). (znmw) (Entered: 12/14/2026)",
      "doc": null
-    },
-    {
-     "date": "2026-12-11",
-     "entry": 187,
-     "text": "RESPONSE re 84 Supplemental Memorandum to Defendants' Supplemental Brief and Reply in Support of Conditional Motion for Leave to File a Supplemental Complaint filed by DC PRESERVATION LEAGUE, ALEX DICKSON, DAVE ROBERTS. (Deffebach, Anna) Modified to add link on 12/14/2026 (znmw). (Entered: 12/11/2026)",
-     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289401/gov.uscourts.dcd.289401.187.0.pdf"
     }
    ],
    "brief": {
@@ -270,7 +270,7 @@
    "judge": "April M. Perry",
    "tz": "America/Chicago",
    "links": {
-    "docket": "https://www.courtlistener.com/docket/71795281/united-states-v-abughazaleh/"
+    "docket": "https://www.courtlistener.com/docket/71795256/united-states-v-abughazaleh/"
    },
    "related": [],
    "status_note": null,
@@ -294,64 +294,64 @@
    "deadlines": [],
    "recent": [
     {
+     "date": "2026-12-17",
+     "entry": 356,
+     "text": "NOTICE of Motion by Darryl A. Goldberg for presentment of motion to seal document, 354 before Honorable April M. Perry on 1/7/2027 at 10:30 AM. (Goldberg, Darryl) (Entered: 12/17/2026)",
+     "doc": null
+    },
+    {
+     "date": "2026-12-17",
+     "entry": 355,
+     "text": "SEALED Document (Unredacted Position Paper of Intervenor Andrew S. Boutros) (Attachments: # 1 Exhibit 1, # 2 Exhibit 2)(Goldberg, Darryl) (Entered: 12/17/2026)",
+     "doc": null
+    },
+    {
+     "date": "2026-12-17",
+     "entry": 354,
+     "text": "MOTION by Andrew S. Boutros to seal document as to Michael Rabbitt, Katherine Marie Abughazaleh, Andre Martin, Catherine Sharp, Brian Straw, Joselyn Walsh Intervenor Andrew S. Boutros's Motion for Leave to File Contents of Exhibits to his Position Paper Under Seal Presented before District Judge (Goldberg, Darryl) (Entered: 12/17/2026)",
+     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488593/gov.uscourts.ilnd.488593.354.0.pdf"
+    },
+    {
+     "date": "2026-12-17",
+     "entry": 353,
+     "text": "Position Paper of Intervenor Andrew S. Boutros by Andrew S. Boutros as to Michael Rabbitt, Katherine Marie Abughazaleh, Andre Martin, Catherine Sharp, Brian Straw, Joselyn Walsh (Attachments: # 1 Exhibit 1 (redacted), # 2 Exhibit 2 (redacted))(Goldberg, Darryl) (Entered: 12/17/2026)",
+     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488591/gov.uscourts.ilnd.488591.353.0.pdf"
+    },
+    {
+     "date": "2026-12-17",
+     "entry": 352,
+     "text": "NOTICE of Motion by Stanley Edmund Woodward, Jr for presentment of motion for leave to 351 before Honorable April M. Perry on 1/19/2027 at 10:30 AM. (Woodward, Stanley) (Entered: 12/17/2026)",
+     "doc": null
+    },
+    {
+     "date": "2026-12-17",
+     "entry": 351,
+     "text": "MOTION by USA for leave as to Michael Rabbitt, Katherine Marie Abughazaleh, Andre Martin, Catherine Sharp, Brian Straw, Joselyn Walsh Presented before District Judge (Attachments: # 1 Proposed Response)(Woodward, Stanley) (Entered: 12/17/2026)",
+     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488593/gov.uscourts.ilnd.488593.351.1.pdf"
+    },
+    {
+     "date": "2026-12-17",
+     "entry": 350,
+     "text": "MOTION in response to this Court's December 3, 2026 order Presented before District Judge (Porter, Andrew) (Entered: 12/17/2026)",
+     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488593/gov.uscourts.ilnd.488593.350.0.pdf"
+    },
+    {
+     "date": "2026-12-17",
+     "entry": 349,
+     "text": "SEALED Document EXHIBIT 2 to AUSA Hogan Position Paper (#348) (Kulwin, Shelly) (Entered: 12/17/2026)",
+     "doc": null
+    },
+    {
+     "date": "2026-12-17",
+     "entry": 348,
+     "text": "BRIEF by William R. Hogan Jr as to Michael Rabbitt, Katherine Marie Abughazaleh, Andre Martin, Catherine Sharp, Brian Straw, Joselyn Walsh (Attachments: # 1 Affidavit)(Kulwin, Shelly) (Entered: 12/17/2026)",
+     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488593/gov.uscourts.ilnd.488593.348.1.pdf"
+    },
+    {
      "date": "2026-12-14",
      "entry": 343,
      "text": "ORDER as to Michael Rabbitt, Katherine Marie Abughazaleh, Andre Martin, Brian Straw: In-person settlement conference on Hyde Amendment fees as to Michael Rabbitt, Katherine Marie Abughazaleh, Andre Martin, and Brian Straw held on 12/14/2026 and concluded. The settlement negotiations are ongoing. Counsel are to send a joint email to Magistrate Judge McShain's chambers (to Chambers_McShain@ilnd.uscourts.gov) to update on settlement negotiations as outlined at the conclusion of the settlement conference. Signed by the Honorable Heather K. McShain on 12/14/2026. Mailed notice. (axk, ) (Entered: 12…",
      "doc": "https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488593/gov.uscourts.ilnd.488593.343.0.pdf"
-    },
-    {
-     "date": "2026-12-11",
-     "entry": 342,
-     "text": "ORDER as to Michael Rabbitt, Katherine Marie Abughazaleh, Andre Martin, Brian Straw: Ex parte and off-the-record telephone conference held with counsel for the United States on 12/11/2026, regarding settlement of Hyde Amendment fees. Signed by the Honorable Heather K. McShain on 12/11/2026. Mailed notice. (axk, ) (Entered: 12/16/2026)",
-     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488593/gov.uscourts.ilnd.488593.342.0.pdf"
-    },
-    {
-     "date": "2026-12-11",
-     "entry": 341,
-     "text": "NOTICE of by All Plaintiffs as to Michael Rabbitt, Katherine Marie Abughazaleh, Andre Martin, Catherine Sharp, Brian Straw, Joselyn Walsh regarding text entry,, 340 (Attachments: # 1 December 10 Submission, # 2 Declaration, # 3 Declaration)(Woodward, Stanley) (Entered: 12/11/2026)",
-     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488593/gov.uscourts.ilnd.488593.341.0.pdf"
-    },
-    {
-     "date": "2026-12-11",
-     "entry": 340,
-     "text": "MINUTE entry before the Honorable April M. Perry: The Court acknowledges receipt of a submission from the Government regarding the metadata provided to the Court with respect to the 10/14/2025 email to U.S. Attorney Boutros. There is a presumption that materials that underpin a judicial decision are open to public inspection unless they meet very specific criteria. See Baxter Intern., Inc. v. Abbott Laboratories, 297 F.3d 544, 545 (7th Cir. 2002). No such criteria appear to be present here, and therefore the Government is asked to file those materials publicly. To the extent that the Governmen…",
-     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488591/gov.uscourts.ilnd.488591.340.0.pdf"
-    },
-    {
-     "date": "2026-12-10",
-     "entry": 339,
-     "text": "NOTICE of by All Plaintiffs as to Michael Rabbitt, Katherine Marie Abughazaleh, Andre Martin, Catherine Sharp, Brian Straw, Joselyn Walsh regarding evidentiary hearing,,,, 336 (Woodward, Stanley) (Entered: 12/10/2026)",
-     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488593/gov.uscourts.ilnd.488593.339.0.pdf"
-    },
-    {
-     "date": "2026-12-07",
-     "entry": 338,
-     "text": "TRANSCRIPT OF PROCEEDINGS as to Michael Rabbitt, Katherine Marie Abughazaleh, Andre Martin, Catherine Sharp, Brian Straw, Joselyn Walsh held on 12/02/2026, before the Honorable April M. Perry. Order Number: 58688. Court Reporter Contact Information: Noreen Resendez, noreen_resendez@ilnd.uscourts.gov,312.582.5267.IMPORTANT: The transcript may be viewed at the court's public terminal or purchased through the Court Reporter/Transcriber before the deadline for Release of Transcript Restriction. After that date it may be obtained through the Court Reporter/Transcriber or PACER. For further informat…",
-     "doc": null
-    },
-    {
-     "date": "2026-12-04",
-     "entry": 337,
-     "text": "TRANSCRIPT OF PROCEEDINGS as to Michael Rabbitt, Katherine Marie Abughazaleh, Andre Martin, Catherine Sharp, Brian Straw, Joselyn Walsh held on December 2, 2026, before the Honorable April M. Perry. Order Number: 58688. Court Reporter Contact Information: Noreen Resendez, noreen_resendez@ilnd.uscourts.gov,312.582.5267.IMPORTANT: The transcript may be viewed at the court's public terminal or purchased through the Court Reporter/Transcriber before the deadline for Release of Transcript Restriction. After that date it may be obtained through the Court Reporter/Transcriber or PACER. For further in…",
-     "doc": null
-    },
-    {
-     "date": "2026-12-02",
-     "entry": 336,
-     "text": "MINUTE entry before the Honorable April M. Perry: Hearing held 12/2/2026. Intervenors U.S. Attorney Andrew Boutros, AUSA Matthew Skiba, AUSA Andres Almendarez, and AUSA William Hogan all testified. The Government is asked to submit by 12/10/2026 any written explanation for why the metadata provided to the Court indicates that the grand jury transcript email to U.S. Attorney Boutros on 10/14/2025 was \"Status: Unread\" in light of U.S. Attorney Boutros's testimony regarding the email. Finally, the Court promised the Intervenors that they would have an opportunity to present evidence in mitigation…",
-     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488591/gov.uscourts.ilnd.488591.336.0.pdf"
-    },
-    {
-     "date": "2026-12-02",
-     "entry": 335,
-     "text": "MINUTE entry before the Honorable April M. Perry: The Court grants U.S. Attorney Andrew Boutros's motion to intervene for the purposes of the evidentiary hearing scheduled for 12/2/2026 and related proceedings 333 . The Court strikes the motion presentment time of 8:00 a.m. Intervenor and counsel are to appear in chambers at 8:30 a.m. to discuss any privilege issues. Mailed notice. (jcc,) (Entered: 12/02/2026)",
-     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488593/gov.uscourts.ilnd.488593.335.0.pdf"
-    },
-    {
-     "date": "2026-12-01",
-     "entry": 334,
-     "text": "NOTICE of Motion by Darryl A. Goldberg for presentment of motion for leave to, 333 before Honorable April M. Perry on 12/2/2026 at 08:00 AM. (Goldberg, Darryl) (Entered: 12/01/2026)",
-     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488591/gov.uscourts.ilnd.488591.334.0.pdf"
     }
    ],
    "brief": {

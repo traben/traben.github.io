@@ -1,8 +1,38 @@
 {
-  "generated_at": "2026-12-18T00:40:18+00:00",
+  "generated_at": "2026-12-18T17:45:55+00:00",
   "window_days": 10,
   "source": "CourtListener oral argument search (Free Law Project)",
   "cases": [
+    {
+      "id": "cl-108381",
+      "court": "cadc",
+      "docket": "26-5021",
+      "title": "Diane Klivington v. Department of the Air Force",
+      "date": "2026-12-18",
+      "duration_sec": null,
+      "audio_mp3": null,
+      "page": "https://www.courtlistener.com/audio/108381/diane-klivington-v-department-of-the-air-force/"
+    },
+    {
+      "id": "cl-108380",
+      "court": "cadc",
+      "docket": "25-5431",
+      "title": "James Farmer v. EPA",
+      "date": "2026-12-18",
+      "duration_sec": null,
+      "audio_mp3": null,
+      "page": "https://www.courtlistener.com/audio/108380/james-farmer-v-epa/"
+    },
+    {
+      "id": "cl-108379",
+      "court": "cadc",
+      "docket": "26-1071",
+      "title": "Southern Alliance for Clean Energy v. FERC",
+      "date": "2026-12-18",
+      "duration_sec": null,
+      "audio_mp3": null,
+      "page": "https://www.courtlistener.com/audio/108379/southern-alliance-for-clean-energy-v-ferc/"
+    },
     {
       "id": "cl-108356",
       "court": "ca11",
@@ -52,6 +82,16 @@
       "duration_sec": 2038,
       "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/17/maurice_carr_v._reginald_scandrett_cl.mp3",
       "page": "https://www.courtlistener.com/audio/108352/maurice-carr-v-reginald-scandrett/"
+    },
+    {
+      "id": "cl-108375",
+      "court": "ca11",
+      "docket": "25-11247",
+      "title": "Sheina Garrison-Stewart v. Teva Pharmaceuticals USA, Inc.",
+      "date": "2026-12-17",
+      "duration_sec": 2196,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/17/sheina_garrison-stewart_v._teva_pharmaceuticals_usa_inc._cl_2.mp3",
+      "page": "https://www.courtlistener.com/audio/108375/sheina-garrison-stewart-v-teva-pharmaceuticals-usa-inc/"
     },
     {
       "id": "cl-108349",
@@ -309,8 +349,8 @@
       "docket": "25-3088",
       "title": "Shelley Hause v. City of Fayetteville, AR",
       "date": "2026-12-17",
-      "duration_sec": 1916,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/17/shelley_hause_v._city_of_fayetteville_ar_cl.mp3",
+      "duration_sec": 1645,
+      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/17/shelley_hause_v._city_of_fayetteville_ar_cl_1.mp3",
       "page": "https://www.courtlistener.com/audio/108366/shelley-hause-v-city-of-fayetteville-ar/"
     },
     {
@@ -924,26 +964,6 @@
       "page": "https://www.courtlistener.com/audio/108253/kevin-french-v-taurean-james/"
     },
     {
-      "id": "cl-108219",
-      "court": "ca6",
-      "docket": "26-3292",
-      "title": "Kiara Lott v. Recker Consulting LLC",
-      "date": "2026-12-15",
-      "duration_sec": 3383,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/15/kiara_lott_v._recker_consulting_llc_cl.mp3",
-      "page": "https://www.courtlistener.com/audio/108219/kiara-lott-v-recker-consulting-llc/"
-    },
-    {
-      "id": "cl-108218",
-      "court": "ca6",
-      "docket": "26-1376",
-      "title": "Lonnie Griffin v. FBI",
-      "date": "2026-12-15",
-      "duration_sec": 1994,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/15/lonnie_griffin_v._fbi_cl_1.mp3",
-      "page": "https://www.courtlistener.com/audio/108218/lonnie-griffin-v-fbi/"
-    },
-    {
       "id": "cl-108252",
       "court": "ca6",
       "docket": "26-1224",
@@ -952,26 +972,6 @@
       "duration_sec": 2067,
       "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/15/newpoint_advisors_corporation_v._bank_of_america_na_cl.mp3",
       "page": "https://www.courtlistener.com/audio/108252/newpoint-advisors-corporation-v-bank-of-america-na/"
-    },
-    {
-      "id": "cl-108217",
-      "court": "ca6",
-      "docket": "25-3832",
-      "title": "Ralph Gragg v. UPS Pension Plan",
-      "date": "2026-12-15",
-      "duration_sec": 2094,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/15/ralph_gragg_v._ups_pension_plan_cl.mp3",
-      "page": "https://www.courtlistener.com/audio/108217/ralph-gragg-v-ups-pension-plan/"
-    },
-    {
-      "id": "cl-108216",
-      "court": "ca6",
-      "docket": "26-1240",
-      "title": "Renee Dunigan v. Michael Thomas",
-      "date": "2026-12-15",
-      "duration_sec": 2490,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/15/renee_dunigan_v._michael_thomas_cl.mp3",
-      "page": "https://www.courtlistener.com/audio/108216/renee-dunigan-v-michael-thomas/"
     },
     {
       "id": "cl-108236",
