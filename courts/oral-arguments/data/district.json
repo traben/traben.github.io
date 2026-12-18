@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T18:01:24+00:00",
+ "generated_at": "2026-12-18T00:44:15+00:00",
  "cases": [
   {
    "id": "dcd-26-cv-477",
@@ -37,13 +37,14 @@
      "noticed": "2026-12-09"
     }
    ],
-   "deadlines": [
-    {
-     "date": "2026-12-30",
-     "what": "Should Plaintiffs wish to file a response, that response is due by 5:00 p.m. on December 30, 2026.Signed by Judge Ana C."
-    }
-   ],
+   "deadlines": [],
    "recent": [
+    {
+     "date": "2026-12-17",
+     "entry": 195,
+     "text": "STATUS REPORT re: December 9 Minute Order and Defendants' Response (193) by DC PRESERVATION LEAGUE, ALEX DICKSON, DAVE ROBERTS. (Samburg, Mark) (Entered: 12/17/2026)",
+     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289401/gov.uscourts.dcd.289401.195.0_2.pdf"
+    },
     {
      "date": "2026-12-16",
      "entry": 194,
@@ -83,7 +84,7 @@
     {
      "date": "2026-12-12",
      "entry": 188,
-     "text": "MEMORANDUM OPINION granting Plaintiffs'  176  Motion for Preliminary Injunction.  See document for details. Signed by Judge Ana C. Reyes on 12/12/2026. (lcacr3)",
+     "text": "MEMORANDUM OPINION granting Plaintiffs' 176 Motion for Preliminary Injunction. See document for details. Signed by Judge Ana C. Reyes on 12/12/2026. (lcacr3) (Entered: 12/12/2026)",
      "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289401/gov.uscourts.dcd.289401.188.0.pdf"
     },
     {
@@ -97,12 +98,6 @@
      "entry": 187,
      "text": "RESPONSE re 84 Supplemental Memorandum to Defendants' Supplemental Brief and Reply in Support of Conditional Motion for Leave to File a Supplemental Complaint filed by DC PRESERVATION LEAGUE, ALEX DICKSON, DAVE ROBERTS. (Deffebach, Anna) Modified to add link on 12/14/2026 (znmw). (Entered: 12/11/2026)",
      "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289401/gov.uscourts.dcd.289401.187.0.pdf"
-    },
-    {
-     "date": "2026-12-11",
-     "entry": 186,
-     "text": "RESPONSE TO ORDER OF THE COURT to the Court's December 9, 2026 Minute Order re 12/9/2026 Minute Order filed by JESSICA BOWRON, DOUG BURGUM, DEPARTMENT OF INTERIOR, NATIONAL PARK SERVICE. (Attachments: # 1 Exhibit Declaration of M. Fils)(Robertson, Michael) Modified event title on 12/14/2026 (znmw). (Entered: 12/11/2026)",
-     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289401/gov.uscourts.dcd.289401.186.0_1.pdf"
     }
    ],
    "brief": {
@@ -263,7 +258,7 @@
     "through": "2026-10-30",
     "author": "Claude (AI)"
    },
-   "updated": "2026-12-17",
+   "updated": "2026-12-18",
    "stale": false
   },
   {
@@ -275,7 +270,7 @@
    "judge": "April M. Perry",
    "tz": "America/Chicago",
    "links": {
-    "docket": "https://www.courtlistener.com/docket/71795256/united-states-v-abughazaleh/"
+    "docket": "https://www.courtlistener.com/docket/71795281/united-states-v-abughazaleh/"
    },
    "related": [],
    "status_note": null,
@@ -296,16 +291,7 @@
      "noticed": "2026-12-02"
     }
    ],
-   "deadlines": [
-    {
-     "date": "2026-12-17",
-     "what": "To the extent there are arguments that any Intervenor would like to make about what the Court should (or should not) do in light of the facts, the Intervenors may file written posi…"
-    },
-    {
-     "date": "2027-01-04",
-     "what": "Sharp are due by 01/04/2027."
-    }
-   ],
+   "deadlines": [],
    "recent": [
     {
      "date": "2026-12-14",
@@ -486,7 +472,7 @@
     "through": "2026-11-09",
     "author": "Claude (AI)"
    },
-   "updated": "2026-12-17",
+   "updated": "2026-12-18",
    "stale": false
   },
   {
@@ -511,12 +497,7 @@
    "status_note": null,
    "listen": null,
    "hearings": [],
-   "deadlines": [
-    {
-     "date": "2026-12-17",
-     "what": "Upon consideration of Defendants' Notice 148 and the accompanying Declaration of Jennifer Madello [148-1], the parties shall meet and confer and, by December 17, 2026, file a joint…"
-    }
-   ],
+   "deadlines": [],
    "recent": [
     {
      "date": "2026-12-17",
@@ -721,7 +702,7 @@
     "through": "2026-11-09",
     "author": "Claude (AI)"
    },
-   "updated": "2026-12-17",
+   "updated": "2026-12-18",
    "stale": false
   },
   {
@@ -946,7 +927,7 @@
     "through": "2026-11-09",
     "author": "Claude (AI)"
    },
-   "updated": "2026-12-17",
+   "updated": "2026-12-18",
    "stale": false
   }
  ]
