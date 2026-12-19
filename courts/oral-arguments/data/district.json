@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T00:37:56+00:00",
+ "generated_at": "2026-12-19T17:14:06+00:00",
  "cases": [
   {
    "id": "dcd-26-cv-477",
@@ -37,8 +37,19 @@
      "noticed": "2026-12-09"
     }
    ],
-   "deadlines": [],
+   "deadlines": [
+    {
+     "date": "2027-01-15",
+     "what": "Plaintiffs to file any motion under Federal Rule of Civil Procedure 56(d) in response to Defendants' Motion for Summary Judgment, ECF 75, on or before January 15, 2027."
+    }
+   ],
    "recent": [
+    {
+     "date": "2026-12-18",
+     "entry": null,
+     "text": "MINUTE ORDER granting 196 Motion for Extension of Time to File Response/Reply. For good cause shown, the Motion is GRANTED. The Court ORDERS Plaintiffs to file any motion under Federal Rule of Civil Procedure 56(d) in response to Defendants' Motion for Summary Judgment, ECF 75, on or before January 15, 2027. Plaintiffs are further ORDERED to file any opposition to Defendants' Motion for Summary Judgment by 30 days after either this Court's denial of Plaintiffs' Rule 56(d) motion or the completion of any discovery pursuant to it. Signed by Judge Ana C. Reyes on 12/18/2026. (lcacr3)",
+     "doc": null
+    },
     {
      "date": "2026-12-17",
      "entry": 196,
@@ -90,14 +101,8 @@
     {
      "date": "2026-12-12",
      "entry": 188,
-     "text": "MEMORANDUM OPINION granting Plaintiffs' 176 Motion for Preliminary Injunction. See document for details. Signed by Judge Ana C. Reyes on 12/12/2026. (lcacr3) (Entered: 12/12/2026)",
+     "text": "MEMORANDUM OPINION granting Plaintiffs'  176  Motion for Preliminary Injunction.  See document for details. Signed by Judge Ana C. Reyes on 12/12/2026. (lcacr3)",
      "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289401/gov.uscourts.dcd.289401.188.0.pdf"
-    },
-    {
-     "date": "2026-12-11",
-     "entry": 191,
-     "text": "REPLY re 185 MOTION for Leave to File (Conditionally) Supplement to Operative Complaint filed by DC PRESERVATION LEAGUE, ALEX DICKSON, DAVE ROBERTS. (See Docket Entry 187 to view document). (znmw) (Entered: 12/14/2026)",
-     "doc": null
     }
    ],
    "brief": {
