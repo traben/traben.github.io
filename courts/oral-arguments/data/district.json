@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T17:49:51+00:00",
+ "generated_at": "2026-12-19T00:37:56+00:00",
  "cases": [
   {
    "id": "dcd-26-cv-477",
@@ -258,7 +258,7 @@
     "through": "2026-10-30",
     "author": "Claude (AI)"
    },
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "stale": false
   },
   {
@@ -280,24 +280,26 @@
     "source": "https://www.ilnd.uscourts.gov/",
     "source_label": "Court's site"
    },
-   "hearings": [
-    {
-     "date": "2026-12-02",
-     "type": "Hearing",
-     "time": null,
-     "room": null,
-     "status": "held",
-     "public_line": false,
-     "noticed": "2026-12-02"
-    }
-   ],
+   "hearings": [],
    "deadlines": [],
    "recent": [
+    {
+     "date": "2026-12-18",
+     "entry": 358,
+     "text": "MINUTE entry before the Honorable April M. Perry: U.S. Attorney Boutros's motion to seal 354 is denied. On 11/16/2026, the Court set a schedule for the submission of potentially privileged materials and for the Government to assert its claims of privilege 317 . Intervenors were instructed that they needed to: (1) meet and confer with the Government prior to submitting any documents; and (2) explain why any potential privileges should not apply. All potentially privileged submissions were to be emailed to the Courtroom Deputy by 11/20/2026. U.S. Attorney Boutros submitted nothing in response to…",
+     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488593/gov.uscourts.ilnd.488593.358.0.pdf"
+    },
+    {
+     "date": "2026-12-18",
+     "entry": 357,
+     "text": "MINUTE entry before the Honorable April M. Perry: Motions to appear pro hac vice 344 345 346 347 are granted. Mailed notice. (jcc,) (Entered: 12/18/2026)",
+     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488593/gov.uscourts.ilnd.488593.357.0.pdf"
+    },
     {
      "date": "2026-12-17",
      "entry": 356,
      "text": "NOTICE of Motion by Darryl A. Goldberg for presentment of motion to seal document, 354 before Honorable April M. Perry on 1/7/2027 at 10:30 AM. (Goldberg, Darryl) (Entered: 12/17/2026)",
-     "doc": null
+     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488593/gov.uscourts.ilnd.488593.356.0.pdf"
     },
     {
      "date": "2026-12-17",
@@ -315,19 +317,19 @@
      "date": "2026-12-17",
      "entry": 353,
      "text": "Position Paper of Intervenor Andrew S. Boutros by Andrew S. Boutros as to Michael Rabbitt, Katherine Marie Abughazaleh, Andre Martin, Catherine Sharp, Brian Straw, Joselyn Walsh (Attachments: # 1 Exhibit 1 (redacted), # 2 Exhibit 2 (redacted))(Goldberg, Darryl) (Entered: 12/17/2026)",
-     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488591/gov.uscourts.ilnd.488591.353.0.pdf"
+     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488593/gov.uscourts.ilnd.488593.353.0.pdf"
     },
     {
      "date": "2026-12-17",
      "entry": 352,
      "text": "NOTICE of Motion by Stanley Edmund Woodward, Jr for presentment of motion for leave to 351 before Honorable April M. Perry on 1/19/2027 at 10:30 AM. (Woodward, Stanley) (Entered: 12/17/2026)",
-     "doc": null
+     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488593/gov.uscourts.ilnd.488593.352.0.pdf"
     },
     {
      "date": "2026-12-17",
      "entry": 351,
      "text": "MOTION by USA for leave as to Michael Rabbitt, Katherine Marie Abughazaleh, Andre Martin, Catherine Sharp, Brian Straw, Joselyn Walsh Presented before District Judge (Attachments: # 1 Proposed Response)(Woodward, Stanley) (Entered: 12/17/2026)",
-     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488593/gov.uscourts.ilnd.488593.351.1.pdf"
+     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488593/gov.uscourts.ilnd.488593.351.0.pdf"
     },
     {
      "date": "2026-12-17",
@@ -340,18 +342,6 @@
      "entry": 349,
      "text": "SEALED Document EXHIBIT 2 to AUSA Hogan Position Paper (#348) (Kulwin, Shelly) (Entered: 12/17/2026)",
      "doc": null
-    },
-    {
-     "date": "2026-12-17",
-     "entry": 348,
-     "text": "BRIEF by William R. Hogan Jr as to Michael Rabbitt, Katherine Marie Abughazaleh, Andre Martin, Catherine Sharp, Brian Straw, Joselyn Walsh (Attachments: # 1 Affidavit)(Kulwin, Shelly) (Entered: 12/17/2026)",
-     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488593/gov.uscourts.ilnd.488593.348.1.pdf"
-    },
-    {
-     "date": "2026-12-14",
-     "entry": 343,
-     "text": "ORDER as to Michael Rabbitt, Katherine Marie Abughazaleh, Andre Martin, Brian Straw: In-person settlement conference on Hyde Amendment fees as to Michael Rabbitt, Katherine Marie Abughazaleh, Andre Martin, and Brian Straw held on 12/14/2026 and concluded. The settlement negotiations are ongoing. Counsel are to send a joint email to Magistrate Judge McShain's chambers (to Chambers_McShain@ilnd.uscourts.gov) to update on settlement negotiations as outlined at the conclusion of the settlement conference. Signed by the Honorable Heather K. McShain on 12/14/2026. Mailed notice. (axk, ) (Entered: 12…",
-     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488593/gov.uscourts.ilnd.488593.343.0.pdf"
     }
    ],
    "brief": {
@@ -472,7 +462,7 @@
     "through": "2026-11-09",
     "author": "Claude (AI)"
    },
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "stale": false
   },
   {
@@ -499,6 +489,18 @@
    "hearings": [],
    "deadlines": [],
    "recent": [
+    {
+     "date": "2026-12-18",
+     "entry": 152,
+     "text": "NOTICE OF WITHDRAWAL OF APPEARANCE as to AMERICAN INSTITUTE OF ARCHITECTS, COALITION TO PROTECT AMERICA'S NATIONAL PARKS, COMMITTEE OF 100 ON THE FEDERAL CITY, CULTURAL LANDSCAPE FOUNDATION, DC PRESERVATION LEAGUE, NATIONAL PARKS CONSERVATION ASSOCIATION, NATIONAL TRUST FOR HISTORIC PRESERVATION IN THE UNITED STATES. Attorney Caitlin Grace McCurdy terminated. (McCurdy, Caitlin) (Entered: 12/18/2026)",
+     "doc": null
+    },
+    {
+     "date": "2026-12-18",
+     "entry": 151,
+     "text": "NOTICE OF WITHDRAWAL OF APPEARANCE as to AMERICAN INSTITUTE OF ARCHITECTS, COALITION TO PROTECT AMERICA'S NATIONAL PARKS, COMMITTEE OF 100 ON THE FEDERAL CITY, CULTURAL LANDSCAPE FOUNDATION, DC PRESERVATION LEAGUE, NATIONAL PARKS CONSERVATION ASSOCIATION, NATIONAL TRUST FOR HISTORIC PRESERVATION IN THE UNITED STATES. Attorney Charles N. Curlett, Jr terminated. (Curlett, Charles) (Entered: 12/18/2026)",
+     "doc": null
+    },
     {
      "date": "2026-12-17",
      "entry": 150,
@@ -545,18 +547,6 @@
      "date": "2026-12-09",
      "entry": null,
      "text": "USCA Case Number 26-5421 for 141 Notice of Appeal to DC Circuit Court, filed by VINCE HALEY, DONALD J. TRUMP, EXECUTIVE OFFICE OF THE PRESIDENT OF THE UNITED STATES, DOUG BURGUM, DEPARTMENT OF THE INTERIOR, NATIONAL PARK SERVICE, JESSICA BOWRON. (mg)",
-     "doc": null
-    },
-    {
-     "date": "2026-12-08",
-     "entry": 146,
-     "text": "NOTICE by JESSICA BOWRON, DOUG BURGUM, DEPARTMENT OF THE INTERIOR, EXECUTIVE OFFICE OF THE PRESIDENT OF THE UNITED STATES, VINCE HALEY, NATIONAL PARK SERVICE, DONALD J. TRUMP (Sawyer, Michael) (Entered: 12/08/2026)",
-     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289572/gov.uscourts.dcd.289572.146.0_1.pdf"
-    },
-    {
-     "date": "2026-12-08",
-     "entry": null,
-     "text": "DEPOSIT of Bond re 139 by the Kenedy Intervenors in the amount of $ 1.00, Receipt Number 213051. (zjm)",
      "doc": null
     }
    ],
@@ -702,7 +692,7 @@
     "through": "2026-11-09",
     "author": "Claude (AI)"
    },
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "stale": false
   },
   {
@@ -927,7 +917,7 @@
     "through": "2026-11-09",
     "author": "Claude (AI)"
    },
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "stale": false
   }
  ]
