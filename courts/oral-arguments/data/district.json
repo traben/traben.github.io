@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T02:46:44+00:00",
+ "generated_at": "2026-12-22T19:27:49+00:00",
  "cases": [
   {
    "id": "dcd-26-cv-477",
@@ -26,17 +26,7 @@
     "source": "https://www.dcd.uscourts.gov/public-access-teleconference-information",
     "note": "The judge decides hearing by hearing whether to open the public line; the docket says so when it's available. Recording or rebroadcasting is prohibited."
    },
-   "hearings": [
-    {
-     "date": "2026-12-09",
-     "type": "Preliminary Injunction Hearing",
-     "time": null,
-     "room": null,
-     "status": "held",
-     "public_line": false,
-     "noticed": "2026-12-09"
-    }
-   ],
+   "hearings": [],
    "deadlines": [
     {
      "date": "2027-01-15",
@@ -44,6 +34,12 @@
     }
    ],
    "recent": [
+    {
+     "date": "2026-12-22",
+     "entry": null,
+     "text": "DEPOSIT of Bond re 189 by DC PRESERVATION LEAGUE in the amount of $ 1.00, Receipt Number 213076. (zjm)",
+     "doc": null
+    },
     {
      "date": "2026-12-18",
      "entry": null,
@@ -97,12 +93,6 @@
      "entry": 189,
      "text": "ORDER granting Plaintiffs' 176 Motion for Preliminary Injunction. See document for details. Signed by Judge Ana C. Reyes on 12/12/2026. (lcacr3) (Entered: 12/12/2026)",
      "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289401/gov.uscourts.dcd.289401.189.0.pdf"
-    },
-    {
-     "date": "2026-12-12",
-     "entry": 188,
-     "text": "MEMORANDUM OPINION granting Plaintiffs' 176 Motion for Preliminary Injunction. See document for details. Signed by Judge Ana C. Reyes on 12/12/2026. (lcacr3) (Entered: 12/12/2026)",
-     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289401/gov.uscourts.dcd.289401.188.0.pdf"
     }
    ],
    "brief": {
@@ -275,7 +265,7 @@
    "judge": "April M. Perry",
    "tz": "America/Chicago",
    "links": {
-    "docket": "https://www.courtlistener.com/docket/71795281/united-states-v-abughazaleh/"
+    "docket": "https://www.courtlistener.com/docket/71795256/united-states-v-abughazaleh/"
    },
    "related": [],
    "status_note": null,
@@ -288,6 +278,12 @@
    "hearings": [],
    "deadlines": [],
    "recent": [
+    {
+     "date": "2026-12-22",
+     "entry": 361,
+     "text": "MINUTE entry before the Honorable Heather K. McShain as to Michael Rabbitt (1), Katherine Marie Abughazaleh (2), Andre Martin (3), Catherine Sharp (4), and Brian Straw (5) : Based on additional off-the-record communications with counsel, the Court now confirms that the government has reached agreements in principle to resolve the Hyde Amendment fees with Mr. Rabbit, Ms. Abughazaleh, Mr. Martin, Ms. Sharpe, and Mr. Straw. As a result, the Court strikes the in-person settlement conference with Ms. Sharp on 01/08/2027 325 . The parties are now working to finalize settlement agreements. Counsel ar…",
+     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488593/gov.uscourts.ilnd.488593.361.0.pdf"
+    },
     {
      "date": "2026-12-21",
      "entry": 360,
@@ -341,12 +337,6 @@
      "entry": 352,
      "text": "NOTICE of Motion by Stanley Edmund Woodward, Jr for presentment of motion for leave to 351 before Honorable April M. Perry on 1/19/2027 at 10:30 AM. (Woodward, Stanley) (Entered: 12/17/2026)",
      "doc": "https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488593/gov.uscourts.ilnd.488593.352.0.pdf"
-    },
-    {
-     "date": "2026-12-17",
-     "entry": 351,
-     "text": "MOTION by USA for leave as to Michael Rabbitt, Katherine Marie Abughazaleh, Andre Martin, Catherine Sharp, Brian Straw, Joselyn Walsh Presented before District Judge (Attachments: # 1 Proposed Response)(Woodward, Stanley) (Entered: 12/17/2026)",
-     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488593/gov.uscourts.ilnd.488593.351.0.pdf"
     }
    ],
    "brief": {
