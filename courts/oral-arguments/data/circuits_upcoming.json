@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T01:29:27+00:00",
+ "generated_at": "2026-12-23T19:04:38+00:00",
  "courts": [
   "ca1",
   "ca4",
@@ -900,27 +900,6 @@
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
   {
-   "id": "ca9-24-2570-2026-12-09",
-   "court": "ca9",
-   "docket": "24-2570",
-   "title": "Vikas, et al. v. Blanche",
-   "date": "2026-12-09",
-   "time_local": "09:00",
-   "tz": "America/Los_Angeles",
-   "location": "San Francisco",
-   "room": "Courtroom 3, 3rd Floor Rm 307",
-   "origin": "Immigration · N. CA",
-   "issue": null,
-   "notes": null,
-   "panel": null,
-   "no_argument": true,
-   "links": {
-    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-12-09&loc=SF",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
-   },
-   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
-  },
-  {
    "id": "ca9-24-3264-2026-12-09",
    "court": "ca9",
    "docket": "24-3264",
@@ -1017,29 +996,6 @@
    "location": "San Francisco",
    "room": "Courtroom 3, 3rd Floor Rm 307",
    "origin": "Civil · N. CA",
-   "issue": null,
-   "notes": [
-    "15 min per side"
-   ],
-   "panel": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-12-09&loc=SF",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
-   },
-   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
-  },
-  {
-   "id": "ca9-25-2505-2026-12-09",
-   "court": "ca9",
-   "docket": "25-2505",
-   "title": "Universal-Investment-Gesellschaft mbH, et al. v. Amazon.com, Inc., et al.",
-   "date": "2026-12-09",
-   "time_local": "09:00",
-   "tz": "America/Los_Angeles",
-   "location": "San Francisco",
-   "room": "Courtroom 3, 3rd Floor Rm 307",
-   "origin": "Civil · W. WA",
    "issue": null,
    "notes": [
     "15 min per side"
@@ -13250,11 +13206,9 @@
    "room": "Courtroom 1",
    "origin": "Civil · C. CA",
    "issue": null,
-   "notes": [
-    "10 min per side"
-   ],
+   "notes": null,
    "panel": null,
-   "no_argument": false,
+   "no_argument": true,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-01-14&loc=PAS",
     "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
@@ -16366,6 +16320,29 @@
     "live": "https://media.cadc.uscourts.gov/calendar/calendar.php?cal=TodaysSitting"
    },
    "live_note": "Live audio from the court's Today's Sitting page (also on its YouTube channel)."
+  },
+  {
+   "id": "ca10-26-1142-2027-01-25",
+   "court": "ca10",
+   "docket": "26-1142",
+   "title": "Mohamed v. Society for Human Resource Management",
+   "date": "2027-01-25",
+   "time_local": "12:30",
+   "tz": "America/Denver",
+   "location": "Denver, CO",
+   "room": null,
+   "origin": "CO",
+   "issue": null,
+   "notes": [
+    "Equal Employment Opportunity Commission, Amicus Curiae",
+    "(Amicus Curiae granted 5 minutes to argue in addition to the time allotted to the parties)"
+   ],
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca10.uscourts.gov/sites/ca10/files/calendar/events/January_25_2027_-_Public_Calendar_0.pdf",
+    "live": "https://www.ca10.uscourts.gov/oral-argument-live-streaming"
+   },
+   "live_note": null
   },
   {
    "id": "ca2-24-951-2027-01-25",
@@ -20914,11 +20891,9 @@
    "room": "Courtroom 1",
    "origin": "Immigration · C. CA",
    "issue": null,
-   "notes": [
-    "10 min per side"
-   ],
+   "notes": null,
    "panel": null,
-   "no_argument": false,
+   "no_argument": true,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-02-02&loc=PAS",
     "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
@@ -22138,11 +22113,9 @@
    "room": "Courtroom 1",
    "origin": "Immigration · BIA",
    "issue": null,
-   "notes": [
-    "10 min per side"
-   ],
+   "notes": null,
    "panel": null,
-   "no_argument": false,
+   "no_argument": true,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-02-03&loc=PAS",
     "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
