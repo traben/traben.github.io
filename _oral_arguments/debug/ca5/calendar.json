@@ -1157,10 +1157,495 @@
    ]
   },
   {
+   "date": "2027-02-01",
+   "notes": [],
+   "panelVisible": false,
+   "panels": [
+    {
+     "city": "New Orleans, LA",
+     "room": "East Courtroom",
+     "building": "John Minor Wisdom United States Court of Appeals Building",
+     "amPm": "a",
+     "judges": [],
+     "chief": null,
+     "notes": [],
+     "now": null,
+     "streamUrl": "https://5thcircuit.streamguys1.com/east",
+     "cases": [
+      {
+       "time": "09:00",
+       "docket": "26-50280",
+       "caption": "Adrian Conejo Arias, Et Al. v. Markwayne Mullin, Et Al., Appellants.",
+       "nature": "Habeas",
+       "natureClass": "hab",
+       "origin": "Western District of Texas, San Antonio",
+       "perSide": 20,
+       "submitted": false,
+       "specialNote": null
+      },
+      {
+       "time": "09:00",
+       "docket": "26-40199",
+       "caption": "Marflet Marine, Et Al., Appellants v. Buckeye Texas Hub.",
+       "nature": "Civil",
+       "natureClass": "civ",
+       "origin": "Southern District of Texas, Corpus Christi",
+       "perSide": 20,
+       "submitted": false,
+       "specialNote": null
+      },
+      {
+       "time": "09:00",
+       "docket": "26-10249",
+       "caption": "E.S., Et Al. v. Northwest Independent School District, Appellant.",
+       "nature": "Civil Rights",
+       "natureClass": "cr",
+       "origin": "Northern District of Texas, Fort Worth",
+       "perSide": 20,
+       "submitted": false,
+       "specialNote": null
+      },
+      {
+       "time": "09:00",
+       "docket": "26-10149",
+       "caption": "Claudio Vallejo, Appellant v. Keller Independent School District, Et Al. (Cons. w/ No. 26-10438)",
+       "nature": "Civil Rights",
+       "natureClass": "cr",
+       "origin": "Northern District of Texas, Fort Worth",
+       "perSide": 20,
+       "submitted": false,
+       "specialNote": null
+      }
+     ]
+    },
+    {
+     "city": "New Orleans, LA",
+     "room": "En Banc Courtroom",
+     "building": "John Minor Wisdom United States Court of Appeals Building",
+     "amPm": "a",
+     "judges": [],
+     "chief": null,
+     "notes": [],
+     "now": null,
+     "streamUrl": "https://5thcircuit.streamguys1.com/enbanc",
+     "cases": [
+      {
+       "time": "09:00",
+       "docket": "24-20541",
+       "caption": "2425 WL, L.L.C., Appellant v. National Bank of Kuwait, S.A.K.P., New York Branch.",
+       "nature": "Bankruptcy",
+       "natureClass": "bkr",
+       "origin": "Southern District of Texas, Houston",
+       "perSide": 20,
+       "submitted": false,
+       "specialNote": null
+      },
+      {
+       "time": "09:00",
+       "docket": "26-60084",
+       "caption": "Winco Holdings, Petitioner-Respondent v. National Labor Relations Board.",
+       "nature": "Agency",
+       "natureClass": "agc",
+       "origin": "National Labor Relations Board",
+       "perSide": 20,
+       "submitted": false,
+       "specialNote": null
+      },
+      {
+       "time": "09:00",
+       "docket": "26-40237",
+       "caption": "National Religious Broadcasters, Et Al., Appellants v. Scott Bessent, Et Al.",
+       "nature": "Civil Rights",
+       "natureClass": "cr",
+       "origin": "Eastern District of Texas, Tyler",
+       "perSide": 20,
+       "submitted": false,
+       "specialNote": null
+      },
+      {
+       "time": "09:00",
+       "docket": "25-40511",
+       "caption": "Jamin Stocker, Appellant v. TDCJ Staff, Et Al.",
+       "nature": "Civil Rights",
+       "natureClass": "cr",
+       "origin": "Southern District of Texas, Corpus Christi",
+       "perSide": 20,
+       "submitted": false,
+       "specialNote": null
+      },
+      {
+       "time": "09:00",
+       "docket": "26-10066",
+       "caption": "Vincent Doyle, Et Al., Appellants v. Combined Systems, Incorporated, Et Al.",
+       "nature": "Civil",
+       "natureClass": "civ",
+       "origin": "Northern District of Texas, Dallas",
+       "perSide": 20,
+       "submitted": false,
+       "specialNote": null
+      }
+     ]
+    },
+    {
+     "city": "Houston, TX",
+     "room": "Houston",
+     "building": "COURTROOM 11-D, BOB CASEY FEDERAL BUILDING, 515 Rusk Street, HOUSTON, TX",
+     "amPm": "a",
+     "judges": [],
+     "chief": null,
+     "notes": [],
+     "now": null,
+     "streamUrl": "https://5thcircuit.streamguys1.com/houston",
+     "cases": [
+      {
+       "time": "09:00",
+       "docket": "26-30123",
+       "caption": "Military-Veterans Advocacy, Et Al. v. Liz Murrill, Appellant-Appellee.",
+       "nature": "Civil Rights",
+       "natureClass": "cr",
+       "origin": "Middle District of Louisiana, Baton Rouge",
+       "perSide": 20,
+       "submitted": false,
+       "specialNote": null
+      },
+      {
+       "time": "09:00",
+       "docket": "25-40795",
+       "caption": "Kerry Cook v. Eddie Clark, Et Al., Appellants.",
+       "nature": "Civil Rights",
+       "natureClass": "cr",
+       "origin": "Eastern District of Texas, Tyler",
+       "perSide": 20,
+       "submitted": false,
+       "specialNote": null
+      },
+      {
+       "time": "09:00",
+       "docket": "26-10541",
+       "caption": "Estate of Alma Brown, Et Al., Appellants v. 1 Glen Hill Road Operations.",
+       "nature": "Bankruptcy",
+       "natureClass": "bkr",
+       "origin": "Northern District of Texas, Dallas",
+       "perSide": 20,
+       "submitted": false,
+       "specialNote": null
+      },
+      {
+       "time": "09:00",
+       "docket": "26-10342",
+       "caption": "Randall Ray, Et Al., Appellants v. Brown County, TX, Et Al.",
+       "nature": "Civil Rights",
+       "natureClass": "cr",
+       "origin": "Northern District of Texas, San Angelo",
+       "perSide": 20,
+       "submitted": false,
+       "specialNote": null
+      },
+      {
+       "time": "09:00",
+       "docket": "26-10376",
+       "caption": "Amanda Jacks, Et Al., Appellants v. MineArc Systems America.",
+       "nature": "Employment",
+       "natureClass": "emp",
+       "origin": "Northern District of Texas, Dallas",
+       "perSide": 20,
+       "submitted": false,
+       "specialNote": null
+      }
+     ]
+    },
+    {
+     "city": "New Orleans, LA",
+     "room": "West Courtroom",
+     "building": "John Minor Wisdom United States Court of Appeals Building",
+     "amPm": "a",
+     "judges": [],
+     "chief": null,
+     "notes": [],
+     "now": null,
+     "streamUrl": "https://5thcircuit.streamguys1.com/west",
+     "cases": [
+      {
+       "time": "09:00",
+       "docket": "25-20532",
+       "caption": "Hornblower Holdings v. Argonaut Insurance Company, Appellant.",
+       "nature": "Bankruptcy",
+       "natureClass": "bkr",
+       "origin": "Southern District of Texas, Houston",
+       "perSide": 20,
+       "submitted": false,
+       "specialNote": null
+      },
+      {
+       "time": "09:00",
+       "docket": "26-10317",
+       "caption": "Brandit Payne, Appellant v. United Parcel Service, Et Al.",
+       "nature": "Employment",
+       "natureClass": "emp",
+       "origin": "Northern District of Texas, Fort Worth",
+       "perSide": 20,
+       "submitted": false,
+       "specialNote": null
+      },
+      {
+       "time": "09:00",
+       "docket": "25-10842",
+       "caption": "USA, ex rel, Cheryl Taylor; USA v. Healthcare Associates of Texas, Appellant-Appellee.",
+       "nature": "Civil",
+       "natureClass": "civ",
+       "origin": "Northern District of Texas, Dallas",
+       "perSide": 20,
+       "submitted": false,
+       "specialNote": null
+      },
+      {
+       "time": "09:00",
+       "docket": "26-20152",
+       "caption": "Jacqueline Strain-Barrett, Appellant v. Harris County, Et Al.",
+       "nature": "Civil Rights",
+       "natureClass": "cr",
+       "origin": "Southern District of Texas, Houston",
+       "perSide": 20,
+       "submitted": false,
+       "specialNote": null
+      }
+     ]
+    }
+   ]
+  },
+  {
    "date": "2027-02-02",
    "notes": [],
    "panelVisible": false,
    "panels": [
+    {
+     "city": "New Orleans, LA",
+     "room": "East Courtroom",
+     "building": "John Minor Wisdom United States Court of Appeals Building",
+     "amPm": "a",
+     "judges": [],
+     "chief": null,
+     "notes": [],
+     "now": null,
+     "streamUrl": "https://5thcircuit.streamguys1.com/east",
+     "cases": [
+      {
+       "time": "09:00",
+       "docket": "26-50071",
+       "caption": "Wendy Davis, Et Al. v. Joeylynn Mesaros, Et Al., Appellants.",
+       "nature": "Civil Rights",
+       "natureClass": "cr",
+       "origin": "Western District of Texas, Austin",
+       "perSide": 20,
+       "submitted": false,
+       "specialNote": null
+      },
+      {
+       "time": "09:00",
+       "docket": "26-60261",
+       "caption": "Prime Communications, Petitioner-Respondent v. National Labor Relations Board.",
+       "nature": "Agency",
+       "natureClass": "agc",
+       "origin": "National Labor Relations Board",
+       "perSide": 20,
+       "submitted": false,
+       "specialNote": null
+      },
+      {
+       "time": "09:00",
+       "docket": "26-20301",
+       "caption": "USA v. John Robert Dossey, Appellant.",
+       "nature": "Criminal",
+       "natureClass": "crim",
+       "origin": "Southern District of Texas, Houston",
+       "perSide": 20,
+       "submitted": false,
+       "specialNote": null
+      }
+     ]
+    },
+    {
+     "city": "New Orleans, LA",
+     "room": "En Banc Courtroom",
+     "building": "John Minor Wisdom United States Court of Appeals Building",
+     "amPm": "a",
+     "judges": [],
+     "chief": null,
+     "notes": [],
+     "now": null,
+     "streamUrl": "https://5thcircuit.streamguys1.com/enbanc",
+     "cases": [
+      {
+       "time": "09:00",
+       "docket": "25-30694",
+       "caption": "Willie Banks, Et Al. v. St. James Parish School Board, Appellant.",
+       "nature": "Civil Rights",
+       "natureClass": "cr",
+       "origin": "Eastern District of Louisiana, New Orleans",
+       "perSide": 20,
+       "submitted": false,
+       "specialNote": null
+      },
+      {
+       "time": "09:00",
+       "docket": "26-40305",
+       "caption": "Gary Wilkinson, Appellant v. Smith County, Texas.",
+       "nature": "Civil Rights",
+       "natureClass": "cr",
+       "origin": "Eastern District of Texas, Tyler",
+       "perSide": 20,
+       "submitted": false,
+       "specialNote": null
+      },
+      {
+       "time": "09:00",
+       "docket": "26-20090",
+       "caption": "Robert Dedmon, Appellant v. Shell Exploration & Production Company, Et Al.",
+       "nature": "Employment",
+       "natureClass": "emp",
+       "origin": "Southern District of Texas, Houston",
+       "perSide": 20,
+       "submitted": false,
+       "specialNote": null
+      },
+      {
+       "time": "09:00",
+       "docket": "25-40540",
+       "caption": "Jemadari Chinua Williams, Appellant v. Joel Gauna, Et Al.",
+       "nature": "Civil Rights",
+       "natureClass": "cr",
+       "origin": "Southern District of Texas, Corpus Christi",
+       "perSide": 20,
+       "submitted": false,
+       "specialNote": null
+      }
+     ]
+    },
+    {
+     "city": "Houston, TX",
+     "room": "Houston",
+     "building": "COURTROOM 11-D, BOB CASEY FEDERAL BUILDING, 515 Rusk Street, HOUSTON, TX",
+     "amPm": "a",
+     "judges": [],
+     "chief": null,
+     "notes": [],
+     "now": null,
+     "streamUrl": "https://5thcircuit.streamguys1.com/houston",
+     "cases": [
+      {
+       "time": "09:00",
+       "docket": "25-30568",
+       "caption": "Do No Harm, Appellant v. Jeff Landry.",
+       "nature": "Civil Rights",
+       "natureClass": "cr",
+       "origin": "Western District of Louisiana, Shreveport",
+       "perSide": 20,
+       "submitted": false,
+       "specialNote": null
+      },
+      {
+       "time": "09:00",
+       "docket": "26-60053",
+       "caption": "Jamie Pittman, Appellant v. Ford Motor Company, Et Al.",
+       "nature": "Civil",
+       "natureClass": "civ",
+       "origin": "Southern District of Mississippi, Natchez",
+       "perSide": 20,
+       "submitted": false,
+       "specialNote": null
+      },
+      {
+       "time": "09:00",
+       "docket": "26-50107",
+       "caption": "Jeffery Mullins, Appellant v. Medina County, Texas.",
+       "nature": "Civil Rights",
+       "natureClass": "cr",
+       "origin": "Western District of Texas, San Antonio",
+       "perSide": 20,
+       "submitted": false,
+       "specialNote": null
+      },
+      {
+       "time": "09:00",
+       "docket": "26-20070",
+       "caption": "Don Carmichael, Et Al., Appellants v. Thomas Balke, Et Al.",
+       "nature": "Bankruptcy",
+       "natureClass": "bkr",
+       "origin": "Southern District of Texas, Houston",
+       "perSide": 20,
+       "submitted": false,
+       "specialNote": null
+      },
+      {
+       "time": "09:00",
+       "docket": "26-20210",
+       "caption": "Rheavia Rodgers, Appellant v. Yolanda Wall, Et Al.",
+       "nature": "Employment",
+       "natureClass": "emp",
+       "origin": "Southern District of Texas, Houston",
+       "perSide": 20,
+       "submitted": false,
+       "specialNote": null
+      }
+     ]
+    },
+    {
+     "city": "New Orleans, LA",
+     "room": "West Courtroom",
+     "building": "John Minor Wisdom United States Court of Appeals Building",
+     "amPm": "a",
+     "judges": [],
+     "chief": null,
+     "notes": [],
+     "now": null,
+     "streamUrl": "https://5thcircuit.streamguys1.com/west",
+     "cases": [
+      {
+       "time": "09:00",
+       "docket": "26-40260",
+       "caption": "Xiang Li, Appellant v. Alexander Sanchez, Et Al.",
+       "nature": "Habeas",
+       "natureClass": "hab",
+       "origin": "Eastern District of Texas, Lufkin",
+       "perSide": 20,
+       "submitted": false,
+       "specialNote": null
+      },
+      {
+       "time": "09:00",
+       "docket": "26-20121",
+       "caption": "Alison Welski, Appellant v. The University of Texas Health Science Center.",
+       "nature": "Civil Rights",
+       "natureClass": "cr",
+       "origin": "Southern District of Texas, Houston",
+       "perSide": 20,
+       "submitted": false,
+       "specialNote": null
+      },
+      {
+       "time": "09:00",
+       "docket": "26-20306",
+       "caption": "De'Borah Byrd, Appellant v. Devoted Health Services.",
+       "nature": "Employment",
+       "natureClass": "emp",
+       "origin": "Southern District of Texas, Houston",
+       "perSide": 20,
+       "submitted": false,
+       "specialNote": null
+      },
+      {
+       "time": "09:00",
+       "docket": "26-30180",
+       "caption": "Deenen Cone, Et Al. v. Sanofi-Aventis U.S., Et Al., Appellants.",
+       "nature": "Civil",
+       "natureClass": "civ",
+       "origin": "Eastern District of Louisiana, New Orleans",
+       "perSide": 20,
+       "submitted": false,
+       "specialNote": null
+      }
+     ]
+    },
     {
      "city": "New Orleans, LA",
      "room": "West Courtroom",
@@ -1179,6 +1664,329 @@
        "nature": "Agency",
        "natureClass": "agc",
        "origin": "Federal Communications Commission",
+       "perSide": 20,
+       "submitted": false,
+       "specialNote": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-02-03",
+   "notes": [],
+   "panelVisible": false,
+   "panels": [
+    {
+     "city": "New Orleans, LA",
+     "room": "East Courtroom",
+     "building": "John Minor Wisdom United States Court of Appeals Building",
+     "amPm": "a",
+     "judges": [],
+     "chief": null,
+     "notes": [],
+     "now": null,
+     "streamUrl": "https://5thcircuit.streamguys1.com/east",
+     "cases": [
+      {
+       "time": "09:00",
+       "docket": "26-50163",
+       "caption": "USA v. Benny Daneshjou, Appellant.",
+       "nature": "Criminal",
+       "natureClass": "crim",
+       "origin": "Western District of Texas, Austin",
+       "perSide": 20,
+       "submitted": false,
+       "specialNote": null
+      },
+      {
+       "time": "09:00",
+       "docket": "25-20365",
+       "caption": "Virginia Elizondo v. Spring Branch Independent School District, Et Al., Appellants (Cons. w/ No. 25-20508)",
+       "nature": "Civil",
+       "natureClass": "civ",
+       "origin": "Southern District of Texas, Houston",
+       "perSide": 20,
+       "submitted": false,
+       "specialNote": null
+      }
+     ]
+    },
+    {
+     "city": "New Orleans, LA",
+     "room": "En Banc Courtroom",
+     "building": "John Minor Wisdom United States Court of Appeals Building",
+     "amPm": "a",
+     "judges": [],
+     "chief": null,
+     "notes": [],
+     "now": null,
+     "streamUrl": "https://5thcircuit.streamguys1.com/enbanc",
+     "cases": [
+      {
+       "time": "09:00",
+       "docket": "25-11125",
+       "caption": "USA v. Dolly Kay Patterson, Appellant.",
+       "nature": "Criminal",
+       "natureClass": "crim",
+       "origin": "Northern District of Texas, Amarillo",
+       "perSide": 20,
+       "submitted": false,
+       "specialNote": null
+      },
+      {
+       "time": "09:00",
+       "docket": "26-10267",
+       "caption": "Pedro Nevarez, Appellant v. Amarillo National Bank, Et Al.",
+       "nature": "Civil",
+       "natureClass": "civ",
+       "origin": "Northern District of Texas, Lubbock",
+       "perSide": 20,
+       "submitted": false,
+       "specialNote": null
+      },
+      {
+       "time": "09:00",
+       "docket": "26-20263",
+       "caption": "Kashyap Patel, Appellant v. Cesare Figliuzzi.",
+       "nature": "Civil",
+       "natureClass": "civ",
+       "origin": "Southern District of Texas, Houston",
+       "perSide": 20,
+       "submitted": false,
+       "specialNote": null
+      },
+      {
+       "time": "09:00",
+       "docket": "26-30186",
+       "caption": "Michael Wearry, Appellant v. Paulette Foster, Et Al.",
+       "nature": "Civil Rights",
+       "natureClass": "cr",
+       "origin": "Middle District of Louisiana, Baton Rouge",
+       "perSide": 20,
+       "submitted": false,
+       "specialNote": null
+      }
+     ]
+    },
+    {
+     "city": "Houston, TX",
+     "room": "Houston",
+     "building": "COURTROOM 11-D, BOB CASEY FEDERAL BUILDING, 515 Rusk Street, HOUSTON, TX",
+     "amPm": "a",
+     "judges": [],
+     "chief": null,
+     "notes": [],
+     "now": null,
+     "streamUrl": "https://5thcircuit.streamguys1.com/houston",
+     "cases": [
+      {
+       "time": "09:00",
+       "docket": "26-30116",
+       "caption": "USA v. James E. Holloway, IV, Appellant.",
+       "nature": "Criminal",
+       "natureClass": "crim",
+       "origin": "Western District of Louisiana, Shreveport",
+       "perSide": 20,
+       "submitted": false,
+       "specialNote": null
+      },
+      {
+       "time": "09:00",
+       "docket": "25-60584",
+       "caption": "Alon USA, Petitioner v. United States Environmental Protection Agency, Et Al.",
+       "nature": "Agency",
+       "natureClass": "agc",
+       "origin": "Environmental Protection Agency",
+       "perSide": 20,
+       "submitted": false,
+       "specialNote": null
+      },
+      {
+       "time": "09:00",
+       "docket": "25-40786",
+       "caption": "Maria Guerra v. Alejandro Cantu, Appellant.",
+       "nature": "Employment",
+       "natureClass": "emp",
+       "origin": "Southern District of Texas, McAllen",
+       "perSide": 20,
+       "submitted": false,
+       "specialNote": null
+      },
+      {
+       "time": "09:00",
+       "docket": "25-50769",
+       "caption": "Thornton Ranch, Appellant-Appellee v. Continental Resources.",
+       "nature": "Civil",
+       "natureClass": "civ",
+       "origin": "Western District of Texas, Pecos",
+       "perSide": 20,
+       "submitted": false,
+       "specialNote": null
+      },
+      {
+       "time": "09:00",
+       "docket": "25-40835",
+       "caption": "Joe Gonzales, Appellant v. USA.",
+       "nature": "Civil",
+       "natureClass": "civ",
+       "origin": "Southern District of Texas, Corpus Christi",
+       "perSide": 20,
+       "submitted": false,
+       "specialNote": null
+      }
+     ]
+    },
+    {
+     "city": "New Orleans, LA",
+     "room": "West Courtroom",
+     "building": "John Minor Wisdom United States Court of Appeals Building",
+     "amPm": "a",
+     "judges": [],
+     "chief": null,
+     "notes": [],
+     "now": null,
+     "streamUrl": "https://5thcircuit.streamguys1.com/west",
+     "cases": [
+      {
+       "time": "09:00",
+       "docket": "26-40226",
+       "caption": "USA v. Jeffrey Kirtley Jeffers, Appellant.",
+       "nature": "Criminal",
+       "natureClass": "crim",
+       "origin": "Eastern District of Texas, Sherman",
+       "perSide": 20,
+       "submitted": false,
+       "specialNote": null
+      },
+      {
+       "time": "09:00",
+       "docket": "26-20015",
+       "caption": "USA v. Kamaiga Gholar, Appellant.",
+       "nature": "Criminal",
+       "natureClass": "crim",
+       "origin": "Southern District of Texas, Houston",
+       "perSide": 20,
+       "submitted": false,
+       "specialNote": null
+      },
+      {
+       "time": "09:00",
+       "docket": "25-40640",
+       "caption": "Green Acres Baptist Church, Et Al., Appellants v. Brotherhood Mutual Insurance Company.",
+       "nature": "Civil",
+       "natureClass": "civ",
+       "origin": "Eastern District of Texas, Tyler",
+       "perSide": 20,
+       "submitted": false,
+       "specialNote": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-02-04",
+   "notes": [],
+   "panelVisible": false,
+   "panels": [
+    {
+     "city": "New Orleans, LA",
+     "room": "East Courtroom",
+     "building": "John Minor Wisdom United States Court of Appeals Building",
+     "amPm": "a",
+     "judges": [],
+     "chief": null,
+     "notes": [],
+     "now": null,
+     "streamUrl": "https://5thcircuit.streamguys1.com/east",
+     "cases": [
+      {
+       "time": "09:00",
+       "docket": "26-60141",
+       "caption": "Leflore County Board of Supervisors, Appellant v. Meritor, Incorporated.",
+       "nature": "Civil",
+       "natureClass": "civ",
+       "origin": "Northern District of Mississippi, Greenville",
+       "perSide": 20,
+       "submitted": false,
+       "specialNote": null
+      },
+      {
+       "time": "09:00",
+       "docket": "26-20312",
+       "caption": "John Ligum v. Ted Karkus, Appellant.",
+       "nature": "Civil",
+       "natureClass": "civ",
+       "origin": "Southern District of Texas, Houston",
+       "perSide": 20,
+       "submitted": false,
+       "specialNote": null
+      },
+      {
+       "time": "09:00",
+       "docket": "26-20140",
+       "caption": "Kenneth Zimmern, Et Al., Appellants v. Lina Hidalgo, Et Al.",
+       "nature": "Civil Rights",
+       "natureClass": "cr",
+       "origin": "Southern District of Texas, Houston",
+       "perSide": 20,
+       "submitted": false,
+       "specialNote": null
+      },
+      {
+       "time": "09:00",
+       "docket": "26-50922",
+       "caption": "Texas Citizens United for the Rehabilitation of Errants, Et Al. v. Bobby Lumpkin, Appellant.",
+       "nature": "Civil Rights",
+       "natureClass": "cr",
+       "origin": "Western District of Texas, Austin",
+       "perSide": 20,
+       "submitted": false,
+       "specialNote": null
+      }
+     ]
+    },
+    {
+     "city": "New Orleans, LA",
+     "room": "En Banc Courtroom",
+     "building": "John Minor Wisdom United States Court of Appeals Building",
+     "amPm": "a",
+     "judges": [],
+     "chief": null,
+     "notes": [],
+     "now": null,
+     "streamUrl": "https://5thcircuit.streamguys1.com/enbanc",
+     "cases": [
+      {
+       "time": "09:00",
+       "docket": "25-40793",
+       "caption": "USA v. Jose Gerardo Amaro, Jr., Appellant.",
+       "nature": "Criminal",
+       "natureClass": "crim",
+       "origin": "Southern District of Texas, Laredo",
+       "perSide": 20,
+       "submitted": false,
+       "specialNote": null
+      },
+      {
+       "time": "09:00",
+       "docket": "25-50595",
+       "caption": "Las Americas Immigrant Advocacy Center, Et Al. v. Freeman Martin, Et Al., Appellants.",
+       "nature": "Civil Rights",
+       "natureClass": "cr",
+       "origin": "Western District of Texas, Austin",
+       "perSide": 20,
+       "submitted": false,
+       "specialNote": null
+      },
+      {
+       "time": "09:00",
+       "docket": "26-50344",
+       "caption": "Carlos Rivera, Appellant v. American Multi-Cinema.",
+       "nature": "Civil",
+       "natureClass": "civ",
+       "origin": "Western District of Texas, El Paso",
        "perSide": 20,
        "submitted": false,
        "specialNote": null
