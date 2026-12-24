@@ -1,0 +1,20 @@
+[
+ {
+  "statecode": "Active",
+  "ca3dev_panel": "PORTER, FREEMAN, AMBRO",
+  "ca3dev_locationtime": "Philadelphia, PA - Maris Courtroom / 9:30am",
+  "statuscode": "Active",
+  "ca3dev_casedetailid": "cd9ae8c9-95ff-f111-a2ce-001dd8095d78",
+  "ca3dev_casenumber": "26-1644",
+  "ca3dev_caption": "G. C. et al  v. Capital School District"
+ },
+ {
+  "statecode": "Active",
+  "ca3dev_panel": "PORTER, FREEMAN, AMBRO",
+  "ca3dev_locationtime": "Philadelphia, PA - Maris Courtroom / 9:30am",
+  "statuscode": "Active",
+  "ca3dev_casedetailid": "6bdcd4c6-95ff-f111-a2ce-001dd806e7c1",
+  "ca3dev_casenumber": "26-2920",
+  "ca3dev_caption": "USA v. Jihad Marshall et al"
+ }
+]

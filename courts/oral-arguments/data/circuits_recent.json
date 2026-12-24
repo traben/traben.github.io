@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T01:31:45+00:00",
+  "generated_at": "2026-12-24T18:49:11+00:00",
   "window_days": 10,
   "source": "CourtListener oral argument search (Free Law Project)",
   "cases": [
@@ -934,146 +934,6 @@
       "page": "https://www.courtlistener.com/audio/108317/united-states-v-steve-simon/"
     },
     {
-      "id": "cl-108225",
-      "court": "ca11",
-      "docket": "25-10973",
-      "title": "Carl Charles v. Attorney General State of Alabama",
-      "date": "2026-12-15",
-      "duration_sec": 3378,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/15/carl_charles_v._attorney_general_state_of_alabama_cl.mp3",
-      "page": "https://www.courtlistener.com/audio/108225/carl-charles-v-attorney-general-state-of-alabama/"
-    },
-    {
-      "id": "cl-108224",
-      "court": "ca11",
-      "docket": "25-13187",
-      "title": "Liberty Mutual Fire Insurance Company v. Red Roof Inns, Inc.",
-      "date": "2026-12-15",
-      "duration_sec": 2116,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/15/liberty_mutual_fire_insurance_company_v._red_roof_inns_inc._cl.mp3",
-      "page": "https://www.courtlistener.com/audio/108224/liberty-mutual-fire-insurance-company-v-red-roof-inns-inc/"
-    },
-    {
-      "id": "cl-108223",
-      "court": "ca11",
-      "docket": "25-13731",
-      "title": "Noach Newman v. The Associated Press",
-      "date": "2026-12-15",
-      "duration_sec": 3195,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/15/noach_newman_v._the_associated_press_cl.mp3",
-      "page": "https://www.courtlistener.com/audio/108223/noach-newman-v-the-associated-press/"
-    },
-    {
-      "id": "cl-108227",
-      "court": "ca11",
-      "docket": "25-10697",
-      "title": "Novo Nordisk Inc. v. Live Well Drugstore, LLC (Consolidated with 25-10783, Novo Nordisk Inc. v. Wells Pharmacy Network, LLC)",
-      "date": "2026-12-15",
-      "duration_sec": 2565,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/15/novo_nordisk_inc._v._live_well_drugstore_llc_consolidated_with_cl.mp3",
-      "page": "https://www.courtlistener.com/audio/108227/novo-nordisk-inc-v-live-well-drugstore-llc/"
-    },
-    {
-      "id": "cl-108226",
-      "court": "ca11",
-      "docket": "25-13473",
-      "title": "Packers Sanitation Services, Inc., Ltd. v. U.S. Occupational Safety and Health Review Commission",
-      "date": "2026-12-15",
-      "duration_sec": 2103,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/15/packers_sanitation_services_inc._ltd._v._u.s._occupational_safety_and_cl.mp3",
-      "page": "https://www.courtlistener.com/audio/108226/packers-sanitation-services-inc-ltd-v-us-occupational-safety-and/"
-    },
-    {
-      "id": "cl-108222",
-      "court": "ca11",
-      "docket": "25-13863",
-      "title": "Philip Morris USA Inc. v. U.S. Food and Drug Administration",
-      "date": "2026-12-15",
-      "duration_sec": 3605,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/15/philip_morris_usa_inc._v._u.s._food_and_drug_administration_cl.mp3",
-      "page": "https://www.courtlistener.com/audio/108222/philip-morris-usa-inc-v-us-food-and-drug-administration/"
-    },
-    {
-      "id": "cl-108221",
-      "court": "ca11",
-      "docket": "25-11920",
-      "title": "United States v. Nnamdi Mgbodile",
-      "date": "2026-12-15",
-      "duration_sec": 1590,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/15/united_states_v._nnamdi_mgbodile_cl.mp3",
-      "page": "https://www.courtlistener.com/audio/108221/united-states-v-nnamdi-mgbodile/"
-    },
-    {
-      "id": "cl-108235",
-      "court": "ca2",
-      "docket": "26-1096",
-      "title": "Akhtar v. Aggarwala",
-      "date": "2026-12-15",
-      "duration_sec": 550,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/15/akhtar_v._aggarwala_cl.mp3",
-      "page": "https://www.courtlistener.com/audio/108235/akhtar-v-aggarwala/"
-    },
-    {
-      "id": "cl-108234",
-      "court": "ca2",
-      "docket": "26-263",
-      "title": "Epps v. City of Buffalo",
-      "date": "2026-12-15",
-      "duration_sec": 1152,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/15/epps_v._city_of_buffalo_cl.mp3",
-      "page": "https://www.courtlistener.com/audio/108234/epps-v-city-of-buffalo/"
-    },
-    {
-      "id": "cl-108233",
-      "court": "ca2",
-      "docket": "25-2410",
-      "title": "Griffin v. Jacobi Medical Center",
-      "date": "2026-12-15",
-      "duration_sec": 751,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/15/griffin_v._jacobi_medical_center_cl.mp3",
-      "page": "https://www.courtlistener.com/audio/108233/griffin-v-jacobi-medical-center/"
-    },
-    {
-      "id": "cl-108232",
-      "court": "ca2",
-      "docket": "26-3246 mtn",
-      "title": "In Re: Garyl Alexis",
-      "date": "2026-12-15",
-      "duration_sec": 965,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/15/in_re_garyl_alexis_cl.mp3",
-      "page": "https://www.courtlistener.com/audio/108232/in-re-garyl-alexis/"
-    },
-    {
-      "id": "cl-108231",
-      "court": "ca2",
-      "docket": "26-2730",
-      "title": "In Re: United States of America",
-      "date": "2026-12-15",
-      "duration_sec": 1714,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/15/in_re_united_states_of_america_cl.mp3",
-      "page": "https://www.courtlistener.com/audio/108231/in-re-united-states-of-america/"
-    },
-    {
-      "id": "cl-108230",
-      "court": "ca2",
-      "docket": "25-2381",
-      "title": "Staley v. Four Seasons Hotels and Resorts",
-      "date": "2026-12-15",
-      "duration_sec": 2448,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/15/staley_v._four_seasons_hotels_and_resorts_cl.mp3",
-      "page": "https://www.courtlistener.com/audio/108230/staley-v-four-seasons-hotels-and-resorts/"
-    },
-    {
-      "id": "cl-108229",
-      "court": "ca2",
-      "docket": "26-866",
-      "title": "Telephone Science Corporation v. Synchrony Financial",
-      "date": "2026-12-15",
-      "duration_sec": 1086,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/15/telephone_science_corporation_v._synchrony_financial_cl.mp3",
-      "page": "https://www.courtlistener.com/audio/108229/telephone-science-corporation-v-synchrony-financial/"
-    },
-    {
       "id": "cl-108291",
       "court": "ca3",
       "docket": "26-1073, 26-1287",
@@ -1164,16 +1024,6 @@
       "page": "https://www.courtlistener.com/audio/108252/newpoint-advisors-corporation-v-bank-of-america-na/"
     },
     {
-      "id": "cl-108236",
-      "court": "ca6",
-      "docket": "26-5325",
-      "title": "Tyler Schirmer v. Powell Co KY Detention Center",
-      "date": "2026-12-15",
-      "duration_sec": 1894,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/15/tyler_schirmer_v._powell_co_ky_detention_center_cl.mp3",
-      "page": "https://www.courtlistener.com/audio/108236/tyler-schirmer-v-powell-county-ky-detention-center/"
-    },
-    {
       "id": "cl-108251",
       "court": "ca6",
       "docket": "25-3650",
@@ -1222,46 +1072,6 @@
       "duration_sec": 1030,
       "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/15/united_states_v._joseph_garza_cl.mp3",
       "page": "https://www.courtlistener.com/audio/108241/united-states-v-joseph-garza/"
-    },
-    {
-      "id": "cl-108240",
-      "court": "ca7",
-      "docket": "24-1918",
-      "title": "United States v. Nathan Keosackdy",
-      "date": "2026-12-15",
-      "duration_sec": 505,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/15/united_states_v._nathan_keosackdy_cl.mp3",
-      "page": "https://www.courtlistener.com/audio/108240/united-states-v-nathan-keosackdy/"
-    },
-    {
-      "id": "cl-108239",
-      "court": "ca7",
-      "docket": "26-1739",
-      "title": "United States v. Robert Trammell",
-      "date": "2026-12-15",
-      "duration_sec": 1296,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/15/united_states_v._robert_trammell_cl.mp3",
-      "page": "https://www.courtlistener.com/audio/108239/united-states-v-robert-trammell/"
-    },
-    {
-      "id": "cl-108238",
-      "court": "ca7",
-      "docket": "26-1089",
-      "title": "United States v. Rodrigo Castro-Molina",
-      "date": "2026-12-15",
-      "duration_sec": 1369,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/15/united_states_v._rodrigo_castro-molina_cl.mp3",
-      "page": "https://www.courtlistener.com/audio/108238/united-states-v-rodrigo-castro-molina/"
-    },
-    {
-      "id": "cl-108237",
-      "court": "ca7",
-      "docket": "25-2588",
-      "title": "United States v. Samuel Jackson",
-      "date": "2026-12-15",
-      "duration_sec": 1117,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/15/united_states_v._samuel_jackson_cl.mp3",
-      "page": "https://www.courtlistener.com/audio/108237/united-states-v-samuel-jackson/"
     },
     {
       "id": "cl-108268",
@@ -1342,16 +1152,6 @@
       "duration_sec": 3262,
       "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/15/l._t._v._united_states_immigration_and_customs_enforcement_cl.mp3",
       "page": "https://www.courtlistener.com/audio/108245/l-t-et-al-v-united-states-immigration-and-customs-enforcement-et-al/"
-    },
-    {
-      "id": "cl-108228",
-      "court": "cadc",
-      "docket": "25-3081",
-      "title": "United States v. Lamont Johnson",
-      "date": "2026-12-15",
-      "duration_sec": 3089,
-      "audio_mp3": "https://storage.courtlistener.com/mp3/2026/12/15/united_states_v._lamont_johnson_cl.mp3",
-      "page": "https://www.courtlistener.com/audio/108228/united-states-v-lamont-johnson/"
     },
     {
       "id": "cl-108273",

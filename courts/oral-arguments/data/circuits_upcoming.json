@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T01:33:53+00:00",
+ "generated_at": "2026-12-24T18:51:39+00:00",
  "courts": [
   "ca1",
   "ca4",
@@ -3217,9 +3217,7 @@
    "links": {
     "calendar": "https://media.ca7.uscourts.gov/cgi-bin/oralArgCal/getOralArgCalendar.pl?DateKey=2026-12-15&CourtRoom=both",
     "live": "https://www.youtube.com/channel/UCWvXsHlWdsIJHy3R_znCUsA/streams",
-    "docket": "https://ecf.ca7.uscourts.gov/n/beam/servlet/TransportRoom?servlet=CaseSummary.jsp&caseNum=25-2588&incOrigDkt=Y&incDktEntries=Y",
-    "recording": "https://storage.courtlistener.com/mp3/2026/12/15/united_states_v._samuel_jackson_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/108237/united-states-v-samuel-jackson/"
+    "docket": "https://ecf.ca7.uscourts.gov/n/beam/servlet/TransportRoom?servlet=CaseSummary.jsp&caseNum=25-2588&incOrigDkt=Y&incDktEntries=Y"
    },
    "live_note": "The 7th Circuit streams arguments live on YouTube."
   },
@@ -3325,9 +3323,7 @@
    "links": {
     "calendar": "https://media.ca7.uscourts.gov/cgi-bin/oralArgCal/getOralArgCalendar.pl?DateKey=2026-12-15&CourtRoom=both",
     "live": "https://www.youtube.com/channel/UCWvXsHlWdsIJHy3R_znCUsA/streams",
-    "docket": "https://ecf.ca7.uscourts.gov/n/beam/servlet/TransportRoom?servlet=CaseSummary.jsp&caseNum=26-1089&incOrigDkt=Y&incDktEntries=Y",
-    "recording": "https://storage.courtlistener.com/mp3/2026/12/15/united_states_v._rodrigo_castro-molina_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/108238/united-states-v-rodrigo-castro-molina/"
+    "docket": "https://ecf.ca7.uscourts.gov/n/beam/servlet/TransportRoom?servlet=CaseSummary.jsp&caseNum=26-1089&incOrigDkt=Y&incDktEntries=Y"
    },
    "live_note": "The 7th Circuit streams arguments live on YouTube."
   },
@@ -3352,9 +3348,7 @@
    "links": {
     "calendar": "https://media.ca7.uscourts.gov/cgi-bin/oralArgCal/getOralArgCalendar.pl?DateKey=2026-12-15&CourtRoom=both",
     "live": "https://www.youtube.com/channel/UCWvXsHlWdsIJHy3R_znCUsA/streams",
-    "docket": "https://ecf.ca7.uscourts.gov/n/beam/servlet/TransportRoom?servlet=CaseSummary.jsp&caseNum=26-1739&incOrigDkt=Y&incDktEntries=Y",
-    "recording": "https://storage.courtlistener.com/mp3/2026/12/15/united_states_v._robert_trammell_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/108239/united-states-v-robert-trammell/"
+    "docket": "https://ecf.ca7.uscourts.gov/n/beam/servlet/TransportRoom?servlet=CaseSummary.jsp&caseNum=26-1739&incOrigDkt=Y&incDktEntries=Y"
    },
    "live_note": "The 7th Circuit streams arguments live on YouTube."
   },
@@ -8318,6 +8312,90 @@
    "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
   },
   {
+   "id": "ca3-25-1069-2027-01-11",
+   "court": "ca3",
+   "docket": "25-1069",
+   "title": "Trecom Systems Group Inc v. MJ Freeway LLC et al",
+   "date": "2027-01-11",
+   "time_local": null,
+   "tz": "America/New_York",
+   "location": "Philadelphia, PA",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": "Porter, Chung, Ambro",
+   "no_argument": true,
+   "links": {
+    "calendar": "https://ca03portal.powerappsportals.us/Oral-Argument-Summary/?id=1b5cb475-f6fe-f111-a2ce-001dd806e7c1&hrngDt=2027-01-11",
+    "live": "https://www.youtube.com/channel/UCLSXp4JMYiFc7BHD_ln3d-w"
+   },
+   "live_note": "The 3rd Circuit streams argument audio live on YouTube."
+  },
+  {
+   "id": "ca3-25-3011-2027-01-11",
+   "court": "ca3",
+   "docket": "25-3011",
+   "title": "Joseph Mangan et al v. Hanover Area School District et al",
+   "date": "2027-01-11",
+   "time_local": null,
+   "tz": "America/New_York",
+   "location": "Philadelphia, PA",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": "Porter, Chung, Ambro",
+   "no_argument": true,
+   "links": {
+    "calendar": "https://ca03portal.powerappsportals.us/Oral-Argument-Summary/?id=1b5cb475-f6fe-f111-a2ce-001dd806e7c1&hrngDt=2027-01-11",
+    "live": "https://www.youtube.com/channel/UCLSXp4JMYiFc7BHD_ln3d-w"
+   },
+   "live_note": "The 3rd Circuit streams argument audio live on YouTube."
+  },
+  {
+   "id": "ca3-25-3279-2027-01-11",
+   "court": "ca3",
+   "docket": "25-3279",
+   "title": "Wilbert Hart v. Pamela Hart et al",
+   "date": "2027-01-11",
+   "time_local": null,
+   "tz": "America/New_York",
+   "location": "Philadelphia, PA",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": "Porter, Chung, Ambro",
+   "no_argument": true,
+   "links": {
+    "calendar": "https://ca03portal.powerappsportals.us/Oral-Argument-Summary/?id=1b5cb475-f6fe-f111-a2ce-001dd806e7c1&hrngDt=2027-01-11",
+    "live": "https://www.youtube.com/channel/UCLSXp4JMYiFc7BHD_ln3d-w"
+   },
+   "live_note": "The 3rd Circuit streams argument audio live on YouTube."
+  },
+  {
+   "id": "ca3-26-1017-2027-01-11",
+   "court": "ca3",
+   "docket": "26-1017",
+   "title": "USA v. Jeremy Pauley",
+   "date": "2027-01-11",
+   "time_local": null,
+   "tz": "America/New_York",
+   "location": "Philadelphia, PA",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": "Porter, Chung, Ambro",
+   "no_argument": true,
+   "links": {
+    "calendar": "https://ca03portal.powerappsportals.us/Oral-Argument-Summary/?id=1b5cb475-f6fe-f111-a2ce-001dd806e7c1&hrngDt=2027-01-11",
+    "live": "https://www.youtube.com/channel/UCLSXp4JMYiFc7BHD_ln3d-w"
+   },
+   "live_note": "The 3rd Circuit streams argument audio live on YouTube."
+  },
+  {
    "id": "ca5-26-60126-2027-01-11",
    "court": "ca5",
    "docket": "26-60126",
@@ -9202,6 +9280,216 @@
     "live": "https://ww2.ca2.uscourts.gov/court.html"
    },
    "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca3-25-1049-2027-01-12",
+   "court": "ca3",
+   "docket": "25-1049",
+   "title": "USA v. Alden Leeds Inc et al",
+   "date": "2027-01-12",
+   "time_local": null,
+   "tz": "America/New_York",
+   "location": "Philadelphia, PA",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": "Porter, Freeman, Ambro",
+   "no_argument": true,
+   "links": {
+    "calendar": "https://ca03portal.powerappsportals.us/Oral-Argument-Summary/?id=1a5cb475-f6fe-f111-a2ce-001dd806e7c1&hrngDt=2027-01-12",
+    "live": "https://www.youtube.com/channel/UCLSXp4JMYiFc7BHD_ln3d-w"
+   },
+   "live_note": "The 3rd Circuit streams argument audio live on YouTube."
+  },
+  {
+   "id": "ca3-25-2525-2027-01-12",
+   "court": "ca3",
+   "docket": "25-2525",
+   "title": "USA v. Ivory Cousins",
+   "date": "2027-01-12",
+   "time_local": null,
+   "tz": "America/New_York",
+   "location": "Philadelphia, PA",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": "Porter, Chung, Ambro",
+   "no_argument": true,
+   "links": {
+    "calendar": "https://ca03portal.powerappsportals.us/Oral-Argument-Summary/?id=1a5cb475-f6fe-f111-a2ce-001dd806e7c1&hrngDt=2027-01-12",
+    "live": "https://www.youtube.com/channel/UCLSXp4JMYiFc7BHD_ln3d-w"
+   },
+   "live_note": "The 3rd Circuit streams argument audio live on YouTube."
+  },
+  {
+   "id": "ca3-25-3029-2027-01-12",
+   "court": "ca3",
+   "docket": "25-3029",
+   "title": "Jordan Brown v. Janice Wilson et al",
+   "date": "2027-01-12",
+   "time_local": null,
+   "tz": "America/New_York",
+   "location": "Philadelphia, PA",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": "Porter, Chung, Ambro",
+   "no_argument": true,
+   "links": {
+    "calendar": "https://ca03portal.powerappsportals.us/Oral-Argument-Summary/?id=1a5cb475-f6fe-f111-a2ce-001dd806e7c1&hrngDt=2027-01-12",
+    "live": "https://www.youtube.com/channel/UCLSXp4JMYiFc7BHD_ln3d-w"
+   },
+   "live_note": "The 3rd Circuit streams argument audio live on YouTube."
+  },
+  {
+   "id": "ca3-26-1499-2027-01-12",
+   "court": "ca3",
+   "docket": "26-1499",
+   "title": "Kim Gunter v. Drexel University",
+   "date": "2027-01-12",
+   "time_local": null,
+   "tz": "America/New_York",
+   "location": "Philadelphia, PA",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": "Porter, Chung, Ambro",
+   "no_argument": true,
+   "links": {
+    "calendar": "https://ca03portal.powerappsportals.us/Oral-Argument-Summary/?id=1a5cb475-f6fe-f111-a2ce-001dd806e7c1&hrngDt=2027-01-12",
+    "live": "https://www.youtube.com/channel/UCLSXp4JMYiFc7BHD_ln3d-w"
+   },
+   "live_note": "The 3rd Circuit streams argument audio live on YouTube."
+  },
+  {
+   "id": "ca3-26-1511-2027-01-12",
+   "court": "ca3",
+   "docket": "26-1511",
+   "title": "USA v. Darnell Ney",
+   "date": "2027-01-12",
+   "time_local": null,
+   "tz": "America/New_York",
+   "location": "Philadelphia, PA",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": "Porter, Chung, Ambro",
+   "no_argument": true,
+   "links": {
+    "calendar": "https://ca03portal.powerappsportals.us/Oral-Argument-Summary/?id=1a5cb475-f6fe-f111-a2ce-001dd806e7c1&hrngDt=2027-01-12",
+    "live": "https://www.youtube.com/channel/UCLSXp4JMYiFc7BHD_ln3d-w"
+   },
+   "live_note": "The 3rd Circuit streams argument audio live on YouTube."
+  },
+  {
+   "id": "ca3-26-1865-2027-01-12",
+   "court": "ca3",
+   "docket": "26-1865",
+   "title": "Jaroslawicz et al v. M&T Bank Corp et al",
+   "date": "2027-01-12",
+   "time_local": null,
+   "tz": "America/New_York",
+   "location": "Philadelphia, PA",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": "Porter, Chung, Ambro",
+   "no_argument": true,
+   "links": {
+    "calendar": "https://ca03portal.powerappsportals.us/Oral-Argument-Summary/?id=1a5cb475-f6fe-f111-a2ce-001dd806e7c1&hrngDt=2027-01-12",
+    "live": "https://www.youtube.com/channel/UCLSXp4JMYiFc7BHD_ln3d-w"
+   },
+   "live_note": "The 3rd Circuit streams argument audio live on YouTube."
+  },
+  {
+   "id": "ca3-25-2230-2027-01-12",
+   "court": "ca3",
+   "docket": "25-2230",
+   "title": "Yusef Salaam et al v. Donald Trump",
+   "date": "2027-01-12",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Philadelphia, PA",
+   "room": "Maris Courtroom",
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": "Porter, Chung, Ambro",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://ca03portal.powerappsportals.us/Oral-Argument-Summary/?id=1a5cb475-f6fe-f111-a2ce-001dd806e7c1&hrngDt=2027-01-12",
+    "live": "https://www.youtube.com/channel/UCLSXp4JMYiFc7BHD_ln3d-w"
+   },
+   "live_note": "The 3rd Circuit streams argument audio live on YouTube."
+  },
+  {
+   "id": "ca3-26-1501-2027-01-12",
+   "court": "ca3",
+   "docket": "26-1501",
+   "title": "Greystone Mortgage Inc et al v. Equifax Workforce Solutions",
+   "date": "2027-01-12",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Philadelphia, PA",
+   "room": "Maris Courtroom",
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": "Porter, Chung, Ambro",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://ca03portal.powerappsportals.us/Oral-Argument-Summary/?id=1a5cb475-f6fe-f111-a2ce-001dd806e7c1&hrngDt=2027-01-12",
+    "live": "https://www.youtube.com/channel/UCLSXp4JMYiFc7BHD_ln3d-w"
+   },
+   "live_note": "The 3rd Circuit streams argument audio live on YouTube."
+  },
+  {
+   "id": "ca3-26-1671-2027-01-12",
+   "court": "ca3",
+   "docket": "26-1671",
+   "title": "Anjie Hughes v. Malachi Schmidt et al",
+   "date": "2027-01-12",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Philadelphia, PA",
+   "room": "Maris Courtroom",
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": "Porter, Chung, Ambro",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://ca03portal.powerappsportals.us/Oral-Argument-Summary/?id=1a5cb475-f6fe-f111-a2ce-001dd806e7c1&hrngDt=2027-01-12",
+    "live": "https://www.youtube.com/channel/UCLSXp4JMYiFc7BHD_ln3d-w"
+   },
+   "live_note": "The 3rd Circuit streams argument audio live on YouTube."
+  },
+  {
+   "id": "ca3-25-1272-2027-01-12",
+   "court": "ca3",
+   "docket": "25-1272",
+   "title": "USA v. Alden Leeds Inc et al",
+   "date": "2027-01-12",
+   "time_local": "13:30",
+   "tz": "America/New_York",
+   "location": "Philadelphia, PA",
+   "room": "Maris Courtroom",
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": "Porter, Freeman, Ambro",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://ca03portal.powerappsportals.us/Oral-Argument-Summary/?id=1a5cb475-f6fe-f111-a2ce-001dd806e7c1&hrngDt=2027-01-12",
+    "live": "https://www.youtube.com/channel/UCLSXp4JMYiFc7BHD_ln3d-w"
+   },
+   "live_note": "The 3rd Circuit streams argument audio live on YouTube."
   },
   {
    "id": "ca8-25-2363-2027-01-12",
@@ -10186,6 +10474,48 @@
    "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
   },
   {
+   "id": "ca3-26-1644-2027-01-13",
+   "court": "ca3",
+   "docket": "26-1644",
+   "title": "G. C. et al v. Capital School District",
+   "date": "2027-01-13",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Philadelphia, PA",
+   "room": "Maris Courtroom",
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": "Porter, Freeman, Ambro",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://ca03portal.powerappsportals.us/Oral-Argument-Summary/?id=5aa82abe-95ff-f111-a2ce-001dd8095dfc&hrngDt=2027-01-13",
+    "live": "https://www.youtube.com/channel/UCLSXp4JMYiFc7BHD_ln3d-w"
+   },
+   "live_note": "The 3rd Circuit streams argument audio live on YouTube."
+  },
+  {
+   "id": "ca3-26-2920-2027-01-13",
+   "court": "ca3",
+   "docket": "26-2920",
+   "title": "USA v. Jihad Marshall et al",
+   "date": "2027-01-13",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Philadelphia, PA",
+   "room": "Maris Courtroom",
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": "Porter, Freeman, Ambro",
+   "no_argument": false,
+   "links": {
+    "calendar": "https://ca03portal.powerappsportals.us/Oral-Argument-Summary/?id=5aa82abe-95ff-f111-a2ce-001dd8095dfc&hrngDt=2027-01-13",
+    "live": "https://www.youtube.com/channel/UCLSXp4JMYiFc7BHD_ln3d-w"
+   },
+   "live_note": "The 3rd Circuit streams argument audio live on YouTube."
+  },
+  {
    "id": "ca8-25-1364-2027-01-13",
    "court": "ca8",
    "docket": "25-1364",
@@ -10685,11 +11015,9 @@
    "room": "Courtroom 3",
    "origin": "Civil · C. CA",
    "issue": null,
-   "notes": [
-    "15 min per side"
-   ],
+   "notes": null,
    "panel": null,
-   "no_argument": false,
+   "no_argument": true,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-01-13&loc=PAS",
     "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
@@ -11074,6 +11402,111 @@
     "live": "https://ww2.ca2.uscourts.gov/court.html"
    },
    "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
+  },
+  {
+   "id": "ca3-25-2810-2027-01-14",
+   "court": "ca3",
+   "docket": "25-2810",
+   "title": "USA v. Hector Alvarez",
+   "date": "2027-01-14",
+   "time_local": null,
+   "tz": "America/New_York",
+   "location": "Philadelphia, PA",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": "Porter, Freeman, Ambro",
+   "no_argument": true,
+   "links": {
+    "calendar": "https://ca03portal.powerappsportals.us/Oral-Argument-Summary/?id=7decf0bd-95ff-f111-a2ce-001dd8095d78&hrngDt=2027-01-14",
+    "live": "https://www.youtube.com/channel/UCLSXp4JMYiFc7BHD_ln3d-w"
+   },
+   "live_note": "The 3rd Circuit streams argument audio live on YouTube."
+  },
+  {
+   "id": "ca3-26-1209-2027-01-14",
+   "court": "ca3",
+   "docket": "26-1209",
+   "title": "Ruth Charles v. County of Lycoming et al",
+   "date": "2027-01-14",
+   "time_local": null,
+   "tz": "America/New_York",
+   "location": "Philadelphia, PA",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": "Porter, Freeman, Ambro",
+   "no_argument": true,
+   "links": {
+    "calendar": "https://ca03portal.powerappsportals.us/Oral-Argument-Summary/?id=7decf0bd-95ff-f111-a2ce-001dd8095d78&hrngDt=2027-01-14",
+    "live": "https://www.youtube.com/channel/UCLSXp4JMYiFc7BHD_ln3d-w"
+   },
+   "live_note": "The 3rd Circuit streams argument audio live on YouTube."
+  },
+  {
+   "id": "ca3-26-1423-2027-01-14",
+   "court": "ca3",
+   "docket": "26-1423",
+   "title": "Abraham Rodriguez-Martinez v. Attorney General United States",
+   "date": "2027-01-14",
+   "time_local": null,
+   "tz": "America/New_York",
+   "location": "Philadelphia, PA",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": "Porter, Freeman, Ambro",
+   "no_argument": true,
+   "links": {
+    "calendar": "https://ca03portal.powerappsportals.us/Oral-Argument-Summary/?id=7decf0bd-95ff-f111-a2ce-001dd8095d78&hrngDt=2027-01-14",
+    "live": "https://www.youtube.com/channel/UCLSXp4JMYiFc7BHD_ln3d-w"
+   },
+   "live_note": "The 3rd Circuit streams argument audio live on YouTube."
+  },
+  {
+   "id": "ca3-26-1438-2027-01-14",
+   "court": "ca3",
+   "docket": "26-1438",
+   "title": "Daejin Choi et al v. DMG Park LLC et al",
+   "date": "2027-01-14",
+   "time_local": null,
+   "tz": "America/New_York",
+   "location": "Philadelphia, PA",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": "Porter, Freeman, Ambro",
+   "no_argument": true,
+   "links": {
+    "calendar": "https://ca03portal.powerappsportals.us/Oral-Argument-Summary/?id=7decf0bd-95ff-f111-a2ce-001dd8095d78&hrngDt=2027-01-14",
+    "live": "https://www.youtube.com/channel/UCLSXp4JMYiFc7BHD_ln3d-w"
+   },
+   "live_note": "The 3rd Circuit streams argument audio live on YouTube."
+  },
+  {
+   "id": "ca3-26-2021-2027-01-14",
+   "court": "ca3",
+   "docket": "26-2021",
+   "title": "Kenneth Nowling et al v. Jaguar Land Rover North America LL",
+   "date": "2027-01-14",
+   "time_local": null,
+   "tz": "America/New_York",
+   "location": "Philadelphia, PA",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": "Porter, Freeman, Ambro",
+   "no_argument": true,
+   "links": {
+    "calendar": "https://ca03portal.powerappsportals.us/Oral-Argument-Summary/?id=7decf0bd-95ff-f111-a2ce-001dd8095d78&hrngDt=2027-01-14",
+    "live": "https://www.youtube.com/channel/UCLSXp4JMYiFc7BHD_ln3d-w"
+   },
+   "live_note": "The 3rd Circuit streams argument audio live on YouTube."
   },
   {
    "id": "ca8-26-1341-2027-01-14",
@@ -12004,6 +12437,111 @@
    "live_note": "Live audio on the court's YouTube channels (one per courtroom)."
   },
   {
+   "id": "ca3-25-1764-2027-01-15",
+   "court": "ca3",
+   "docket": "25-1764",
+   "title": "USA v. Euridis Hernandez Martinez",
+   "date": "2027-01-15",
+   "time_local": null,
+   "tz": "America/New_York",
+   "location": "Philadelphia, PA",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": "Porter, Freeman, Ambro",
+   "no_argument": true,
+   "links": {
+    "calendar": "https://ca03portal.powerappsportals.us/Oral-Argument-Summary/?id=7cecf0bd-95ff-f111-a2ce-001dd8095d78&hrngDt=2027-01-15",
+    "live": "https://www.youtube.com/channel/UCLSXp4JMYiFc7BHD_ln3d-w"
+   },
+   "live_note": "The 3rd Circuit streams argument audio live on YouTube."
+  },
+  {
+   "id": "ca3-25-2533-2027-01-15",
+   "court": "ca3",
+   "docket": "25-2533",
+   "title": "Joanne Faber v. Bank of New York Mellon et al",
+   "date": "2027-01-15",
+   "time_local": null,
+   "tz": "America/New_York",
+   "location": "Philadelphia, PA",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": "Porter, Freeman, Ambro",
+   "no_argument": true,
+   "links": {
+    "calendar": "https://ca03portal.powerappsportals.us/Oral-Argument-Summary/?id=7cecf0bd-95ff-f111-a2ce-001dd8095d78&hrngDt=2027-01-15",
+    "live": "https://www.youtube.com/channel/UCLSXp4JMYiFc7BHD_ln3d-w"
+   },
+   "live_note": "The 3rd Circuit streams argument audio live on YouTube."
+  },
+  {
+   "id": "ca3-26-1010-2027-01-15",
+   "court": "ca3",
+   "docket": "26-1010",
+   "title": "USA v. Andre Simmons",
+   "date": "2027-01-15",
+   "time_local": null,
+   "tz": "America/New_York",
+   "location": "Philadelphia, PA",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": "Porter, Freeman, Ambro",
+   "no_argument": true,
+   "links": {
+    "calendar": "https://ca03portal.powerappsportals.us/Oral-Argument-Summary/?id=7cecf0bd-95ff-f111-a2ce-001dd8095d78&hrngDt=2027-01-15",
+    "live": "https://www.youtube.com/channel/UCLSXp4JMYiFc7BHD_ln3d-w"
+   },
+   "live_note": "The 3rd Circuit streams argument audio live on YouTube."
+  },
+  {
+   "id": "ca3-26-1700-2027-01-15",
+   "court": "ca3",
+   "docket": "26-1700",
+   "title": "Laboratory Charter School v. A. M. et al",
+   "date": "2027-01-15",
+   "time_local": null,
+   "tz": "America/New_York",
+   "location": "Philadelphia, PA",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": "Porter, Freeman, Ambro",
+   "no_argument": true,
+   "links": {
+    "calendar": "https://ca03portal.powerappsportals.us/Oral-Argument-Summary/?id=7cecf0bd-95ff-f111-a2ce-001dd8095d78&hrngDt=2027-01-15",
+    "live": "https://www.youtube.com/channel/UCLSXp4JMYiFc7BHD_ln3d-w"
+   },
+   "live_note": "The 3rd Circuit streams argument audio live on YouTube."
+  },
+  {
+   "id": "ca3-26-1738-2027-01-15",
+   "court": "ca3",
+   "docket": "26-1738",
+   "title": "Tina Vu v. Michelle Kott et al",
+   "date": "2027-01-15",
+   "time_local": null,
+   "tz": "America/New_York",
+   "location": "Philadelphia, PA",
+   "room": null,
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "panel": "Porter, Freeman, Ambro",
+   "no_argument": true,
+   "links": {
+    "calendar": "https://ca03portal.powerappsportals.us/Oral-Argument-Summary/?id=7cecf0bd-95ff-f111-a2ce-001dd8095d78&hrngDt=2027-01-15",
+    "live": "https://www.youtube.com/channel/UCLSXp4JMYiFc7BHD_ln3d-w"
+   },
+   "live_note": "The 3rd Circuit streams argument audio live on YouTube."
+  },
+  {
    "id": "ca8-25-3439-2027-01-15",
    "court": "ca8",
    "docket": "25-3439",
@@ -12335,11 +12873,9 @@
    "room": "Courtroom 1",
    "origin": "Immigration · BIA",
    "issue": null,
-   "notes": [
-    "10 min per side"
-   ],
+   "notes": null,
    "panel": null,
-   "no_argument": false,
+   "no_argument": true,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-01-15&loc=PAS",
     "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"

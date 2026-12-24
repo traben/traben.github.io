@@ -1,0 +1,38 @@
+[
+ {
+  "statecode": "Active",
+  "ca3dev_panel": "PORTER, FREEMAN, AMBRO",
+  "ca3dev_locationtime": "Philadelphia, PA - Maris Courtroom / 1:30pm",
+  "statuscode": "Active",
+  "ca3dev_casedetailid": "65a82abe-95ff-f111-a2ce-001dd8095dfc",
+  "ca3dev_casenumber": "25-1272",
+  "ca3dev_caption": "USA v. Alden Leeds Inc et al"
+ },
+ {
+  "statecode": "Active",
+  "ca3dev_panel": "PORTER, CHUNG, AMBRO",
+  "ca3dev_locationtime": "Philadelphia, PA - Maris Courtroom / 9:30am",
+  "statuscode": "Active",
+  "ca3dev_casedetailid": "eaa3dc7b-f6fe-f111-a2ce-001dd806e7c1",
+  "ca3dev_casenumber": "25-2230",
+  "ca3dev_caption": "Yusef Salaam et al  v. Donald Trump"
+ },
+ {
+  "statecode": "Active",
+  "ca3dev_panel": "PORTER, CHUNG, AMBRO",
+  "ca3dev_locationtime": "Philadelphia, PA - Maris Courtroom / 9:30am",
+  "statuscode": "Active",
+  "ca3dev_casedetailid": "c0d3578e-f6fe-f111-a2ce-001dd806e7c1",
+  "ca3dev_casenumber": "26-1501",
+  "ca3dev_caption": "Greystone Mortgage Inc et al  v. Equifax Workforce Solutions"
+ },
+ {
+  "statecode": "Active",
+  "ca3dev_panel": "PORTER, CHUNG, AMBRO",
+  "ca3dev_locationtime": "Philadelphia, PA - Maris Courtroom / 9:30am",
+  "statuscode": "Active",
+  "ca3dev_casedetailid": "9f5d7984-f6fe-f111-a2ce-001dd8095dfc",
+  "ca3dev_casenumber": "26-1671",
+  "ca3dev_caption": "Anjie Hughes v. Malachi Schmidt et al"
+ }
+]

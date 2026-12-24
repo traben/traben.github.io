@@ -1,0 +1,50 @@
+[
+ {
+  "statecode": "Active",
+  "ca3dev_panel": "PORTER, FREEMAN, AMBRO",
+  "statuscode": "Active",
+  "ca3dev_casedetailid": "81ecf0bd-95ff-f111-a2ce-001dd8095d78",
+  "ca3dev_casenumber": "25-1049",
+  "ca3dev_caption": "USA v. Alden Leeds Inc et al"
+ },
+ {
+  "statecode": "Active",
+  "ca3dev_panel": "PORTER, CHUNG, AMBRO",
+  "statuscode": "Active",
+  "ca3dev_casedetailid": "3557397a-f6fe-f111-a2ce-001dd8095d78",
+  "ca3dev_casenumber": "25-2525",
+  "ca3dev_caption": "USA v. Ivory Cousins"
+ },
+ {
+  "statecode": "Active",
+  "ca3dev_panel": "PORTER, CHUNG, AMBRO",
+  "statuscode": "Active",
+  "ca3dev_casedetailid": "5857397a-f6fe-f111-a2ce-001dd8095d78",
+  "ca3dev_casenumber": "25-3029",
+  "ca3dev_caption": "Jordan Brown v. Janice Wilson et al"
+ },
+ {
+  "statecode": "Active",
+  "ca3dev_panel": "PORTER, CHUNG, AMBRO",
+  "statuscode": "Active",
+  "ca3dev_casedetailid": "aad3578e-f6fe-f111-a2ce-001dd806e7c1",
+  "ca3dev_casenumber": "26-1499",
+  "ca3dev_caption": "Kim Gunter v. Drexel University"
+ },
+ {
+  "statecode": "Active",
+  "ca3dev_panel": "PORTER, CHUNG, AMBRO",
+  "statuscode": "Active",
+  "ca3dev_casedetailid": "c7d3578e-f6fe-f111-a2ce-001dd806e7c1",
+  "ca3dev_casenumber": "26-1511",
+  "ca3dev_caption": "USA v. Darnell Ney"
+ },
+ {
+  "statecode": "Active",
+  "ca3dev_panel": "PORTER, CHUNG, AMBRO",
+  "statuscode": "Active",
+  "ca3dev_casedetailid": "33281388-f6fe-f111-a2ce-001dd806e7c1",
+  "ca3dev_casenumber": "26-1865",
+  "ca3dev_caption": "Jaroslawicz et al  v. M&T Bank Corp et al"
+ }
+]
