@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T01:30:45+00:00",
+ "generated_at": "2026-12-24T01:35:12+00:00",
  "cases": [
   {
    "id": "dcd-26-cv-477",
@@ -253,7 +253,7 @@
     "through": "2026-10-30",
     "author": "Claude (AI)"
    },
-   "updated": "2026-12-23",
+   "updated": "2026-12-24",
    "stale": false
   },
   {
@@ -265,7 +265,7 @@
    "judge": "April M. Perry",
    "tz": "America/Chicago",
    "links": {
-    "docket": "https://www.courtlistener.com/docket/71795256/united-states-v-abughazaleh/"
+    "docket": "https://www.courtlistener.com/docket/71795281/united-states-v-abughazaleh/"
    },
    "related": [],
    "status_note": null,
@@ -278,6 +278,18 @@
    "hearings": [],
    "deadlines": [],
    "recent": [
+    {
+     "date": "2026-12-22",
+     "entry": 363,
+     "text": "NOTICE of Motion by Shelly Byron Kulwin for presentment of motion to seal document, 362 before Honorable April M. Perry on 1/7/2027 at 10:30 AM. (Kulwin, Shelly) (Entered: 12/22/2026)",
+     "doc": null
+    },
+    {
+     "date": "2026-12-22",
+     "entry": 362,
+     "text": "MOTION by William R. Hogan Jr to seal document as to Michael Rabbitt, Katherine Marie Abughazaleh, Andre Martin, Catherine Sharp, Brian Straw, Joselyn Walsh Intervenor William R. Hogan, Jr.'s Motion for Leave to File Exhibit 2 to His Position Paper Under Seal Presented before District Judge (Kulwin, Shelly) (Entered: 12/22/2026)",
+     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488593/gov.uscourts.ilnd.488593.362.0.pdf"
+    },
     {
      "date": "2026-12-22",
      "entry": 361,
@@ -325,18 +337,6 @@
      "entry": 354,
      "text": "MOTION by Andrew S. Boutros to seal document as to Michael Rabbitt, Katherine Marie Abughazaleh, Andre Martin, Catherine Sharp, Brian Straw, Joselyn Walsh Intervenor Andrew S. Boutros's Motion for Leave to File Contents of Exhibits to his Position Paper Under Seal Presented before District Judge (Goldberg, Darryl) (Entered: 12/17/2026)",
      "doc": "https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488593/gov.uscourts.ilnd.488593.354.0.pdf"
-    },
-    {
-     "date": "2026-12-17",
-     "entry": 353,
-     "text": "Position Paper of Intervenor Andrew S. Boutros by Andrew S. Boutros as to Michael Rabbitt, Katherine Marie Abughazaleh, Andre Martin, Catherine Sharp, Brian Straw, Joselyn Walsh (Attachments: # 1 Exhibit 1 (redacted), # 2 Exhibit 2 (redacted))(Goldberg, Darryl) (Entered: 12/17/2026)",
-     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488593/gov.uscourts.ilnd.488593.353.0.pdf"
-    },
-    {
-     "date": "2026-12-17",
-     "entry": 352,
-     "text": "NOTICE of Motion by Stanley Edmund Woodward, Jr for presentment of motion for leave to 351 before Honorable April M. Perry on 1/19/2027 at 10:30 AM. (Woodward, Stanley) (Entered: 12/17/2026)",
-     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488593/gov.uscourts.ilnd.488593.352.0.pdf"
     }
    ],
    "brief": {
@@ -457,7 +457,7 @@
     "through": "2026-11-09",
     "author": "Claude (AI)"
    },
-   "updated": "2026-12-23",
+   "updated": "2026-12-24",
    "stale": false
   },
   {
@@ -687,7 +687,7 @@
     "through": "2026-11-09",
     "author": "Claude (AI)"
    },
-   "updated": "2026-12-23",
+   "updated": "2026-12-24",
    "stale": false
   },
   {
@@ -912,7 +912,7 @@
     "through": "2026-11-09",
     "author": "Claude (AI)"
    },
-   "updated": "2026-12-23",
+   "updated": "2026-12-24",
    "stale": false
   }
  ]
