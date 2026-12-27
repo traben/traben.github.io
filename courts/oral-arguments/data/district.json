@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T17:45:49+00:00",
+ "generated_at": "2026-12-27T18:10:04+00:00",
  "cases": [
   {
    "id": "dcd-26-cv-477",
@@ -30,10 +30,26 @@
    "deadlines": [
     {
      "date": "2027-01-15",
+     "what": "On consideration of the 197 Joint Status Report, the Court ORDERS Defendants to file a Notice of Compliance with the Court's Order by 12:00 p.m. on January 15, 2027."
+    },
+    {
+     "date": "2027-01-15",
      "what": "Plaintiffs to file any motion under Federal Rule of Civil Procedure 56(d) in response to Defendants' Motion for Summary Judgment, ECF 75, on or before January 15, 2027."
     }
    ],
    "recent": [
+    {
+     "date": "2026-12-26",
+     "entry": null,
+     "text": "MINUTE ORDER. On consideration of the 197 Joint Status Report, the Court ORDERS Defendants to file a Notice of Compliance with the Court's Order by 12:00 p.m. on January 15, 2027. Signed by Judge Ana C. Reyes on 12/26/2026. (lcacr3)",
+     "doc": null
+    },
+    {
+     "date": "2026-12-23",
+     "entry": 197,
+     "text": "Joint STATUS REPORT by JESSICA BOWRON, DOUG BURGUM, DEPARTMENT OF INTERIOR, NATIONAL PARK SERVICE. (Robertson, Michael) (Entered: 12/23/2026)",
+     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289401/gov.uscourts.dcd.289401.197.0.pdf"
+    },
     {
      "date": "2026-12-22",
      "entry": null,
@@ -81,18 +97,6 @@
      "entry": null,
      "text": "USCA Case Number 26-5430 for 190 Notice of Interlocutory Appeal, filed by DEPARTMENT OF INTERIOR, DOUG BURGUM, JESSICA BOWRON, NATIONAL PARK SERVICE. (znmw)",
      "doc": null
-    },
-    {
-     "date": "2026-12-13",
-     "entry": 190,
-     "text": "NOTICE OF INTERLOCUTORY APPEAL as to 188 Memorandum & Opinion, 189 Order on Motion for Preliminary Injunction, Order on Motion to Stay by JESSICA BOWRON, DOUG BURGUM, DEPARTMENT OF INTERIOR, NATIONAL PARK SERVICE. Fee Status: No Fee Paid. Parties have been notified. (Robertson, Michael) (Entered: 12/13/2026)",
-     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289401/gov.uscourts.dcd.289401.190.0_1.pdf"
-    },
-    {
-     "date": "2026-12-12",
-     "entry": 189,
-     "text": "ORDER granting Plaintiffs' 176 Motion for Preliminary Injunction. See document for details. Signed by Judge Ana C. Reyes on 12/12/2026. (lcacr3) (Entered: 12/12/2026)",
-     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289401/gov.uscourts.dcd.289401.189.0.pdf"
     }
    ],
    "brief": {
@@ -253,7 +257,7 @@
     "through": "2026-10-30",
     "author": "Claude (AI)"
    },
-   "updated": "2026-12-26",
+   "updated": "2026-12-27",
    "stale": false
   },
   {
@@ -457,7 +461,7 @@
     "through": "2026-11-09",
     "author": "Claude (AI)"
    },
-   "updated": "2026-12-26",
+   "updated": "2026-12-27",
    "stale": false
   },
   {
@@ -687,7 +691,7 @@
     "through": "2026-11-09",
     "author": "Claude (AI)"
    },
-   "updated": "2026-12-26",
+   "updated": "2026-12-27",
    "stale": false
   },
   {
@@ -912,7 +916,7 @@
     "through": "2026-11-09",
     "author": "Claude (AI)"
    },
-   "updated": "2026-12-26",
+   "updated": "2026-12-27",
    "stale": false
   }
  ]

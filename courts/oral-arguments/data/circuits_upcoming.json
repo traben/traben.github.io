@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T17:44:30+00:00",
+ "generated_at": "2026-12-27T18:08:46+00:00",
  "courts": [
   "ca1",
   "ca4",
@@ -1414,9 +1414,7 @@
    "links": {
     "calendar": "https://media.ca7.uscourts.gov/cgi-bin/oralArgCal/getOralArgCalendar.pl?DateKey=2026-12-16&CourtRoom=both",
     "live": "https://www.youtube.com/channel/UCWvXsHlWdsIJHy3R_znCUsA/streams",
-    "docket": "https://ecf.ca7.uscourts.gov/n/beam/servlet/TransportRoom?servlet=CaseSummary.jsp&caseNum=26-2944&incOrigDkt=Y&incDktEntries=Y",
-    "recording": "https://storage.courtlistener.com/mp3/2026/12/16/sadam_ali_v._todd_blanche_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/108316/sadam-ali-v-todd-blanche/"
+    "docket": "https://ecf.ca7.uscourts.gov/n/beam/servlet/TransportRoom?servlet=CaseSummary.jsp&caseNum=26-2944&incOrigDkt=Y&incDktEntries=Y"
    },
    "live_note": "The 7th Circuit streams arguments live on YouTube."
   },
@@ -1436,9 +1434,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://ecf.ca8.uscourts.gov/webcal/dec26stp.pdf",
-    "live": "https://www.ca8.uscourts.gov/news/",
-    "recording": "https://storage.courtlistener.com/mp3/2026/12/16/mohammed_hoque_v._donald_j._trump_cl_1.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/108321/mohammed-hoque-v-donald-j-trump/"
+    "live": "https://www.ca8.uscourts.gov/news/"
    },
    "live_note": "The 8th Circuit posts a public listen-in phone number before each session."
   },
@@ -1458,9 +1454,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://ecf.ca8.uscourts.gov/webcal/dec26stl.pdf",
-    "live": "https://www.ca8.uscourts.gov/news/",
-    "recording": "https://storage.courtlistener.com/mp3/2026/12/16/united_states_v._antony_campise_cl_1.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/108318/united-states-v-antony-campise/"
+    "live": "https://www.ca8.uscourts.gov/news/"
    },
    "live_note": "The 8th Circuit posts a public listen-in phone number before each session."
   },
@@ -1520,9 +1514,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://ecf.ca8.uscourts.gov/webcal/dec26stl.pdf",
-    "live": "https://www.ca8.uscourts.gov/news/",
-    "recording": "https://storage.courtlistener.com/mp3/2026/12/16/adrienne_mennemeyer_v._cir_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/108324/adrienne-mennemeyer-v-cir/"
+    "live": "https://www.ca8.uscourts.gov/news/"
    },
    "live_note": "The 8th Circuit posts a public listen-in phone number before each session."
   },
@@ -1542,9 +1534,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://ecf.ca8.uscourts.gov/webcal/dec26stl.pdf",
-    "live": "https://www.ca8.uscourts.gov/news/",
-    "recording": "https://storage.courtlistener.com/mp3/2026/12/16/anthony_haro_v._theodore_brown_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/108323/anthony-haro-v-theodore-brown/"
+    "live": "https://www.ca8.uscourts.gov/news/"
    },
    "live_note": "The 8th Circuit posts a public listen-in phone number before each session."
   },
@@ -1564,9 +1554,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://ecf.ca8.uscourts.gov/webcal/dec26stl.pdf",
-    "live": "https://www.ca8.uscourts.gov/news/",
-    "recording": "https://storage.courtlistener.com/mp3/2026/12/16/todd_fason_v._boyce_hamlet_cl_1.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/108319/todd-fason-v-boyce-hamlet/"
+    "live": "https://www.ca8.uscourts.gov/news/"
    },
    "live_note": "The 8th Circuit posts a public listen-in phone number before each session."
   },
@@ -1586,9 +1574,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://ecf.ca8.uscourts.gov/webcal/dec26stp.pdf",
-    "live": "https://www.ca8.uscourts.gov/news/",
-    "recording": "https://storage.courtlistener.com/mp3/2026/12/16/noah_petersen_v._city_of_newton_iowa_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/108320/noah-petersen-v-city-of-newton-iowa/"
+    "live": "https://www.ca8.uscourts.gov/news/"
    },
    "live_note": "The 8th Circuit posts a public listen-in phone number before each session."
   },
@@ -1608,9 +1594,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://ecf.ca8.uscourts.gov/webcal/dec26stl.pdf",
-    "live": "https://www.ca8.uscourts.gov/news/",
-    "recording": "https://storage.courtlistener.com/mp3/2026/12/16/bas_llc_v._tommy_land_cl_1.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/108322/bas-llc-v-tommy-land/"
+    "live": "https://www.ca8.uscourts.gov/news/"
    },
    "live_note": "The 8th Circuit posts a public listen-in phone number before each session."
   },
@@ -1650,9 +1634,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://ecf.ca8.uscourts.gov/webcal/dec26stp.pdf",
-    "live": "https://www.ca8.uscourts.gov/news/",
-    "recording": "https://storage.courtlistener.com/mp3/2026/12/16/united_states_v._steve_simon_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/108317/united-states-v-steve-simon/"
+    "live": "https://www.ca8.uscourts.gov/news/"
    },
    "live_note": "The 8th Circuit posts a public listen-in phone number before each session."
   },
@@ -13196,6 +13178,155 @@
     "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
    },
    "live_note": null
+  },
+  {
+   "id": "ca7-25-3112-2027-01-26",
+   "court": "ca7",
+   "docket": "25-3112",
+   "title": "M. A. R. v. Todd W. Blanche",
+   "date": "2027-01-26",
+   "time_local": "09:30",
+   "tz": "America/Chicago",
+   "location": "Chicago, IL",
+   "room": "Main Courtroom",
+   "origin": "Agency · Board of Immigration Appeals · No. A000-000-000",
+   "issue": null,
+   "notes": [
+    "15 min per side",
+    "No. 2 on the day's list"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://media.ca7.uscourts.gov/cgi-bin/oralArgCal/getOralArgCalendar.pl?DateKey=2027-01-26&CourtRoom=both",
+    "live": "https://www.youtube.com/channel/UCWvXsHlWdsIJHy3R_znCUsA/streams",
+    "docket": "https://ecf.ca7.uscourts.gov/n/beam/servlet/TransportRoom?servlet=CaseSummary.jsp&caseNum=25-3112&incOrigDkt=Y&incDktEntries=Y"
+   },
+   "live_note": "The 7th Circuit streams arguments live on YouTube."
+  },
+  {
+   "id": "ca7-25-3206-2027-01-26",
+   "court": "ca7",
+   "docket": "25-3206",
+   "title": "USA v. Terrance Moore III",
+   "date": "2027-01-26",
+   "time_local": "09:30",
+   "tz": "America/Chicago",
+   "location": "Chicago, IL",
+   "room": "Main Courtroom",
+   "origin": "Criminal · Western District of Wisconsin · No. 3:24-cr-00133-wmc-1",
+   "issue": null,
+   "notes": [
+    "10 min per side",
+    "No. 5 on the day's list"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://media.ca7.uscourts.gov/cgi-bin/oralArgCal/getOralArgCalendar.pl?DateKey=2027-01-26&CourtRoom=both",
+    "live": "https://www.youtube.com/channel/UCWvXsHlWdsIJHy3R_znCUsA/streams",
+    "docket": "https://ecf.ca7.uscourts.gov/n/beam/servlet/TransportRoom?servlet=CaseSummary.jsp&caseNum=25-3206&incOrigDkt=Y&incDktEntries=Y"
+   },
+   "live_note": "The 7th Circuit streams arguments live on YouTube."
+  },
+  {
+   "id": "ca7-26-1362-2027-01-26",
+   "court": "ca7",
+   "docket": "26-1362",
+   "title": "MPC v. Racine County",
+   "date": "2027-01-26",
+   "time_local": "09:30",
+   "tz": "America/Chicago",
+   "location": "Chicago, IL",
+   "room": "Main Courtroom",
+   "origin": "Civil · Eastern District of Wisconsin · No. 2:24-cv-00630-BHL",
+   "issue": null,
+   "notes": [
+    "15 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://media.ca7.uscourts.gov/cgi-bin/oralArgCal/getOralArgCalendar.pl?DateKey=2027-01-26&CourtRoom=both",
+    "live": "https://www.youtube.com/channel/UCWvXsHlWdsIJHy3R_znCUsA/streams",
+    "docket": "https://ecf.ca7.uscourts.gov/n/beam/servlet/TransportRoom?servlet=CaseSummary.jsp&caseNum=26-1362&incOrigDkt=Y&incDktEntries=Y"
+   },
+   "live_note": "The 7th Circuit streams arguments live on YouTube."
+  },
+  {
+   "id": "ca7-26-1442-2027-01-26",
+   "court": "ca7",
+   "docket": "26-1442",
+   "title": "USA v. Daniel Socks",
+   "date": "2027-01-26",
+   "time_local": "09:30",
+   "tz": "America/Chicago",
+   "location": "Chicago, IL",
+   "room": "Main Courtroom",
+   "origin": "Criminal · Eastern District of Wisconsin · No. 2:25-cr-00053-PP-1",
+   "issue": null,
+   "notes": [
+    "10 min per side",
+    "No. 6 on the day's list"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://media.ca7.uscourts.gov/cgi-bin/oralArgCal/getOralArgCalendar.pl?DateKey=2027-01-26&CourtRoom=both",
+    "live": "https://www.youtube.com/channel/UCWvXsHlWdsIJHy3R_znCUsA/streams",
+    "docket": "https://ecf.ca7.uscourts.gov/n/beam/servlet/TransportRoom?servlet=CaseSummary.jsp&caseNum=26-1442&incOrigDkt=Y&incDktEntries=Y"
+   },
+   "live_note": "The 7th Circuit streams arguments live on YouTube."
+  },
+  {
+   "id": "ca7-26-1678-2027-01-26",
+   "court": "ca7",
+   "docket": "26-1678",
+   "title": "Bernadette Freeman v. Frank Bisignano",
+   "date": "2027-01-26",
+   "time_local": "09:30",
+   "tz": "America/Chicago",
+   "location": "Chicago, IL",
+   "room": "Main Courtroom",
+   "origin": "Civil · Northern District of Illinois, Eastern Division · No. 1:23-cv-04374",
+   "issue": null,
+   "notes": [
+    "10 min per side",
+    "No. 4 on the day's list"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://media.ca7.uscourts.gov/cgi-bin/oralArgCal/getOralArgCalendar.pl?DateKey=2027-01-26&CourtRoom=both",
+    "live": "https://www.youtube.com/channel/UCWvXsHlWdsIJHy3R_znCUsA/streams",
+    "docket": "https://ecf.ca7.uscourts.gov/n/beam/servlet/TransportRoom?servlet=CaseSummary.jsp&caseNum=26-1678&incOrigDkt=Y&incDktEntries=Y"
+   },
+   "live_note": "The 7th Circuit streams arguments live on YouTube."
+  },
+  {
+   "id": "ca7-26-2440-2027-01-26",
+   "court": "ca7",
+   "docket": "26-2440",
+   "title": "USA v. Hannah Dugan",
+   "date": "2027-01-26",
+   "time_local": "09:30",
+   "tz": "America/Chicago",
+   "location": "Chicago, IL",
+   "room": "Main Courtroom",
+   "origin": "Criminal · Eastern District of Wisconsin · No. 2:25-cr-00089-LA-1",
+   "issue": null,
+   "notes": [
+    "15 min per side",
+    "No. 1 on the day's list"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://media.ca7.uscourts.gov/cgi-bin/oralArgCal/getOralArgCalendar.pl?DateKey=2027-01-26&CourtRoom=both",
+    "live": "https://www.youtube.com/channel/UCWvXsHlWdsIJHy3R_znCUsA/streams",
+    "docket": "https://ecf.ca7.uscourts.gov/n/beam/servlet/TransportRoom?servlet=CaseSummary.jsp&caseNum=26-2440&incOrigDkt=Y&incDktEntries=Y"
+   },
+   "live_note": "The 7th Circuit streams arguments live on YouTube."
   },
   {
    "id": "ca2-26-1141-2027-01-27",
@@ -25962,6 +26093,2950 @@
     "live": "https://www.ca5.uscourts.gov/live-streams"
    },
    "live_note": null
+  },
+  {
+   "id": "ca9-25-4379-2027-03-08",
+   "court": "ca9",
+   "docket": "25-4379",
+   "title": "Liao v. Fisher Asset Management, LLC, et al.",
+   "date": "2027-03-08",
+   "time_local": "09:00",
+   "tz": "America/Los_Angeles",
+   "location": "San Francisco",
+   "room": "Courtroom 3, 3rd Floor Rm 307",
+   "origin": "Civil · N. CA",
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-08&loc=SF",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-25-4613-2027-03-08",
+   "court": "ca9",
+   "docket": "25-4613",
+   "title": "McWashington, et al. v. Nordstrom, Inc., et al.",
+   "date": "2027-03-08",
+   "time_local": "09:00",
+   "tz": "America/Los_Angeles",
+   "location": "San Francisco",
+   "room": "Courtroom 3, 3rd Floor Rm 307",
+   "origin": "Civil · W. WA",
+   "issue": null,
+   "notes": [
+    "15 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-08&loc=SF",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-25-4728-2027-03-08",
+   "court": "ca9",
+   "docket": "25-4728",
+   "title": "Motekaitis, et al. v. USI Insurance Services, LLC, et al.",
+   "date": "2027-03-08",
+   "time_local": "09:00",
+   "tz": "America/Los_Angeles",
+   "location": "San Francisco",
+   "room": "Courtroom 3, 3rd Floor Rm 307",
+   "origin": "Civil · N. CA",
+   "issue": null,
+   "notes": [
+    "15 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-08&loc=SF",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-25-5835-2027-03-08",
+   "court": "ca9",
+   "docket": "25-5835",
+   "title": "CMB Export, LLC, et al. v. Tonopah Solar Energy, LLC, et al.",
+   "date": "2027-03-08",
+   "time_local": "09:00",
+   "tz": "America/Los_Angeles",
+   "location": "Las Vegas",
+   "room": "Courtroom 7C",
+   "origin": "Civil · NV",
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-08&loc=LV",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-25-6951-2027-03-08",
+   "court": "ca9",
+   "docket": "25-6951",
+   "title": "Win v. Blanche",
+   "date": "2027-03-08",
+   "time_local": "09:00",
+   "tz": "America/Los_Angeles",
+   "location": "San Francisco",
+   "room": "Courtroom 3, 3rd Floor Rm 307",
+   "origin": "Immigration · N. CA",
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-08&loc=SF",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-25-6986-2027-03-08",
+   "court": "ca9",
+   "docket": "25-6986",
+   "title": "Rogers v. Bisignano",
+   "date": "2027-03-08",
+   "time_local": "09:00",
+   "tz": "America/Los_Angeles",
+   "location": "Las Vegas",
+   "room": "Courtroom 7C",
+   "origin": "Social Security · C. CA",
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-08&loc=LV",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-25-7263-2027-03-08",
+   "court": "ca9",
+   "docket": "25-7263",
+   "title": "USA v. Shove",
+   "date": "2027-03-08",
+   "time_local": "09:00",
+   "tz": "America/Los_Angeles",
+   "location": "Las Vegas",
+   "room": "Courtroom 7C",
+   "origin": "Criminal · NV",
+   "issue": null,
+   "notes": [
+    "15 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-08&loc=LV",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-26-1074-2027-03-08",
+   "court": "ca9",
+   "docket": "26-1074",
+   "title": "Hernandez v. USA",
+   "date": "2027-03-08",
+   "time_local": "09:00",
+   "tz": "America/Los_Angeles",
+   "location": "San Francisco",
+   "room": "Courtroom 3, 3rd Floor Rm 307",
+   "origin": "OP · N. CA",
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-08&loc=SF",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-26-1985-2027-03-08",
+   "court": "ca9",
+   "docket": "26-1985",
+   "title": "Domingo v. Argento SC by Sicura, Inc., et al.",
+   "date": "2027-03-08",
+   "time_local": "09:00",
+   "tz": "America/Los_Angeles",
+   "location": "Las Vegas",
+   "room": "Courtroom 7C",
+   "origin": "Civil · NV",
+   "issue": null,
+   "notes": [
+    "15 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-08&loc=LV",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-26-2253-2027-03-08",
+   "court": "ca9",
+   "docket": "26-2253",
+   "title": "Center for Biological Diversity, et al. v. MacGregor, et al.",
+   "date": "2027-03-08",
+   "time_local": "09:00",
+   "tz": "America/Los_Angeles",
+   "location": "Las Vegas",
+   "room": "Courtroom 7C",
+   "origin": "Civil · NV",
+   "issue": null,
+   "notes": [
+    "20 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-08&loc=LV",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-26-2345-2027-03-08",
+   "court": "ca9",
+   "docket": "26-2345",
+   "title": "Gurung v. Blanche",
+   "date": "2027-03-08",
+   "time_local": "09:00",
+   "tz": "America/Los_Angeles",
+   "location": "San Francisco",
+   "room": "Courtroom 3, 3rd Floor Rm 307",
+   "origin": "Immigration · AZ",
+   "issue": null,
+   "notes": [
+    "15 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-08&loc=SF",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-25-2079-2027-03-08",
+   "court": "ca9",
+   "docket": "25-2079",
+   "title": "United States Securities and Exchange Commission v. DiRicco, et al.",
+   "date": "2027-03-08",
+   "time_local": "09:30",
+   "tz": "America/Los_Angeles",
+   "location": "San Francisco",
+   "room": "Courtroom 1, 3rd Floor Rm 338",
+   "origin": "Civil · S. CA",
+   "issue": null,
+   "notes": [
+    "20 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-08&loc=SF",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-25-5233-2027-03-08",
+   "court": "ca9",
+   "docket": "25-5233",
+   "title": "Kang v. The Boeing Company",
+   "date": "2027-03-08",
+   "time_local": "09:30",
+   "tz": "America/Los_Angeles",
+   "location": "Seattle",
+   "room": "7th Floor Courtroom 2",
+   "origin": "Civil · W. WA",
+   "issue": null,
+   "notes": [
+    "15 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-08&loc=SE",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-25-5244-2027-03-08",
+   "court": "ca9",
+   "docket": "25-5244",
+   "title": "Gianne, et al. v. Amazon.com, Inc.",
+   "date": "2027-03-08",
+   "time_local": "09:30",
+   "tz": "America/Los_Angeles",
+   "location": "Seattle",
+   "room": "7th Floor Courtroom 2",
+   "origin": "Civil · W. WA",
+   "issue": null,
+   "notes": [
+    "15 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-08&loc=SE",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-25-5507-2027-03-08",
+   "court": "ca9",
+   "docket": "25-5507",
+   "title": "Villarroel, et al. v. Recology, Inc., et al.",
+   "date": "2027-03-08",
+   "time_local": "09:30",
+   "tz": "America/Los_Angeles",
+   "location": "San Francisco",
+   "room": "Courtroom 1, 3rd Floor Rm 338",
+   "origin": "Civil · N. CA",
+   "issue": null,
+   "notes": [
+    "15 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-08&loc=SF",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-25-5564-2027-03-08",
+   "court": "ca9",
+   "docket": "25-5564",
+   "title": "Mendis v. BMW of North America, LLC, et al.",
+   "date": "2027-03-08",
+   "time_local": "09:30",
+   "tz": "America/Los_Angeles",
+   "location": "Seattle",
+   "room": "7th Floor Courtroom 2",
+   "origin": "Civil · W. WA",
+   "issue": null,
+   "notes": [
+    "15 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-08&loc=SE",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-25-6330-2027-03-08",
+   "court": "ca9",
+   "docket": "25-6330",
+   "title": "Abernathy v. Bisignano",
+   "date": "2027-03-08",
+   "time_local": "09:30",
+   "tz": "America/Los_Angeles",
+   "location": "Seattle",
+   "room": "7th Floor Courtroom 2",
+   "origin": "Social Security · W. WA",
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-08&loc=SE",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-25-7107-2027-03-08",
+   "court": "ca9",
+   "docket": "25-7107",
+   "title": "United States Securities and Exchange Commission v. DiRicco, et al.",
+   "date": "2027-03-08",
+   "time_local": "09:30",
+   "tz": "America/Los_Angeles",
+   "location": "San Francisco",
+   "room": "Courtroom 1, 3rd Floor Rm 338",
+   "origin": "Civil · S. CA",
+   "issue": null,
+   "notes": [
+    "20 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-08&loc=SF",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-26-3738-2027-03-08",
+   "court": "ca9",
+   "docket": "26-3738",
+   "title": "USA v. Owens, et al.",
+   "date": "2027-03-08",
+   "time_local": "09:30",
+   "tz": "America/Los_Angeles",
+   "location": "Seattle",
+   "room": "7th Floor Courtroom 2",
+   "origin": "Criminal · E. WA",
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-08&loc=SE",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-26-6092-2027-03-08",
+   "court": "ca9",
+   "docket": "26-6092",
+   "title": "Valve Corporation v. Users of Valve's Video Game Platform, Steam",
+   "date": "2027-03-08",
+   "time_local": "09:30",
+   "tz": "America/Los_Angeles",
+   "location": "Seattle",
+   "room": "7th Floor Courtroom 2",
+   "origin": "Civil · W. WA",
+   "issue": null,
+   "notes": [
+    "15 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-08&loc=SE",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-26-6667-2027-03-08",
+   "court": "ca9",
+   "docket": "26-6667",
+   "title": "Global Nurse Force, et al. v. Trump, et al.",
+   "date": "2027-03-08",
+   "time_local": "09:30",
+   "tz": "America/Los_Angeles",
+   "location": "San Francisco",
+   "room": "Courtroom 1, 3rd Floor Rm 338",
+   "origin": "Civil · N. CA",
+   "issue": null,
+   "notes": [
+    "20 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-08&loc=SF",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-26-904-2027-03-08",
+   "court": "ca9",
+   "docket": "26-904",
+   "title": "O.Y., et al. v. County of Contra Costa, et al.",
+   "date": "2027-03-08",
+   "time_local": "09:30",
+   "tz": "America/Los_Angeles",
+   "location": "San Francisco",
+   "room": "Courtroom 1, 3rd Floor Rm 338",
+   "origin": "Civil · N. CA",
+   "issue": null,
+   "notes": [
+    "15 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-08&loc=SF",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-22-1632-2027-03-09",
+   "court": "ca9",
+   "docket": "22-1632",
+   "title": "Alonso Valdez v. Blanche",
+   "date": "2027-03-09",
+   "time_local": "09:00",
+   "tz": "America/Los_Angeles",
+   "location": "Las Vegas",
+   "room": "Courtroom 7C",
+   "origin": "Immigration · NV",
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-09&loc=LV",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-25-2511-2027-03-09",
+   "court": "ca9",
+   "docket": "25-2511",
+   "title": "Watson v. City of Henderson, et al.",
+   "date": "2027-03-09",
+   "time_local": "09:00",
+   "tz": "America/Los_Angeles",
+   "location": "Las Vegas",
+   "room": "Courtroom 7C",
+   "origin": "Civil · NV",
+   "issue": null,
+   "notes": [
+    "15 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-09&loc=LV",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-25-5821-2027-03-09",
+   "court": "ca9",
+   "docket": "25-5821",
+   "title": "Watson v. City of Henderson, et al.",
+   "date": "2027-03-09",
+   "time_local": "09:00",
+   "tz": "America/Los_Angeles",
+   "location": "Las Vegas",
+   "room": "Courtroom 7C",
+   "origin": "Civil · NV",
+   "issue": null,
+   "notes": [
+    "15 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-09&loc=LV",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-25-5846-2027-03-09",
+   "court": "ca9",
+   "docket": "25-5846",
+   "title": "Gulli v. USA, et al.",
+   "date": "2027-03-09",
+   "time_local": "09:00",
+   "tz": "America/Los_Angeles",
+   "location": "Las Vegas",
+   "room": "Courtroom 7C",
+   "origin": "Civil · NV",
+   "issue": null,
+   "notes": [
+    "15 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-09&loc=LV",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-25-6570-2027-03-09",
+   "court": "ca9",
+   "docket": "25-6570",
+   "title": "Faith Vision, Inc. v. Vansant, et al.",
+   "date": "2027-03-09",
+   "time_local": "09:00",
+   "tz": "America/Los_Angeles",
+   "location": "Las Vegas",
+   "room": "Courtroom 7C",
+   "origin": "Bankruptcy · NV",
+   "issue": null,
+   "notes": [
+    "15 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-09&loc=LV",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-25-7888-2027-03-09",
+   "court": "ca9",
+   "docket": "25-7888",
+   "title": "B.H., et al. v. Clark County School District, et al.",
+   "date": "2027-03-09",
+   "time_local": "09:00",
+   "tz": "America/Los_Angeles",
+   "location": "Las Vegas",
+   "room": "Courtroom 7C",
+   "origin": "Civil · NV",
+   "issue": null,
+   "notes": [
+    "15 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-09&loc=LV",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-21-905-2027-03-09",
+   "court": "ca9",
+   "docket": "21-905",
+   "title": "Aguilar Escobar v. Blanche",
+   "date": "2027-03-09",
+   "time_local": "09:30",
+   "tz": "America/Los_Angeles",
+   "location": "San Francisco",
+   "room": "Courtroom 1, 3rd Floor Rm 338",
+   "origin": "Immigration · N. CA",
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-09&loc=SF",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-21-955-2027-03-09",
+   "court": "ca9",
+   "docket": "21-955",
+   "title": "Postu v. Blanche",
+   "date": "2027-03-09",
+   "time_local": "09:30",
+   "tz": "America/Los_Angeles",
+   "location": "Seattle",
+   "room": "7th Floor Courtroom 2",
+   "origin": "Immigration · W. WA",
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-09&loc=SE",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-22-362-2027-03-09",
+   "court": "ca9",
+   "docket": "22-362",
+   "title": "Gomez Hernandez v. Blanche",
+   "date": "2027-03-09",
+   "time_local": "09:30",
+   "tz": "America/Los_Angeles",
+   "location": "San Francisco",
+   "room": "Courtroom 1, 3rd Floor Rm 338",
+   "origin": "Immigration · N. CA",
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-09&loc=SF",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-23-3464-2027-03-09",
+   "court": "ca9",
+   "docket": "23-3464",
+   "title": "Cruz Vasquez v. Blanche",
+   "date": "2027-03-09",
+   "time_local": "09:30",
+   "tz": "America/Los_Angeles",
+   "location": "San Francisco",
+   "room": "Courtroom 3, 3rd Floor Rm 307",
+   "origin": "Immigration · AZ",
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-09&loc=SF",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-24-6927-2027-03-09",
+   "court": "ca9",
+   "docket": "24-6927",
+   "title": "Eteghaei, et al. v. Farruggia, et al.",
+   "date": "2027-03-09",
+   "time_local": "09:30",
+   "tz": "America/Los_Angeles",
+   "location": "San Francisco",
+   "room": "Courtroom 3, 3rd Floor Rm 307",
+   "origin": "Civil · N. CA",
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-09&loc=SF",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-24-7168-2027-03-09",
+   "court": "ca9",
+   "docket": "24-7168",
+   "title": "Eteghaei, et al. v. Farruggia, et al.",
+   "date": "2027-03-09",
+   "time_local": "09:30",
+   "tz": "America/Los_Angeles",
+   "location": "San Francisco",
+   "room": "Courtroom 3, 3rd Floor Rm 307",
+   "origin": "Civil · N. CA",
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-09&loc=SF",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-24-7290-2027-03-09",
+   "court": "ca9",
+   "docket": "24-7290",
+   "title": "Eteghaei, et al. v. Farruggia, et al.",
+   "date": "2027-03-09",
+   "time_local": "09:30",
+   "tz": "America/Los_Angeles",
+   "location": "San Francisco",
+   "room": "Courtroom 3, 3rd Floor Rm 307",
+   "origin": "Civil · N. CA",
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-09&loc=SF",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-24-915-2027-03-09",
+   "court": "ca9",
+   "docket": "24-915",
+   "title": "Molina-Sierra, et al. v. Blanche",
+   "date": "2027-03-09",
+   "time_local": "09:30",
+   "tz": "America/Los_Angeles",
+   "location": "San Francisco",
+   "room": "Courtroom 3, 3rd Floor Rm 307",
+   "origin": "Immigration · N. CA",
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-09&loc=SF",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-25-2016-2027-03-09",
+   "court": "ca9",
+   "docket": "25-2016",
+   "title": "Eteghaei, et al. v. County of Alameda, et al.",
+   "date": "2027-03-09",
+   "time_local": "09:30",
+   "tz": "America/Los_Angeles",
+   "location": "San Francisco",
+   "room": "Courtroom 3, 3rd Floor Rm 307",
+   "origin": "Civil · N. CA",
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-09&loc=SF",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-25-2777-2027-03-09",
+   "court": "ca9",
+   "docket": "25-2777",
+   "title": "Delmore v. Washington Department of Corrections, et al.",
+   "date": "2027-03-09",
+   "time_local": "09:30",
+   "tz": "America/Los_Angeles",
+   "location": "Seattle",
+   "room": "7th Floor Courtroom 2",
+   "origin": "Civil · W. WA",
+   "issue": null,
+   "notes": [
+    "15 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-09&loc=SE",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-25-3111-2027-03-09",
+   "court": "ca9",
+   "docket": "25-3111",
+   "title": "USA v. Solis",
+   "date": "2027-03-09",
+   "time_local": "09:30",
+   "tz": "America/Los_Angeles",
+   "location": "Seattle",
+   "room": "7th Floor Courtroom 2",
+   "origin": "Criminal · E. WA",
+   "issue": null,
+   "notes": [
+    "15 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-09&loc=SE",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-25-3989-2027-03-09",
+   "court": "ca9",
+   "docket": "25-3989",
+   "title": "Beagle, et al. v. Amazon.com, Inc., et al.",
+   "date": "2027-03-09",
+   "time_local": "09:30",
+   "tz": "America/Los_Angeles",
+   "location": "San Francisco",
+   "room": "Courtroom 1, 3rd Floor Rm 338",
+   "origin": "Civil · W. WA",
+   "issue": null,
+   "notes": [
+    "15 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-09&loc=SF",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-25-4280-2027-03-09",
+   "court": "ca9",
+   "docket": "25-4280",
+   "title": "FoiaConsciousness.com, LLC v. National Archives and Records Administration, et al.",
+   "date": "2027-03-09",
+   "time_local": "09:30",
+   "tz": "America/Los_Angeles",
+   "location": "San Francisco",
+   "room": "Courtroom 1, 3rd Floor Rm 338",
+   "origin": "Civil · N. CA",
+   "issue": null,
+   "notes": [
+    "15 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-09&loc=SF",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-25-4361-2027-03-09",
+   "court": "ca9",
+   "docket": "25-4361",
+   "title": "Alecta Tjanstepension Omsesidigt, et al. v. Herbert, II, et al.",
+   "date": "2027-03-09",
+   "time_local": "09:30",
+   "tz": "America/Los_Angeles",
+   "location": "San Francisco",
+   "room": "Courtroom 3, 3rd Floor Rm 307",
+   "origin": "Civil · N. CA",
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-09&loc=SF",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-25-4525-2027-03-09",
+   "court": "ca9",
+   "docket": "25-4525",
+   "title": "Latta v. TTI Consumer Power Tools, Inc., et al.",
+   "date": "2027-03-09",
+   "time_local": "09:30",
+   "tz": "America/Los_Angeles",
+   "location": "San Francisco",
+   "room": "Courtroom 1, 3rd Floor Rm 338",
+   "origin": "Civil · E. CA",
+   "issue": null,
+   "notes": [
+    "15 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-09&loc=SF",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-25-4739-2027-03-09",
+   "court": "ca9",
+   "docket": "25-4739",
+   "title": "M.S., et al. v. Shoreline School District",
+   "date": "2027-03-09",
+   "time_local": "09:30",
+   "tz": "America/Los_Angeles",
+   "location": "Seattle",
+   "room": "7th Floor Courtroom 2",
+   "origin": "Civil · W. WA",
+   "issue": null,
+   "notes": [
+    "15 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-09&loc=SE",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-25-4829-2027-03-09",
+   "court": "ca9",
+   "docket": "25-4829",
+   "title": "Jennifer Tulley Architect, Inc. v. Shin, et al.",
+   "date": "2027-03-09",
+   "time_local": "09:30",
+   "tz": "America/Los_Angeles",
+   "location": "San Francisco",
+   "room": "Courtroom 3, 3rd Floor Rm 307",
+   "origin": "Civil · N. CA",
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-09&loc=SF",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-25-5063-2027-03-09",
+   "court": "ca9",
+   "docket": "25-5063",
+   "title": "USA v. Ahmed",
+   "date": "2027-03-09",
+   "time_local": "09:30",
+   "tz": "America/Los_Angeles",
+   "location": "Seattle",
+   "room": "7th Floor Courtroom 2",
+   "origin": "Criminal · W. WA",
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-09&loc=SE",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-25-5398-2027-03-09",
+   "court": "ca9",
+   "docket": "25-5398",
+   "title": "USA v. Brown, et al.",
+   "date": "2027-03-09",
+   "time_local": "09:30",
+   "tz": "America/Los_Angeles",
+   "location": "Seattle",
+   "room": "7th Floor Courtroom 2",
+   "origin": "Civil · W. WA",
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-09&loc=SE",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-25-6815-2027-03-09",
+   "court": "ca9",
+   "docket": "25-6815",
+   "title": "Eteghaei, et al. v. County of Alameda, et al.",
+   "date": "2027-03-09",
+   "time_local": "09:30",
+   "tz": "America/Los_Angeles",
+   "location": "San Francisco",
+   "room": "Courtroom 3, 3rd Floor Rm 307",
+   "origin": "Civil · N. CA",
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-09&loc=SF",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-25-7366-2027-03-09",
+   "court": "ca9",
+   "docket": "25-7366",
+   "title": "Harman International Industries, Inc. v. JEM Accessories, Inc.",
+   "date": "2027-03-09",
+   "time_local": "09:30",
+   "tz": "America/Los_Angeles",
+   "location": "San Francisco",
+   "room": "Courtroom 1, 3rd Floor Rm 338",
+   "origin": "Civil · C. CA",
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-09&loc=SF",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-21-70643-2027-03-10",
+   "court": "ca9",
+   "docket": "21-70643",
+   "title": "Diana Rubio Villalobos v. Todd Blanche",
+   "date": "2027-03-10",
+   "time_local": "09:00",
+   "tz": "America/Los_Angeles",
+   "location": "Seattle",
+   "room": "7th Floor Courtroom 2",
+   "origin": "Immigration · BIA",
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-10&loc=SE",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-22-404-2027-03-10",
+   "court": "ca9",
+   "docket": "22-404",
+   "title": "Matias Rauda v. Blanche",
+   "date": "2027-03-10",
+   "time_local": "09:00",
+   "tz": "America/Los_Angeles",
+   "location": "San Francisco",
+   "room": "Courtroom 1, 3rd Floor Rm 338",
+   "origin": "Immigration · N. CA",
+   "issue": null,
+   "notes": [
+    "15 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-10&loc=SF",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-24-1651-2027-03-10",
+   "court": "ca9",
+   "docket": "24-1651",
+   "title": "Medina-Ventura, et al. v. Blanche",
+   "date": "2027-03-10",
+   "time_local": "09:00",
+   "tz": "America/Los_Angeles",
+   "location": "San Francisco",
+   "room": "Courtroom 1, 3rd Floor Rm 338",
+   "origin": "Immigration · N. CA",
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-10&loc=SF",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-24-3248-2027-03-10",
+   "court": "ca9",
+   "docket": "24-3248",
+   "title": "Vasquez Tocora, et al. v. Blanche",
+   "date": "2027-03-10",
+   "time_local": "09:00",
+   "tz": "America/Los_Angeles",
+   "location": "San Francisco",
+   "room": "Courtroom 3, 3rd Floor Rm 307",
+   "origin": "Immigration · W. WA",
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-10&loc=SF",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-24-6998-2027-03-10",
+   "court": "ca9",
+   "docket": "24-6998",
+   "title": "Vilchis Bacilio, et al. v. Blanche",
+   "date": "2027-03-10",
+   "time_local": "09:00",
+   "tz": "America/Los_Angeles",
+   "location": "San Francisco",
+   "room": "Courtroom 1, 3rd Floor Rm 338",
+   "origin": "Immigration · W. WA",
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-10&loc=SF",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-24-7682-2027-03-10",
+   "court": "ca9",
+   "docket": "24-7682",
+   "title": "Inacio Mota, et al. v. Blanche",
+   "date": "2027-03-10",
+   "time_local": "09:00",
+   "tz": "America/Los_Angeles",
+   "location": "San Francisco",
+   "room": "Courtroom 1, 3rd Floor Rm 338",
+   "origin": "Immigration · N. CA",
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-10&loc=SF",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-25-1241-2027-03-10",
+   "court": "ca9",
+   "docket": "25-1241",
+   "title": "La Fuente Acosta, et al. v. Blanche",
+   "date": "2027-03-10",
+   "time_local": "09:00",
+   "tz": "America/Los_Angeles",
+   "location": "San Francisco",
+   "room": "Courtroom 3, 3rd Floor Rm 307",
+   "origin": "Immigration · W. WA",
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-10&loc=SF",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-25-149-2027-03-10",
+   "court": "ca9",
+   "docket": "25-149",
+   "title": "Zabaleta Perea, et al. v. Blanche",
+   "date": "2027-03-10",
+   "time_local": "09:00",
+   "tz": "America/Los_Angeles",
+   "location": "San Francisco",
+   "room": "Courtroom 3, 3rd Floor Rm 307",
+   "origin": "Immigration · N. CA",
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-10&loc=SF",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-25-2240-2027-03-10",
+   "court": "ca9",
+   "docket": "25-2240",
+   "title": "Amador-Canacas v. Blanche",
+   "date": "2027-03-10",
+   "time_local": "09:00",
+   "tz": "America/Los_Angeles",
+   "location": "San Francisco",
+   "room": "Courtroom 3, 3rd Floor Rm 307",
+   "origin": "Immigration · C. CA",
+   "issue": null,
+   "notes": [
+    "15 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-10&loc=SF",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-25-3678-2027-03-10",
+   "court": "ca9",
+   "docket": "25-3678",
+   "title": "USA v. Patillo",
+   "date": "2027-03-10",
+   "time_local": "09:00",
+   "tz": "America/Los_Angeles",
+   "location": "Las Vegas",
+   "room": "Courtroom 7C",
+   "origin": "Criminal · NV",
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-10&loc=LV",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-25-4880-2027-03-10",
+   "court": "ca9",
+   "docket": "25-4880",
+   "title": "American Pacific Mortgage Corporation, et al. v. Everett Financial, Inc., et al.",
+   "date": "2027-03-10",
+   "time_local": "09:00",
+   "tz": "America/Los_Angeles",
+   "location": "Seattle",
+   "room": "7th Floor Courtroom 2",
+   "origin": "Civil · W. WA",
+   "issue": null,
+   "notes": [
+    "20 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-10&loc=SE",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-25-5008-2027-03-10",
+   "court": "ca9",
+   "docket": "25-5008",
+   "title": "Ciccel v. New York Life Insurance and Annuity Corporation, et al.",
+   "date": "2027-03-10",
+   "time_local": "09:00",
+   "tz": "America/Los_Angeles",
+   "location": "San Francisco",
+   "room": "Courtroom 1, 3rd Floor Rm 338",
+   "origin": "Civil · C. CA",
+   "issue": null,
+   "notes": [
+    "15 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-10&loc=SF",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-25-5377-2027-03-10",
+   "court": "ca9",
+   "docket": "25-5377",
+   "title": "Leavell v. Target Corporation, et al.",
+   "date": "2027-03-10",
+   "time_local": "09:00",
+   "tz": "America/Los_Angeles",
+   "location": "Seattle",
+   "room": "7th Floor Courtroom 2",
+   "origin": "Civil · W. WA",
+   "issue": null,
+   "notes": [
+    "15 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-10&loc=SE",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-25-5710-2027-03-10",
+   "court": "ca9",
+   "docket": "25-5710",
+   "title": "Rolle v. U.S. Financial Life Insurance Company, et al.",
+   "date": "2027-03-10",
+   "time_local": "09:00",
+   "tz": "America/Los_Angeles",
+   "location": "San Francisco",
+   "room": "Courtroom 1, 3rd Floor Rm 338",
+   "origin": "Civil · N. CA",
+   "issue": null,
+   "notes": [
+    "15 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-10&loc=SF",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-25-6233-2027-03-10",
+   "court": "ca9",
+   "docket": "25-6233",
+   "title": "Hill, et al. v. Amentum Services, Inc.",
+   "date": "2027-03-10",
+   "time_local": "09:00",
+   "tz": "America/Los_Angeles",
+   "location": "Las Vegas",
+   "room": "Courtroom 7C",
+   "origin": "Civil · NV",
+   "issue": null,
+   "notes": [
+    "15 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-10&loc=LV",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-26-1198-2027-03-10",
+   "court": "ca9",
+   "docket": "26-1198",
+   "title": "USA v. Phetsadakone",
+   "date": "2027-03-10",
+   "time_local": "09:00",
+   "tz": "America/Los_Angeles",
+   "location": "Seattle",
+   "room": "7th Floor Courtroom 2",
+   "origin": "Habeas · W. WA",
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-10&loc=SE",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-26-1323-2027-03-10",
+   "court": "ca9",
+   "docket": "26-1323",
+   "title": "Lincoln County Water District, et al. v. Nevada Division of Water Resources, et al.",
+   "date": "2027-03-10",
+   "time_local": "09:00",
+   "tz": "America/Los_Angeles",
+   "location": "Las Vegas",
+   "room": "Courtroom 7C",
+   "origin": "Civil · NV",
+   "issue": null,
+   "notes": [
+    "15 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-10&loc=LV",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-26-1360-2027-03-10",
+   "court": "ca9",
+   "docket": "26-1360",
+   "title": "Ontiveros Chavez, et al. v. Blanche",
+   "date": "2027-03-10",
+   "time_local": "09:00",
+   "tz": "America/Los_Angeles",
+   "location": "Seattle",
+   "room": "7th Floor Courtroom 2",
+   "origin": "Immigration · W. WA",
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-10&loc=SE",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-26-2485-2027-03-10",
+   "court": "ca9",
+   "docket": "26-2485",
+   "title": "MV Transportation, Inc. v. Amalgamated Transit Union Local 1637",
+   "date": "2027-03-10",
+   "time_local": "09:00",
+   "tz": "America/Los_Angeles",
+   "location": "Las Vegas",
+   "room": "Courtroom 7C",
+   "origin": "Civil · NV",
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-10&loc=LV",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-26-279-2027-03-10",
+   "court": "ca9",
+   "docket": "26-279",
+   "title": "Budget Rent A Car System, Inc., et al. v. Chesebro, et al.",
+   "date": "2027-03-10",
+   "time_local": "09:00",
+   "tz": "America/Los_Angeles",
+   "location": "Las Vegas",
+   "room": "Courtroom 7C",
+   "origin": "Civil · NV",
+   "issue": null,
+   "notes": [
+    "15 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-10&loc=LV",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-26-2975-2027-03-10",
+   "court": "ca9",
+   "docket": "26-2975",
+   "title": "Basquez v. Blanche",
+   "date": "2027-03-10",
+   "time_local": "09:00",
+   "tz": "America/Los_Angeles",
+   "location": "San Francisco",
+   "room": "Courtroom 3, 3rd Floor Rm 307",
+   "origin": "Immigration · C. CA",
+   "issue": null,
+   "notes": [
+    "15 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-10&loc=SF",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-26-519-2027-03-10",
+   "court": "ca9",
+   "docket": "26-519",
+   "title": "Panday v. Blanche",
+   "date": "2027-03-10",
+   "time_local": "09:00",
+   "tz": "America/Los_Angeles",
+   "location": "Seattle",
+   "room": "7th Floor Courtroom 2",
+   "origin": "Immigration · W. WA",
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-10&loc=SE",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-26-788-2027-03-10",
+   "court": "ca9",
+   "docket": "26-788",
+   "title": "Husok v. NP Red Rock, LLC, et al.",
+   "date": "2027-03-10",
+   "time_local": "09:00",
+   "tz": "America/Los_Angeles",
+   "location": "Las Vegas",
+   "room": "Courtroom 7C",
+   "origin": "Civil · NV",
+   "issue": null,
+   "notes": [
+    "15 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-10&loc=LV",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-26-888-2027-03-10",
+   "court": "ca9",
+   "docket": "26-888",
+   "title": "Mejia-Lara v. Blanche",
+   "date": "2027-03-10",
+   "time_local": "09:00",
+   "tz": "America/Los_Angeles",
+   "location": "San Francisco",
+   "room": "Courtroom 3, 3rd Floor Rm 307",
+   "origin": "Immigration · E. CA",
+   "issue": null,
+   "notes": [
+    "15 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-10&loc=SF",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-22-1166-2027-03-11",
+   "court": "ca9",
+   "docket": "22-1166",
+   "title": "Diaz-Ramirez v. Blanche",
+   "date": "2027-03-11",
+   "time_local": "09:00",
+   "tz": "America/Los_Angeles",
+   "location": "San Francisco",
+   "room": "Courtroom 1, 3rd Floor Rm 338",
+   "origin": "Immigration · N. CA",
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-11&loc=SF",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-22-1654-2027-03-11",
+   "court": "ca9",
+   "docket": "22-1654",
+   "title": "Lopez Ruiz v. Blanche",
+   "date": "2027-03-11",
+   "time_local": "09:00",
+   "tz": "America/Los_Angeles",
+   "location": "Las Vegas",
+   "room": "Courtroom 7C",
+   "origin": "Immigration · NV",
+   "issue": null,
+   "notes": [
+    "15 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-11&loc=LV",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-22-690-2027-03-11",
+   "court": "ca9",
+   "docket": "22-690",
+   "title": "Rodriguez-Castro, et al. v. Blanche",
+   "date": "2027-03-11",
+   "time_local": "09:00",
+   "tz": "America/Los_Angeles",
+   "location": "Las Vegas",
+   "room": "Courtroom 7C",
+   "origin": "Immigration · NV",
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-11&loc=LV",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-25-3872-2027-03-11",
+   "court": "ca9",
+   "docket": "25-3872",
+   "title": "Padilla Garcia v. Blanche",
+   "date": "2027-03-11",
+   "time_local": "09:00",
+   "tz": "America/Los_Angeles",
+   "location": "Las Vegas",
+   "room": "Courtroom 7C",
+   "origin": "Immigration · NV",
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-11&loc=LV",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-25-4642-2027-03-11",
+   "court": "ca9",
+   "docket": "25-4642",
+   "title": "Andrade v. Price",
+   "date": "2027-03-11",
+   "time_local": "09:00",
+   "tz": "America/Los_Angeles",
+   "location": "San Francisco",
+   "room": "Courtroom 1, 3rd Floor Rm 338",
+   "origin": "Habeas · N. CA",
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-11&loc=SF",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-25-5065-2027-03-11",
+   "court": "ca9",
+   "docket": "25-5065",
+   "title": "Wo Qi v. Exchange Union Company",
+   "date": "2027-03-11",
+   "time_local": "09:00",
+   "tz": "America/Los_Angeles",
+   "location": "San Francisco",
+   "room": "Courtroom 1, 3rd Floor Rm 338",
+   "origin": "Civil · N. CA",
+   "issue": null,
+   "notes": [
+    "15 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-11&loc=SF",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-25-6332-2027-03-11",
+   "court": "ca9",
+   "docket": "25-6332",
+   "title": "Chung v. Rosen, et al.",
+   "date": "2027-03-11",
+   "time_local": "09:00",
+   "tz": "America/Los_Angeles",
+   "location": "San Francisco",
+   "room": "Courtroom 1, 3rd Floor Rm 338",
+   "origin": "Civil · N. CA",
+   "issue": null,
+   "notes": [
+    "15 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-11&loc=SF",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-25-6549-2027-03-11",
+   "court": "ca9",
+   "docket": "25-6549",
+   "title": "Glover, Jr. v. Attorney General of the State of Nevada, et al.",
+   "date": "2027-03-11",
+   "time_local": "09:00",
+   "tz": "America/Los_Angeles",
+   "location": "Las Vegas",
+   "room": "Courtroom 7C",
+   "origin": "Habeas · NV",
+   "issue": null,
+   "notes": [
+    "15 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-11&loc=LV",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-25-6575-2027-03-11",
+   "court": "ca9",
+   "docket": "25-6575",
+   "title": "Tiaffay v. Royal, et al.",
+   "date": "2027-03-11",
+   "time_local": "09:00",
+   "tz": "America/Los_Angeles",
+   "location": "Las Vegas",
+   "room": "Courtroom 7C",
+   "origin": "Habeas · NV",
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-11&loc=LV",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-25-6686-2027-03-11",
+   "court": "ca9",
+   "docket": "25-6686",
+   "title": "Beauregard, et al. v. Sampson, et al.",
+   "date": "2027-03-11",
+   "time_local": "09:00",
+   "tz": "America/Los_Angeles",
+   "location": "Las Vegas",
+   "room": "Courtroom 7C",
+   "origin": "Civil · NV",
+   "issue": null,
+   "notes": [
+    "15 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-11&loc=LV",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-25-7325-2027-03-11",
+   "court": "ca9",
+   "docket": "25-7325",
+   "title": "Qi, et al. v. Exchange Union Company, et al",
+   "date": "2027-03-11",
+   "time_local": "09:00",
+   "tz": "America/Los_Angeles",
+   "location": "San Francisco",
+   "room": "Courtroom 1, 3rd Floor Rm 338",
+   "origin": "Civil · N. CA",
+   "issue": null,
+   "notes": [
+    "15 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-11&loc=SF",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-26-3467-2027-03-11",
+   "court": "ca9",
+   "docket": "26-3467",
+   "title": "USA v. Chan",
+   "date": "2027-03-11",
+   "time_local": "09:00",
+   "tz": "America/Los_Angeles",
+   "location": "San Francisco",
+   "room": "Courtroom 1, 3rd Floor Rm 338",
+   "origin": "Criminal · N. CA",
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-11&loc=SF",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-22-1703-2027-03-11",
+   "court": "ca9",
+   "docket": "22-1703",
+   "title": "Godinez-Cruz, et al. v. Blanche",
+   "date": "2027-03-11",
+   "time_local": "09:30",
+   "tz": "America/Los_Angeles",
+   "location": "Seattle",
+   "room": "7th Floor Courtroom 2",
+   "origin": "Immigration · W. WA",
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-11&loc=SE",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-25-1438-2027-03-11",
+   "court": "ca9",
+   "docket": "25-1438",
+   "title": "Singh v. Blanche",
+   "date": "2027-03-11",
+   "time_local": "09:30",
+   "tz": "America/Los_Angeles",
+   "location": "San Francisco",
+   "room": "Courtroom 3, 3rd Floor Rm 307",
+   "origin": "Immigration · S. CA",
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-11&loc=SF",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-25-2142-2027-03-11",
+   "court": "ca9",
+   "docket": "25-2142",
+   "title": "La Rosa Anton, et al. v. Blanche",
+   "date": "2027-03-11",
+   "time_local": "09:30",
+   "tz": "America/Los_Angeles",
+   "location": "San Francisco",
+   "room": "Courtroom 3, 3rd Floor Rm 307",
+   "origin": "Immigration · W. WA",
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-11&loc=SF",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-25-2403-2027-03-11",
+   "court": "ca9",
+   "docket": "25-2403",
+   "title": "Mendoza Pablo, et al. v. Blanche",
+   "date": "2027-03-11",
+   "time_local": "09:30",
+   "tz": "America/Los_Angeles",
+   "location": "San Francisco",
+   "room": "Courtroom 3, 3rd Floor Rm 307",
+   "origin": "Immigration · N. CA",
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-11&loc=SF",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-25-2910-2027-03-11",
+   "court": "ca9",
+   "docket": "25-2910",
+   "title": "Ramirez Ramos, et al. v. Blanche",
+   "date": "2027-03-11",
+   "time_local": "09:30",
+   "tz": "America/Los_Angeles",
+   "location": "Seattle",
+   "room": "7th Floor Courtroom 2",
+   "origin": "Immigration · W. WA",
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-11&loc=SE",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-25-4962-2027-03-11",
+   "court": "ca9",
+   "docket": "25-4962",
+   "title": "Peace Ranch, LLC v. Newsom, et al.",
+   "date": "2027-03-11",
+   "time_local": "09:30",
+   "tz": "America/Los_Angeles",
+   "location": "San Francisco",
+   "room": "Courtroom 3, 3rd Floor Rm 307",
+   "origin": "Civil · E. CA",
+   "issue": null,
+   "notes": [
+    "15 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-11&loc=SF",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-25-6542-2027-03-11",
+   "court": "ca9",
+   "docket": "25-6542",
+   "title": "USA v. Czekala",
+   "date": "2027-03-11",
+   "time_local": "09:30",
+   "tz": "America/Los_Angeles",
+   "location": "Seattle",
+   "room": "7th Floor Courtroom 2",
+   "origin": "Criminal · E. WA",
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-11&loc=SE",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-25-6604-2027-03-11",
+   "court": "ca9",
+   "docket": "25-6604",
+   "title": "Figueroa Balderrama v. Blanche",
+   "date": "2027-03-11",
+   "time_local": "09:30",
+   "tz": "America/Los_Angeles",
+   "location": "San Francisco",
+   "room": "Courtroom 3, 3rd Floor Rm 307",
+   "origin": "Immigration · C. CA",
+   "issue": null,
+   "notes": [
+    "15 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-11&loc=SF",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-25-8129-2027-03-11",
+   "court": "ca9",
+   "docket": "25-8129",
+   "title": "United States of America, et al. v. ACF Industries, LLC, et al.",
+   "date": "2027-03-11",
+   "time_local": "09:30",
+   "tz": "America/Los_Angeles",
+   "location": "Seattle",
+   "room": "7th Floor Courtroom 2",
+   "origin": "Civil · OR",
+   "issue": null,
+   "notes": [
+    "20 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-11&loc=SE",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-26-2514-2027-03-11",
+   "court": "ca9",
+   "docket": "26-2514",
+   "title": "USA v. Aung",
+   "date": "2027-03-11",
+   "time_local": "09:30",
+   "tz": "America/Los_Angeles",
+   "location": "Seattle",
+   "room": "7th Floor Courtroom 2",
+   "origin": "Criminal · E. WA",
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-11&loc=SE",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-26-2538-2027-03-11",
+   "court": "ca9",
+   "docket": "26-2538",
+   "title": "USA v. Aung",
+   "date": "2027-03-11",
+   "time_local": "09:30",
+   "tz": "America/Los_Angeles",
+   "location": "Seattle",
+   "room": "7th Floor Courtroom 2",
+   "origin": "Criminal · E. WA",
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-11&loc=SE",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-26-4090-2027-03-11",
+   "court": "ca9",
+   "docket": "26-4090",
+   "title": "Easa v. Norco, Inc., et al.",
+   "date": "2027-03-11",
+   "time_local": "09:30",
+   "tz": "America/Los_Angeles",
+   "location": "Seattle",
+   "room": "7th Floor Courtroom 2",
+   "origin": "Civil · W. WA",
+   "issue": null,
+   "notes": [
+    "15 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-11&loc=SE",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-26-4280-2027-03-11",
+   "court": "ca9",
+   "docket": "26-4280",
+   "title": "Lamharzi Alaoui v. Segway, Inc., et al.",
+   "date": "2027-03-11",
+   "time_local": "09:30",
+   "tz": "America/Los_Angeles",
+   "location": "San Francisco",
+   "room": "Courtroom 3, 3rd Floor Rm 307",
+   "origin": "Civil · C. CA",
+   "issue": null,
+   "notes": [
+    "15 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-11&loc=SF",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-21-822-2027-03-12",
+   "court": "ca9",
+   "docket": "21-822",
+   "title": "Singh v. Blanche",
+   "date": "2027-03-12",
+   "time_local": "09:00",
+   "tz": "America/Los_Angeles",
+   "location": "San Francisco",
+   "room": "Courtroom 1, 3rd Floor Rm 338",
+   "origin": "Immigration · N. CA",
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-12&loc=SF",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-21-880-2027-03-12",
+   "court": "ca9",
+   "docket": "21-880",
+   "title": "Fonseca-Ramirez v. Blanche",
+   "date": "2027-03-12",
+   "time_local": "09:00",
+   "tz": "America/Los_Angeles",
+   "location": "Las Vegas",
+   "room": "Courtroom 7C",
+   "origin": "Immigration · NV",
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-12&loc=LV",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-21-935-2027-03-12",
+   "court": "ca9",
+   "docket": "21-935",
+   "title": "Torres Cruz v. Blanche",
+   "date": "2027-03-12",
+   "time_local": "09:00",
+   "tz": "America/Los_Angeles",
+   "location": "San Francisco",
+   "room": "Courtroom 1, 3rd Floor Rm 338",
+   "origin": "Immigration · N. CA",
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-12&loc=SF",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-22-1-2027-03-12",
+   "court": "ca9",
+   "docket": "22-1",
+   "title": "Aleman-Mendoza, et al. v. Blanche",
+   "date": "2027-03-12",
+   "time_local": "09:00",
+   "tz": "America/Los_Angeles",
+   "location": "Las Vegas",
+   "room": "Courtroom 7C",
+   "origin": "Immigration · NV",
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-12&loc=LV",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-22-2099-2027-03-12",
+   "court": "ca9",
+   "docket": "22-2099",
+   "title": "Juarez Lopez v. Blanche",
+   "date": "2027-03-12",
+   "time_local": "09:00",
+   "tz": "America/Los_Angeles",
+   "location": "Las Vegas",
+   "room": "Courtroom 7C",
+   "origin": "Immigration · NV",
+   "issue": null,
+   "notes": [
+    "15 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-12&loc=LV",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-23-1002-2027-03-12",
+   "court": "ca9",
+   "docket": "23-1002",
+   "title": "Alvarado Lopez, et al. v. Blanche",
+   "date": "2027-03-12",
+   "time_local": "09:00",
+   "tz": "America/Los_Angeles",
+   "location": "San Francisco",
+   "room": "Courtroom 1, 3rd Floor Rm 338",
+   "origin": "Immigration · N. CA",
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-12&loc=SF",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-23-1468-2027-03-12",
+   "court": "ca9",
+   "docket": "23-1468",
+   "title": "Desai v. Blanche",
+   "date": "2027-03-12",
+   "time_local": "09:00",
+   "tz": "America/Los_Angeles",
+   "location": "San Francisco",
+   "room": "Courtroom 1, 3rd Floor Rm 338",
+   "origin": "Immigration · C. CA",
+   "issue": null,
+   "notes": [
+    "15 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-12&loc=SF",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-23-578-2027-03-12",
+   "court": "ca9",
+   "docket": "23-578",
+   "title": "Alas, et al. v. Blanche",
+   "date": "2027-03-12",
+   "time_local": "09:00",
+   "tz": "America/Los_Angeles",
+   "location": "Las Vegas",
+   "room": "Courtroom 7C",
+   "origin": "Immigration · NV",
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-12&loc=LV",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-25-3605-2027-03-12",
+   "court": "ca9",
+   "docket": "25-3605",
+   "title": "Bois v. Levi Strauss and Co., et al.",
+   "date": "2027-03-12",
+   "time_local": "09:00",
+   "tz": "America/Los_Angeles",
+   "location": "San Francisco",
+   "room": "Courtroom 1, 3rd Floor Rm 338",
+   "origin": "Civil · N. CA",
+   "issue": null,
+   "notes": [
+    "15 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-12&loc=SF",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-25-3782-2027-03-12",
+   "court": "ca9",
+   "docket": "25-3782",
+   "title": "Monk, et al. v. Wellpath, LLC, et al.",
+   "date": "2027-03-12",
+   "time_local": "09:00",
+   "tz": "America/Los_Angeles",
+   "location": "San Francisco",
+   "room": "Courtroom 1, 3rd Floor Rm 338",
+   "origin": "Civil · N. CA",
+   "issue": null,
+   "notes": [
+    "15 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-12&loc=SF",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-25-4159-2027-03-12",
+   "court": "ca9",
+   "docket": "25-4159",
+   "title": "Bobokulov v. Blanche",
+   "date": "2027-03-12",
+   "time_local": "09:00",
+   "tz": "America/Los_Angeles",
+   "location": "Las Vegas",
+   "room": "Courtroom 7C",
+   "origin": "Immigration · NV",
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-12&loc=LV",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-25-4999-2027-03-12",
+   "court": "ca9",
+   "docket": "25-4999",
+   "title": "Arevalo Castillo, et al. v. Blanche",
+   "date": "2027-03-12",
+   "time_local": "09:00",
+   "tz": "America/Los_Angeles",
+   "location": "Las Vegas",
+   "room": "Courtroom 7C",
+   "origin": "Immigration · NV",
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-12&loc=LV",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-26-2588-2027-03-12",
+   "court": "ca9",
+   "docket": "26-2588",
+   "title": "Ribar v. State of Nevada, et al.",
+   "date": "2027-03-12",
+   "time_local": "09:00",
+   "tz": "America/Los_Angeles",
+   "location": "Las Vegas",
+   "room": "Courtroom 7C",
+   "origin": "Civil · NV",
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-12&loc=LV",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-21-513-2027-03-12",
+   "court": "ca9",
+   "docket": "21-513",
+   "title": "Singh v. Blanche",
+   "date": "2027-03-12",
+   "time_local": "09:30",
+   "tz": "America/Los_Angeles",
+   "location": "San Francisco",
+   "room": "Courtroom 3, 3rd Floor Rm 307",
+   "origin": "Immigration · W. WA",
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-12&loc=SF",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-22-1997-2027-03-12",
+   "court": "ca9",
+   "docket": "22-1997",
+   "title": "Diouck v. Blanche",
+   "date": "2027-03-12",
+   "time_local": "09:30",
+   "tz": "America/Los_Angeles",
+   "location": "Seattle",
+   "room": "7th Floor Courtroom 2",
+   "origin": "Immigration · W. WA",
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-12&loc=SE",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-22-2060-2027-03-12",
+   "court": "ca9",
+   "docket": "22-2060",
+   "title": "Iriarte-Flores v. Blanche",
+   "date": "2027-03-12",
+   "time_local": "09:30",
+   "tz": "America/Los_Angeles",
+   "location": "San Francisco",
+   "room": "Courtroom 3, 3rd Floor Rm 307",
+   "origin": "Immigration · N. CA",
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-12&loc=SF",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-23-971-2027-03-12",
+   "court": "ca9",
+   "docket": "23-971",
+   "title": "Lucas Rivas, et al. v. Blanche",
+   "date": "2027-03-12",
+   "time_local": "09:30",
+   "tz": "America/Los_Angeles",
+   "location": "San Francisco",
+   "room": "Courtroom 3, 3rd Floor Rm 307",
+   "origin": "Immigration · N. CA",
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-12&loc=SF",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-24-7659-2027-03-12",
+   "court": "ca9",
+   "docket": "24-7659",
+   "title": "Fall v. Blanche",
+   "date": "2027-03-12",
+   "time_local": "09:30",
+   "tz": "America/Los_Angeles",
+   "location": "Seattle",
+   "room": "7th Floor Courtroom 2",
+   "origin": "Immigration · W. WA",
+   "issue": null,
+   "notes": [
+    "15 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-12&loc=SE",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-24-7660-2027-03-12",
+   "court": "ca9",
+   "docket": "24-7660",
+   "title": "Ndiaye v. Blanche",
+   "date": "2027-03-12",
+   "time_local": "09:30",
+   "tz": "America/Los_Angeles",
+   "location": "Seattle",
+   "room": "7th Floor Courtroom 2",
+   "origin": "Immigration · W. WA",
+   "issue": null,
+   "notes": [
+    "15 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-12&loc=SE",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-24-7661-2027-03-12",
+   "court": "ca9",
+   "docket": "24-7661",
+   "title": "Niang v. Blanche",
+   "date": "2027-03-12",
+   "time_local": "09:30",
+   "tz": "America/Los_Angeles",
+   "location": "Seattle",
+   "room": "7th Floor Courtroom 2",
+   "origin": "Immigration · W. WA",
+   "issue": null,
+   "notes": [
+    "15 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-12&loc=SE",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-25-2417-2027-03-12",
+   "court": "ca9",
+   "docket": "25-2417",
+   "title": "Diouck v. Blanche",
+   "date": "2027-03-12",
+   "time_local": "09:30",
+   "tz": "America/Los_Angeles",
+   "location": "Seattle",
+   "room": "7th Floor Courtroom 2",
+   "origin": "Immigration · W. WA",
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-12&loc=SE",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-25-5250-2027-03-12",
+   "court": "ca9",
+   "docket": "25-5250",
+   "title": "O'Neill v. Commissioner of Internal Revenue",
+   "date": "2027-03-12",
+   "time_local": "09:30",
+   "tz": "America/Los_Angeles",
+   "location": "Seattle",
+   "room": "7th Floor Courtroom 2",
+   "origin": "Tax Court · IRS",
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-12&loc=SE",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-25-5297-2027-03-12",
+   "court": "ca9",
+   "docket": "25-5297",
+   "title": "Fall v. Blanche",
+   "date": "2027-03-12",
+   "time_local": "09:30",
+   "tz": "America/Los_Angeles",
+   "location": "Seattle",
+   "room": "7th Floor Courtroom 2",
+   "origin": "Immigration · W. WA",
+   "issue": null,
+   "notes": [
+    "15 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-12&loc=SE",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-25-5298-2027-03-12",
+   "court": "ca9",
+   "docket": "25-5298",
+   "title": "Ndiaye v. Blanche",
+   "date": "2027-03-12",
+   "time_local": "09:30",
+   "tz": "America/Los_Angeles",
+   "location": "Seattle",
+   "room": "7th Floor Courtroom 2",
+   "origin": "Immigration · W. WA",
+   "issue": null,
+   "notes": [
+    "15 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-12&loc=SE",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-25-5299-2027-03-12",
+   "court": "ca9",
+   "docket": "25-5299",
+   "title": "Niang v. Blanche",
+   "date": "2027-03-12",
+   "time_local": "09:30",
+   "tz": "America/Los_Angeles",
+   "location": "Seattle",
+   "room": "7th Floor Courtroom 2",
+   "origin": "Immigration · W. WA",
+   "issue": null,
+   "notes": [
+    "15 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-12&loc=SE",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-25-5364-2027-03-12",
+   "court": "ca9",
+   "docket": "25-5364",
+   "title": "Intel Investor Group, et al. v. Intel Corporation, et al.",
+   "date": "2027-03-12",
+   "time_local": "09:30",
+   "tz": "America/Los_Angeles",
+   "location": "San Francisco",
+   "room": "Courtroom 3, 3rd Floor Rm 307",
+   "origin": "Civil · N. CA",
+   "issue": null,
+   "notes": [
+    "15 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-12&loc=SF",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-25-6169-2027-03-12",
+   "court": "ca9",
+   "docket": "25-6169",
+   "title": "Barbee v. Hoskins",
+   "date": "2027-03-12",
+   "time_local": "09:30",
+   "tz": "America/Los_Angeles",
+   "location": "San Francisco",
+   "room": "Courtroom 3, 3rd Floor Rm 307",
+   "origin": "Bankruptcy · N. CA",
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-12&loc=SF",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-25-6318-2027-03-12",
+   "court": "ca9",
+   "docket": "25-6318",
+   "title": "Kensington Apartment Properties, LLC v. Loanvest IX, LP, et al.",
+   "date": "2027-03-12",
+   "time_local": "09:30",
+   "tz": "America/Los_Angeles",
+   "location": "San Francisco",
+   "room": "Courtroom 3, 3rd Floor Rm 307",
+   "origin": "Bankruptcy · N. CA",
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-12&loc=SF",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-26-5411-2027-03-12",
+   "court": "ca9",
+   "docket": "26-5411",
+   "title": "Runkle v. Tate, et al.",
+   "date": "2027-03-12",
+   "time_local": "09:30",
+   "tz": "America/Los_Angeles",
+   "location": "San Francisco",
+   "room": "Courtroom 3, 3rd Floor Rm 307",
+   "origin": "Civil · N. CA",
+   "issue": null,
+   "notes": [
+    "15 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-12&loc=SF",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
+  },
+  {
+   "id": "ca9-26-944-2027-03-12",
+   "court": "ca9",
+   "docket": "26-944",
+   "title": "Dorondo v. Commissioner of Internal Revenue",
+   "date": "2027-03-12",
+   "time_local": "09:30",
+   "tz": "America/Los_Angeles",
+   "location": "Seattle",
+   "room": "7th Floor Courtroom 2",
+   "origin": "Tax Court · IRS",
+   "issue": null,
+   "notes": [
+    "10 min per side"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-03-12&loc=SE",
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
+   },
+   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   }
  ],
  "sessions": [
