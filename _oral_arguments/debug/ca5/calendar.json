@@ -1,5 +1,5 @@
 {
- "today": "2026-12-27",
+ "today": "2026-12-28",
  "days": [
   {
    "date": "2026-12-01",
@@ -661,14 +661,18 @@
   {
    "date": "2027-01-05",
    "notes": [],
-   "panelVisible": false,
+   "panelVisible": true,
    "panels": [
     {
      "city": "New Orleans, LA",
      "room": "West Courtroom",
      "building": "John Minor Wisdom United States Court of Appeals Building",
      "amPm": "a",
-     "judges": [],
+     "judges": [
+      "Jones",
+      "Smith",
+      "Oldham"
+     ],
      "chief": null,
      "notes": [],
      "now": null,
@@ -736,15 +740,19 @@
   {
    "date": "2027-01-06",
    "notes": [],
-   "panelVisible": false,
+   "panelVisible": true,
    "panels": [
     {
      "city": "New Orleans, LA",
      "room": "En Banc Courtroom",
      "building": "John Minor Wisdom United States Court of Appeals Building",
      "amPm": "a",
-     "judges": [],
-     "chief": null,
+     "judges": [
+      "Elrod",
+      "Higginson",
+      "Duncan"
+     ],
+     "chief": "Elrod",
      "notes": [],
      "now": null,
      "streamUrl": "https://5thcircuit.streamguys1.com/enbanc",
@@ -800,7 +808,11 @@
      "room": "West Courtroom",
      "building": "John Minor Wisdom United States Court of Appeals Building",
      "amPm": "a",
-     "judges": [],
+     "judges": [
+      "Jones",
+      "Smith",
+      "Oldham"
+     ],
      "chief": null,
      "notes": [],
      "now": null,
@@ -868,15 +880,19 @@
   {
    "date": "2027-01-07",
    "notes": [],
-   "panelVisible": false,
+   "panelVisible": true,
    "panels": [
     {
      "city": "New Orleans, LA",
      "room": "En Banc Courtroom",
      "building": "John Minor Wisdom United States Court of Appeals Building",
      "amPm": "a",
-     "judges": [],
-     "chief": null,
+     "judges": [
+      "Elrod",
+      "Higginson",
+      "Duncan"
+     ],
+     "chief": "Elrod",
      "notes": [],
      "now": null,
      "streamUrl": "https://5thcircuit.streamguys1.com/enbanc",
@@ -932,8 +948,12 @@
      "room": "En Banc Courtroom",
      "building": "John Minor Wisdom United States Court of Appeals Building",
      "amPm": "p",
-     "judges": [],
-     "chief": null,
+     "judges": [
+      "Elrod",
+      "Higginson",
+      "Duncan"
+     ],
+     "chief": "Elrod",
      "notes": [],
      "now": null,
      "streamUrl": "https://5thcircuit.streamguys1.com/enbanc",
@@ -956,7 +976,11 @@
      "room": "West Courtroom",
      "building": "John Minor Wisdom United States Court of Appeals Building",
      "amPm": "a",
-     "judges": [],
+     "judges": [
+      "Jones",
+      "Smith",
+      "Oldham"
+     ],
      "chief": null,
      "notes": [],
      "now": null,
@@ -1002,15 +1026,19 @@
   {
    "date": "2027-01-08",
    "notes": [],
-   "panelVisible": false,
+   "panelVisible": true,
    "panels": [
     {
      "city": "New Orleans, LA",
      "room": "En Banc Courtroom",
      "building": "John Minor Wisdom United States Court of Appeals Building",
      "amPm": "a",
-     "judges": [],
-     "chief": null,
+     "judges": [
+      "Elrod",
+      "Higginson",
+      "Duncan"
+     ],
+     "chief": "Elrod",
      "notes": [],
      "now": null,
      "streamUrl": "https://5thcircuit.streamguys1.com/enbanc",

@@ -2,7 +2,7 @@
   "court": "scotus",
   "name": "Supreme Court of the United States",
   "term": "October Term 2026",
-  "generated_at": "2026-12-27T18:06:20+00:00",
+  "generated_at": "2026-12-28T22:32:09+00:00",
   "sources": [
     "https://www.supremecourt.gov/oral_arguments/calendarsandlists.aspx",
     "https://www.supremecourt.gov/oral_arguments/argument_audio/2026",
@@ -1204,6 +1204,160 @@
         "live": "https://www.supremecourt.gov/",
         "qp": "https://www.supremecourt.gov/qp/25-01131qp.pdf",
         "docket": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/25-1131.html"
+      }
+    },
+    {
+      "id": "scotus-26-104",
+      "court": "scotus",
+      "docket": "26-104",
+      "title": "Sukmanowski v. Barbosa Da Cunha",
+      "date": "2027-02-22",
+      "time_et": "10:00",
+      "time_note": "Court convenes at 10 a.m. ET; cases are heard in calendar order, so later cases start after the earlier argument ends.",
+      "order": 1,
+      "lower_court": "United States Court of Appeals for the Second Circuit",
+      "question": "Whether 8 U.S.C. 1225(b)(2)(A) mandates the detention pending removal proceedings of aliens who, like respondent, are present in the United States without having been admitted.",
+      "question_full": "26-104 SUKMANOWSKI V. BARBOSA DA CUNHA DECISION BELOW: 175 F.4th 61 CERT. GRANTED 10/1/2026 QUESTION PRESENTED: Whether 8 U.S.C. 1225(b)(2)(A) mandates the detention pending removal proceedings of aliens who, like respondent, are present in the United States without having been admitted. LOWER COURT CASE NUMBER: 25-3141",
+      "note": null,
+      "argued": false,
+      "links": {
+        "recording": null,
+        "recording_expected": "https://www.supremecourt.gov/oral_arguments/audio/2026/26-104",
+        "live": "https://www.supremecourt.gov/",
+        "qp": "https://www.supremecourt.gov/qp/26-00104qp.pdf",
+        "docket": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26-104.html"
+      }
+    },
+    {
+      "id": "scotus-25-7026",
+      "court": "scotus",
+      "docket": "25-7026",
+      "title": "Berry v. United States",
+      "date": "2027-02-22",
+      "time_et": "11:00",
+      "time_note": "Court convenes at 10 a.m. ET; cases are heard in calendar order, so later cases start after the earlier argument ends.",
+      "order": 2,
+      "lower_court": "United States Court of Appeals for the Eleventh Circuit",
+      "question": "Under the Antiterrorism and Effective Death Penalty Act of 1996 (AEDPA), an appeal may not be taken from a final order in a federal habeas proceeding unless a circuit judge or justice issues a \"certificate of appealability\" (COA). 28 U.S.C.§ 2253(c (1). A COA may issue only if the prisoner makes a \"substantial showing of the denial of a constitutional right.\" 28 U.S.C. § 2253(c)(2). To do so, the prisoner must show that \"reasonable jurists could debate\" whether the petition should have been resolved in a different manner. Slack v. McDaniel, 529 U.S. 473, A484 (2000). The question presented is: Whether a certificate of appealability under 28 U.S.C. § 2253 should be granted where the issue that the petitioner seeks to raise on appeal has been resolved against him by binding circuit precedent but has been resolved in his favor by another circuit.",
+      "question_full": "25-7026 BERRY V. UNITED STATES DECISION BELOW: 2026 WL 706333 CERT. GRANTED 10/13/2026 QUESTION PRESENTED: Under the Antiterrorism and Effective Death Penalty Act of 1996 (AEDPA), an appeal may not be taken from a final order in a federal habeas proceeding unless a circuit judge or justice issues a \"certificate of appealability\" (COA). 28 U.S.C.§ 2253(c (1). A COA may issue only if the prisoner makes a \"substantial showing of the denial of a constitutional right.\" 28 U.S.C. § 2253(c)(2). To do so, the prisoner must show that \"reasonable jurists could debate\" whether the petition should have been resolved in a different manner. Slack v. McDaniel, 529 U.S. 473, A484 (2000). The question presented is: Whether a certificate of appealability under 28 U.S.C. § 2253 should be granted where the issue that the petitioner seeks to raise on appeal has been resolved against him by binding circuit precedent but has been resolved in his favor by another circuit. LOWER COURT CASE NUMBER: 25-12042",
+      "note": null,
+      "argued": false,
+      "links": {
+        "recording": null,
+        "recording_expected": "https://www.supremecourt.gov/oral_arguments/audio/2026/25-7026",
+        "live": "https://www.supremecourt.gov/",
+        "qp": "https://www.supremecourt.gov/qp/25-07026qp.pdf",
+        "docket": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/25-7026.html"
+      }
+    },
+    {
+      "id": "scotus-25-1408",
+      "court": "scotus",
+      "docket": "25-1408",
+      "title": "Goldman Sachs Bank USA v. Brown",
+      "date": "2027-02-23",
+      "time_et": "10:00",
+      "time_note": "Court convenes at 10 a.m. ET; cases are heard in calendar order, so later cases start after the earlier argument ends.",
+      "order": 1,
+      "lower_court": "United States Court of Appeals for the Fourth Circuit",
+      "question": "The Federal Arbitration Act (FAA) commands that arbitration agreements \"shall be valid, irrevocable, and enforceable, save upon such grounds as exist at law or in equity for the revocation of any contract.\" 9 U.S.C. § 2. That command extends to federal statutory claims-and may be displaced only by a \"clear and manifest\" congressional command to the contrary. Epic Sys. Corp. v. Lewis, 584 U.S. 497, 51011 (2018). For decades, this Court has \"rejected every . . . effort\" to conjure such a conflict, across statutes ranging from the Sherman Act to the Age Discrimination in Employment Act (ADEA) to the Racketeer Influenced and Corrupt Organizations Act (RICO). Id. at 510, 516 (emphasis omitted). Yet the decision below held that Congress intended to displace the FAA with respect to claims seeking money damages for alleged violations of the Bankruptcy Code's automatic stay, reasoning that arbitration would \"interfere and conflict with the strong and established policies and purposes of the Bankruptcy Code.\" App.2a. That holding \"creates a clear circuit split\" with the Second Circuit's decision in MBNA America Bank, N.A. v. Hill, 436 F.3d 104 (2d Cir. 2006). Id. at 28a (King, J., dissenting",
+      "question_full": "25-1408 GOLDMAN SACHS BANK USA V. BROWN DECISION BELOW: 170 F.4th 249 CERT. GRANTED 11/6/2026 QUESTION PRESENTED: The Federal Arbitration Act (FAA) commands that arbitration agreements \"shall be valid, irrevocable, and enforceable, save upon such grounds as exist at law or in equity for the revocation of any contract.\" 9 U.S.C. § 2. That command extends to federal statutory claims-and may be displaced only by a \"clear and manifest\" congressional command to the contrary. Epic Sys. Corp. v. Lewis, 584 U.S. 497, 51011 (2018). For decades, this Court has \"rejected every . . . effort\" to conjure such a conflict, across statutes ranging from the Sherman Act to the Age Discrimination in Employment Act (ADEA) to the Racketeer Influenced and Corrupt Organizations Act (RICO). Id. at 510, 516 (emphasis omitted). Yet the decision below held that Congress intended to displace the FAA with respect to claims seeking money damages for alleged violations of the Bankruptcy Code's automatic stay, reasoning that arbitration would \"interfere and conflict with the strong and established policies and purposes of the Bankruptcy Code.\" App.2a. That holding \"creates a clear circuit split\" with the Second Circuit's decision in MBNA America Bank, N.A. v. Hill, 436 F.3d 104 (2d Cir. 2006). Id. at 28a (King, J., dissenting). It also deepens broader confusion over how this Court's arbitration precedents apply in bankruptcy. The question presented is: Whether, and under what circumstances, a bankruptcy court may override the FAA and refuse to honor a valid arbitration agreement with respect to Section 362(k) claims. LOWER COURT CASE NUMBER: 25-1439",
+      "note": null,
+      "argued": false,
+      "links": {
+        "recording": null,
+        "recording_expected": "https://www.supremecourt.gov/oral_arguments/audio/2026/25-1408",
+        "live": "https://www.supremecourt.gov/",
+        "qp": "https://www.supremecourt.gov/qp/25-01408qp.pdf",
+        "docket": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/25-1408.html"
+      }
+    },
+    {
+      "id": "scotus-25-1343",
+      "court": "scotus",
+      "docket": "25-1343",
+      "title": "Blanche, Attorney General v. Ozurumba",
+      "date": "2027-02-24",
+      "time_et": "10:00",
+      "time_note": "Court convenes at 10 a.m. ET; cases are heard in calendar order, so later cases start after the earlier argument ends.",
+      "order": 1,
+      "lower_court": "United States Court of Appeals for the Fourth Circuit",
+      "question": "An alien is removable and ineligible for various immigration benefits if he has provided material support to a terrorist organization. The question presented is whether, under 8 U.S.C. 1182(a)(3)(B)(iv)(Vl), such support must advance the organization's actual commission of terrorism to qualify for that bar.",
+      "question_full": "25-1343 BLANCHE V. OZURUMBA DECISION BELOW: 153 F.4th 396 CERT. GRANTED 10/13/2026 QUESTION PRESENTED: An alien is removable and ineligible for various immigration benefits if he has provided material support to a terrorist organization. The question presented is whether, under 8 U.S.C. 1182(a)(3)(B)(iv)(Vl), such support must advance the organization's actual commission of terrorism to qualify for that bar. LOWER COURT CASE NUMBER: 24-2070",
+      "note": null,
+      "argued": false,
+      "links": {
+        "recording": null,
+        "recording_expected": "https://www.supremecourt.gov/oral_arguments/audio/2026/25-1343",
+        "live": "https://www.supremecourt.gov/",
+        "qp": "https://www.supremecourt.gov/qp/25-01343qp.pdf",
+        "docket": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/25-1343.html"
+      }
+    },
+    {
+      "id": "scotus-26-12",
+      "court": "scotus",
+      "docket": "26-12",
+      "title": "Association for Education Fairness v. Montgomery County Bd. of Education",
+      "date": "2027-03-01",
+      "time_et": "10:00",
+      "time_note": "Court convenes at 10 a.m. ET; cases are heard in calendar order, so later cases start after the earlier argument ends.",
+      "order": 1,
+      "lower_court": "United States Court of Appeals for the Fourth Circuit",
+      "question": "WHETHER A PLAINTIFF CHALLENGING A FACIALLY NEUTRAL ADMISSIONS POLICY AS RACIALLY DISCRIMINATORY MUST ESTABLISH THAT THE TARGETED RACIAL GROUP SUFFERED AN AGGREGATE DISPARATE IMPACT RELATIVE TO ITS SHARE OF THE APPLICANT POOL.",
+      "question_full": "26-12 ASSOCIATION FOR EDUCATION FAIRNESS V. MONTGOMERY COUNTY BOARD OF ED. DECISION BELOW: 2026 WL 281028 GRANTED LIMITED TO THE FOLLOWING QUESTION: WHETHER A PLAINTIFF CHALLENGING A FACIALLY NEUTRAL ADMISSIONS POLICY AS RACIALLY DISCRIMINATORY MUST ESTABLISH THAT THE TARGETED RACIAL GROUP SUFFERED AN AGGREGATE DISPARATE IMPACT RELATIVE TO ITS SHARE OF THE APPLICANT POOL. CERT. GRANTED 10/19/2026 QUESTION PRESENTED: Whether a plaintiff alleging that a school district implemented facially-neutral admissions criteria for a racially discriminatory purpose must show that the criteria produced a disparate impact on the targeted racial group before a court may consider evidence of discriminatory intent. LOWER COURT CASE NUMBER: 23-1068",
+      "note": null,
+      "argued": false,
+      "links": {
+        "recording": null,
+        "recording_expected": "https://www.supremecourt.gov/oral_arguments/audio/2026/26-12",
+        "live": "https://www.supremecourt.gov/",
+        "qp": "https://www.supremecourt.gov/qp/26-00012qp.pdf",
+        "docket": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26-12.html"
+      }
+    },
+    {
+      "id": "scotus-25-1103",
+      "court": "scotus",
+      "docket": "25-1103",
+      "title": "U.S. Doge Service v. District Court for the District of Columbia",
+      "date": "2027-03-02",
+      "time_et": "10:00",
+      "time_note": "Court convenes at 10 a.m. ET; cases are heard in calendar order, so later cases start after the earlier argument ends.",
+      "order": 1,
+      "lower_court": "United States Court of Appeals for the District of Columbia Circuit",
+      "question": "The district court in this case entered a wide-ranging and intrusive discovery order against the U.S. DOGE Service (USDS)-a body within the Executive Office of the President tasked with advising the President-to determine whether that body's influence renders it an \"agency\" subject to the Freedom of Information Act (FOIA), 5 U.S.C. 552. This Court previously granted certiorari, vacated the court of appeals' denial of a writ of mandamus, and remanded for the court of appeals to \"narrow\" discovery in light of \"separation of powers concerns.\" On remand, respondent withdrew several of its discovery requests, and the court of appeals again denied the government's mandamus petition without any new analysis regarding the remaining discovery, which includes numerous requests for internal communications and a deposition of USDS's head. The questions presented are: 1. Whether the court of appeals' order departed from this Court's instructions and the separation-of-powers principles that this Court articulated in Cheney v. United States District Court, 542 U.S. 367 (2004). 2. Whether a court may order broad discovery against an Executive Office advisory body-potentially providing much informa",
+      "question_full": "25-1103 U.S. DOGE SERVICE V. USDC DC DECISION BELOW: 2025 WL 4661073 CERT. GRANTED 10/13/2026 QUESTION PRESENTED: The district court in this case entered a wide-ranging and intrusive discovery order against the U.S. DOGE Service (USDS)-a body within the Executive Office of the President tasked with advising the President-to determine whether that body's influence renders it an \"agency\" subject to the Freedom of Information Act (FOIA), 5 U.S.C. 552. This Court previously granted certiorari, vacated the court of appeals' denial of a writ of mandamus, and remanded for the court of appeals to \"narrow\" discovery in light of \"separation of powers concerns.\" On remand, respondent withdrew several of its discovery requests, and the court of appeals again denied the government's mandamus petition without any new analysis regarding the remaining discovery, which includes numerous requests for internal communications and a deposition of USDS's head. The questions presented are: 1. Whether the court of appeals' order departed from this Court's instructions and the separation-of-powers principles that this Court articulated in Cheney v. United States District Court, 542 U.S. 367 (2004). 2. Whether a court may order broad discovery against an Executive Office advisory body-potentially providing much information sought on the merits of a plaintiffs FOIA claims-to determine whether FOIA's disclosure requirements apply in the first place. LOWER COURT CASE NUMBER: 25-5130",
+      "note": null,
+      "argued": false,
+      "links": {
+        "recording": null,
+        "recording_expected": "https://www.supremecourt.gov/oral_arguments/audio/2026/25-1103",
+        "live": "https://www.supremecourt.gov/",
+        "qp": "https://www.supremecourt.gov/qp/25-01103qp.pdf",
+        "docket": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/25-1103.html"
+      }
+    },
+    {
+      "id": "scotus-26-204",
+      "court": "scotus",
+      "docket": "26-204",
+      "title": "Department of Justice v. Mcnutt",
+      "date": "2027-03-03",
+      "time_et": "10:00",
+      "time_note": "Court convenes at 10 a.m. ET; cases are heard in calendar order, so later cases start after the earlier argument ends.",
+      "order": 1,
+      "lower_court": "United States Court of Appeals for the Fifth Circuit",
+      "question": "Since the Founding era, Congress has imposed an excise tax on the production of distilled spirits. After documenting the extensive evasion of the government's efforts to collect the tax, Congress enacted a comprehensive scheme requiring distillation stills to be licensed and subject to inspection. One aspect of the scheme prohibited stills from being located in various places, including within residential properties-a restriction that has now been in effect for 160 years. In the decision below, the Fifth Circuit held that the location restrictions exceed Congress's enumerated powers, in direct conflict with a decision of the Sixth Circuit upholding the restriction on home distilling. The question presented is as follows: Whether the prohibition on the production of distilled spirits in particular locations, including \"in any dwelling house\" or \"in any shed, yard, or inclosure connected with any dwelling house,\" 26 U.S.C. 5178(a)(1)(B), is necessary and proper for carrying into execution Congress's enumerated power to lay and collect taxes.",
+      "question_full": "26-204 DEPT. OF JUSTICE V. SCOTT McNUTT DECISION BELOW: 173 F.4th 204 CERT. GRANTED 10/19/2026 QUESTION PRESENTED: Since the Founding era, Congress has imposed an excise tax on the production of distilled spirits. After documenting the extensive evasion of the government's efforts to collect the tax, Congress enacted a comprehensive scheme requiring distillation stills to be licensed and subject to inspection. One aspect of the scheme prohibited stills from being located in various places, including within residential properties-a restriction that has now been in effect for 160 years. In the decision below, the Fifth Circuit held that the location restrictions exceed Congress's enumerated powers, in direct conflict with a decision of the Sixth Circuit upholding the restriction on home distilling. The question presented is as follows: Whether the prohibition on the production of distilled spirits in particular locations, including \"in any dwelling house\" or \"in any shed, yard, or inclosure connected with any dwelling house,\" 26 U.S.C. 5178(a)(1)(B), is necessary and proper for carrying into execution Congress's enumerated power to lay and collect taxes. LOWER COURT CASE NUMBER: 24-10760",
+      "note": null,
+      "argued": false,
+      "links": {
+        "recording": null,
+        "recording_expected": "https://www.supremecourt.gov/oral_arguments/audio/2026/26-204",
+        "live": "https://www.supremecourt.gov/",
+        "qp": "https://www.supremecourt.gov/qp/26-00204qp.pdf",
+        "docket": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26-204.html"
       }
     }
   ]

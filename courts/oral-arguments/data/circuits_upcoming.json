@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T18:08:46+00:00",
+ "generated_at": "2026-12-28T22:33:29+00:00",
  "courts": [
   "ca1",
   "ca4",
@@ -16,26 +16,6 @@
   "ca2"
  ],
  "cases": [
-  {
-   "id": "ca1-24-1613-2026-12-14",
-   "court": "ca1",
-   "docket": "24-1613",
-   "title": "United States v. Rolando Rivera-Solis",
-   "date": "2026-12-14",
-   "time_local": "14:00",
-   "tz": "America/New_York",
-   "location": "Boston, MA",
-   "room": null,
-   "origin": null,
-   "issue": null,
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca1.uscourts.gov/sites/ca1/files/calendar.pdf",
-    "live": "https://www.ca1.uscourts.gov/courtlivestream"
-   },
-   "live_note": null
-  },
   {
    "id": "ca8-25-3227-2026-12-14",
    "court": "ca8",
@@ -1965,9 +1945,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://ecf.ca8.uscourts.gov/webcal/dec26stl.pdf",
-    "live": "https://www.ca8.uscourts.gov/news/",
-    "recording": "https://storage.courtlistener.com/mp3/2026/12/17/shelley_hause_v._city_of_fayetteville_ar_cl_1.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/108366/shelley-hause-v-city-of-fayetteville-ar/"
+    "live": "https://www.ca8.uscourts.gov/news/"
    },
    "live_note": "The 8th Circuit posts a public listen-in phone number before each session."
   },
@@ -1987,9 +1965,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://ecf.ca8.uscourts.gov/webcal/dec26stp.pdf",
-    "live": "https://www.ca8.uscourts.gov/news/",
-    "recording": "https://storage.courtlistener.com/mp3/2026/12/17/cargill_incorporated_v._national_union_fire_ins._co._of_pittsburgh_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/108371/cargill-incorporated-v-national-union-fire-ins-co-of-pittsburgh/"
+    "live": "https://www.ca8.uscourts.gov/news/"
    },
    "live_note": "The 8th Circuit posts a public listen-in phone number before each session."
   },
@@ -2009,9 +1985,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://ecf.ca8.uscourts.gov/webcal/dec26stl.pdf",
-    "live": "https://www.ca8.uscourts.gov/news/",
-    "recording": "https://storage.courtlistener.com/mp3/2026/12/17/frank_buskuehl_v._ernie_howell_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/108368/frank-buskuehl-v-ernie-howell/"
+    "live": "https://www.ca8.uscourts.gov/news/"
    },
    "live_note": "The 8th Circuit posts a public listen-in phone number before each session."
   },
@@ -2031,9 +2005,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://ecf.ca8.uscourts.gov/webcal/dec26stl.pdf",
-    "live": "https://www.ca8.uscourts.gov/news/",
-    "recording": "https://storage.courtlistener.com/mp3/2026/12/17/mitzi_padilla_v._dwight_mcinturff_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/108367/mitzi-padilla-v-dwight-mcinturff/"
+    "live": "https://www.ca8.uscourts.gov/news/"
    },
    "live_note": "The 8th Circuit posts a public listen-in phone number before each session."
   },
@@ -2073,9 +2045,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://ecf.ca8.uscourts.gov/webcal/dec26stp.pdf",
-    "live": "https://www.ca8.uscourts.gov/news/",
-    "recording": "https://storage.courtlistener.com/mp3/2026/12/17/wayne_eli_v._danielle_bjorlie_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/108364/wayne-eli-v-danielle-bjorlie/"
+    "live": "https://www.ca8.uscourts.gov/news/"
    },
    "live_note": "The 8th Circuit posts a public listen-in phone number before each session."
   },
@@ -2115,9 +2085,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://ecf.ca8.uscourts.gov/webcal/dec26stl.pdf",
-    "live": "https://www.ca8.uscourts.gov/news/",
-    "recording": "https://storage.courtlistener.com/mp3/2026/12/17/united_states_v._richard_brown_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/108397/united-states-v-richard-brown/"
+    "live": "https://www.ca8.uscourts.gov/news/"
    },
    "live_note": "The 8th Circuit posts a public listen-in phone number before each session."
   },
@@ -2137,9 +2105,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://ecf.ca8.uscourts.gov/webcal/dec26stp.pdf",
-    "live": "https://www.ca8.uscourts.gov/news/",
-    "recording": "https://storage.courtlistener.com/mp3/2026/12/17/eric_poemoceah_v._benjamin_swenson_cl_1.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/108369/eric-poemoceah-v-benjamin-swenson/"
+    "live": "https://www.ca8.uscourts.gov/news/"
    },
    "live_note": "The 8th Circuit posts a public listen-in phone number before each session."
   },
@@ -2159,9 +2125,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://ecf.ca8.uscourts.gov/webcal/dec26stp.pdf",
-    "live": "https://www.ca8.uscourts.gov/news/",
-    "recording": "https://storage.courtlistener.com/mp3/2026/12/17/citizens_alliance_of_nd_v._julie_lawyer_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/108370/citizens-alliance-of-nd-v-julie-lawyer/"
+    "live": "https://www.ca8.uscourts.gov/news/"
    },
    "live_note": "The 8th Circuit posts a public listen-in phone number before each session."
   },
@@ -2181,9 +2145,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://ecf.ca8.uscourts.gov/webcal/dec26stl.pdf",
-    "live": "https://www.ca8.uscourts.gov/news/",
-    "recording": "https://storage.courtlistener.com/mp3/2026/12/17/united_states_v._roosevelt_easley_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/108365/united-states-v-roosevelt-easley/"
+    "live": "https://www.ca8.uscourts.gov/news/"
    },
    "live_note": "The 8th Circuit posts a public listen-in phone number before each session."
   },
@@ -2226,9 +2188,7 @@
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-12-17&loc=SF",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments",
-    "recording": "https://storage.courtlistener.com/mp3/2026/12/17/henry_umouyo_v._bank_of_america_na_cl.mp3",
-    "recording_page": "https://www.courtlistener.com/audio/108357/henry-umouyo-v-bank-of-america-na/"
+    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
    },
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
@@ -2840,6 +2800,106 @@
    "live_note": "Live audio from the court's Today's Sitting page (also on its YouTube channel)."
   },
   {
+   "id": "ca1-25-1573-2027-01-04",
+   "court": "ca1",
+   "docket": "25-1573",
+   "title": "Janelissa Cruz v. HW TEMPS LLC, et al.",
+   "date": "2027-01-04",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Boston, MA",
+   "room": "Panel Courtroom",
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca1.uscourts.gov/sites/ca1/files/calendar.pdf",
+    "live": "https://www.ca1.uscourts.gov/courtlivestream"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca1-26-1344-2027-01-04",
+   "court": "ca1",
+   "docket": "26-1344",
+   "title": "United States v. Amari Perry",
+   "date": "2027-01-04",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Boston, MA",
+   "room": "Panel Courtroom",
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca1.uscourts.gov/sites/ca1/files/calendar.pdf",
+    "live": "https://www.ca1.uscourts.gov/courtlivestream"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca1-26-1361-2027-01-04",
+   "court": "ca1",
+   "docket": "26-1361",
+   "title": "Chibuike Igwenagu, et al. v. Bimbo Bakeries USA, Inc., et al.",
+   "date": "2027-01-04",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Boston, MA",
+   "room": "Panel Courtroom",
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca1.uscourts.gov/sites/ca1/files/calendar.pdf",
+    "live": "https://www.ca1.uscourts.gov/courtlivestream"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca1-26-1543-2027-01-04",
+   "court": "ca1",
+   "docket": "26-1543",
+   "title": "Kevin Porter, et al. v. Denise Hartley",
+   "date": "2027-01-04",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Boston, MA",
+   "room": "Panel Courtroom",
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca1.uscourts.gov/sites/ca1/files/calendar.pdf",
+    "live": "https://www.ca1.uscourts.gov/courtlivestream"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca1-26-1693-2027-01-04",
+   "court": "ca1",
+   "docket": "26-1693",
+   "title": "Assured Testing Laboratories LLC, et al. v. PerkinElmer Health Sciences, Inc., et al.",
+   "date": "2027-01-04",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Boston, MA",
+   "room": "Panel Courtroom",
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca1.uscourts.gov/sites/ca1/files/calendar.pdf",
+    "live": "https://www.ca1.uscourts.gov/courtlivestream"
+   },
+   "live_note": null
+  },
+  {
    "id": "ca2-23-7203-2027-01-04",
    "court": "ca2",
    "docket": "23-7203",
@@ -3313,6 +3373,86 @@
    "live_note": null
   },
   {
+   "id": "ca1-25-1871-2027-01-05",
+   "court": "ca1",
+   "docket": "25-1871",
+   "title": "United States v. Yves Isidor",
+   "date": "2027-01-05",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Boston, MA",
+   "room": "Panel Courtroom",
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca1.uscourts.gov/sites/ca1/files/calendar.pdf",
+    "live": "https://www.ca1.uscourts.gov/courtlivestream"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca1-25-1978-2027-01-05",
+   "court": "ca1",
+   "docket": "25-1978",
+   "title": "United States v. Kenneth Adams",
+   "date": "2027-01-05",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Boston, MA",
+   "room": "Panel Courtroom",
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca1.uscourts.gov/sites/ca1/files/calendar.pdf",
+    "live": "https://www.ca1.uscourts.gov/courtlivestream"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca1-26-1256-2027-01-05",
+   "court": "ca1",
+   "docket": "26-1256",
+   "title": "Aaron Burrison v. FloatMe, Corp.",
+   "date": "2027-01-05",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Boston, MA",
+   "room": "Panel Courtroom",
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca1.uscourts.gov/sites/ca1/files/calendar.pdf",
+    "live": "https://www.ca1.uscourts.gov/courtlivestream"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca1-26-1430-2027-01-05",
+   "court": "ca1",
+   "docket": "26-1430",
+   "title": "Scott Andrews v. Equity Holding Corp.",
+   "date": "2027-01-05",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Boston, MA",
+   "room": "Panel Courtroom",
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca1.uscourts.gov/sites/ca1/files/calendar.pdf",
+    "live": "https://www.ca1.uscourts.gov/courtlivestream"
+   },
+   "live_note": null
+  },
+  {
    "id": "ca2-25-1941-2027-01-05",
    "court": "ca2",
    "docket": "25-1941, 25-2088, 26-872, 26-874",
@@ -3417,7 +3557,7 @@
    "notes": [
     "20 min per side"
    ],
-   "panel": null,
+   "panel": "Jones, Smith, Oldham",
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca5.uscourts.gov/court-calendars/sitting?d=2027-01-05",
@@ -3440,7 +3580,7 @@
    "notes": [
     "20 min per side"
    ],
-   "panel": null,
+   "panel": "Jones, Smith, Oldham",
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca5.uscourts.gov/court-calendars/sitting?d=2027-01-05",
@@ -3463,7 +3603,7 @@
    "notes": [
     "20 min per side"
    ],
-   "panel": null,
+   "panel": "Jones, Smith, Oldham",
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca5.uscourts.gov/court-calendars/sitting?d=2027-01-05",
@@ -3486,7 +3626,7 @@
    "notes": [
     "20 min per side"
    ],
-   "panel": null,
+   "panel": "Jones, Smith, Oldham",
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca5.uscourts.gov/court-calendars/sitting?d=2027-01-05",
@@ -3509,7 +3649,7 @@
    "notes": [
     "20 min per side"
    ],
-   "panel": null,
+   "panel": "Jones, Smith, Oldham",
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca5.uscourts.gov/court-calendars/sitting?d=2027-01-05",
@@ -3801,6 +3941,106 @@
    "live_note": null
   },
   {
+   "id": "ca1-25-2023-2027-01-06",
+   "court": "ca1",
+   "docket": "25-2023",
+   "title": "Alfreda Kendrick v. Zwicker & Associates, P.C.",
+   "date": "2027-01-06",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Boston, MA",
+   "room": "Panel Courtroom",
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca1.uscourts.gov/sites/ca1/files/calendar.pdf",
+    "live": "https://www.ca1.uscourts.gov/courtlivestream"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca1-26-1220-2027-01-06",
+   "court": "ca1",
+   "docket": "26-1220",
+   "title": "United States v. Walter Norton",
+   "date": "2027-01-06",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Boston, MA",
+   "room": "Panel Courtroom",
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca1.uscourts.gov/sites/ca1/files/calendar.pdf",
+    "live": "https://www.ca1.uscourts.gov/courtlivestream"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca1-26-1469-2027-01-06",
+   "court": "ca1",
+   "docket": "26-1469",
+   "title": "Becky's Broncos, LLC v. Town of Nantucket, et al.",
+   "date": "2027-01-06",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Boston, MA",
+   "room": "Panel Courtroom",
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca1.uscourts.gov/sites/ca1/files/calendar.pdf",
+    "live": "https://www.ca1.uscourts.gov/courtlivestream"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca1-26-1488-2027-01-06",
+   "court": "ca1",
+   "docket": "26-1488",
+   "title": "Frances Clarity Stokes v. Biogen Inc., et al.",
+   "date": "2027-01-06",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Boston, MA",
+   "room": "Panel Courtroom",
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca1.uscourts.gov/sites/ca1/files/calendar.pdf",
+    "live": "https://www.ca1.uscourts.gov/courtlivestream"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca1-26-1489-2027-01-06",
+   "court": "ca1",
+   "docket": "26-1489",
+   "title": "Leonard Licht, et al. v. Changpeng Zhao, et al.",
+   "date": "2027-01-06",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Boston, MA",
+   "room": "Panel Courtroom",
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca1.uscourts.gov/sites/ca1/files/calendar.pdf",
+    "live": "https://www.ca1.uscourts.gov/courtlivestream"
+   },
+   "live_note": null
+  },
+  {
    "id": "ca2-25-2686-2027-01-06",
    "court": "ca2",
    "docket": "25-2686",
@@ -3928,7 +4168,7 @@
    "notes": [
     "20 min per side"
    ],
-   "panel": null,
+   "panel": "Elrod, Higginson, Duncan",
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca5.uscourts.gov/court-calendars/sitting?d=2027-01-06",
@@ -3951,7 +4191,7 @@
    "notes": [
     "20 min per side"
    ],
-   "panel": null,
+   "panel": "Jones, Smith, Oldham",
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca5.uscourts.gov/court-calendars/sitting?d=2027-01-06",
@@ -3974,7 +4214,7 @@
    "notes": [
     "20 min per side"
    ],
-   "panel": null,
+   "panel": "Elrod, Higginson, Duncan",
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca5.uscourts.gov/court-calendars/sitting?d=2027-01-06",
@@ -3997,7 +4237,7 @@
    "notes": [
     "20 min per side"
    ],
-   "panel": null,
+   "panel": "Elrod, Higginson, Duncan",
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca5.uscourts.gov/court-calendars/sitting?d=2027-01-06",
@@ -4020,7 +4260,7 @@
    "notes": [
     "20 min per side"
    ],
-   "panel": null,
+   "panel": "Elrod, Higginson, Duncan",
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca5.uscourts.gov/court-calendars/sitting?d=2027-01-06",
@@ -4043,7 +4283,7 @@
    "notes": [
     "20 min per side"
    ],
-   "panel": null,
+   "panel": "Jones, Smith, Oldham",
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca5.uscourts.gov/court-calendars/sitting?d=2027-01-06",
@@ -4066,7 +4306,7 @@
    "notes": [
     "20 min per side"
    ],
-   "panel": null,
+   "panel": "Jones, Smith, Oldham",
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca5.uscourts.gov/court-calendars/sitting?d=2027-01-06",
@@ -4089,7 +4329,7 @@
    "notes": [
     "20 min per side"
    ],
-   "panel": null,
+   "panel": "Jones, Smith, Oldham",
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca5.uscourts.gov/court-calendars/sitting?d=2027-01-06",
@@ -4112,7 +4352,7 @@
    "notes": [
     "20 min per side"
    ],
-   "panel": null,
+   "panel": "Jones, Smith, Oldham",
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca5.uscourts.gov/court-calendars/sitting?d=2027-01-06",
@@ -4361,6 +4601,106 @@
    "live_note": null
   },
   {
+   "id": "ca1-25-1030-2027-01-07",
+   "court": "ca1",
+   "docket": "25-1030",
+   "title": "Ana Lilian Flores-Novoa, et al. v. Todd Blanche",
+   "date": "2027-01-07",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Boston, MA",
+   "room": "Panel Courtroom",
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca1.uscourts.gov/sites/ca1/files/calendar.pdf",
+    "live": "https://www.ca1.uscourts.gov/courtlivestream"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca1-26-1088-2027-01-07",
+   "court": "ca1",
+   "docket": "26-1088",
+   "title": "Jose F. Balcacer v. Matthew Divris",
+   "date": "2027-01-07",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Boston, MA",
+   "room": "Panel Courtroom",
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca1.uscourts.gov/sites/ca1/files/calendar.pdf",
+    "live": "https://www.ca1.uscourts.gov/courtlivestream"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca1-26-1105-2027-01-07",
+   "court": "ca1",
+   "docket": "26-1105",
+   "title": "United States v. David Romero Reyes",
+   "date": "2027-01-07",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Boston, MA",
+   "room": "Panel Courtroom",
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca1.uscourts.gov/sites/ca1/files/calendar.pdf",
+    "live": "https://www.ca1.uscourts.gov/courtlivestream"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca1-26-1125-2027-01-07",
+   "court": "ca1",
+   "docket": "26-1125",
+   "title": "United States v. Marcus Hicks",
+   "date": "2027-01-07",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Boston, MA",
+   "room": "Panel Courtroom",
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca1.uscourts.gov/sites/ca1/files/calendar.pdf",
+    "live": "https://www.ca1.uscourts.gov/courtlivestream"
+   },
+   "live_note": null
+  },
+  {
+   "id": "ca1-26-1699-2027-01-07",
+   "court": "ca1",
+   "docket": "26-1699",
+   "title": "State of California, et al. v. Markwayne Mullin, et al.",
+   "date": "2027-01-07",
+   "time_local": "09:30",
+   "tz": "America/New_York",
+   "location": "Boston, MA",
+   "room": "Panel Courtroom",
+   "origin": null,
+   "issue": null,
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.ca1.uscourts.gov/sites/ca1/files/calendar.pdf",
+    "live": "https://www.ca1.uscourts.gov/courtlivestream"
+   },
+   "live_note": null
+  },
+  {
    "id": "ca2-25-1770-2027-01-07",
    "court": "ca2",
    "docket": "25-1770",
@@ -4467,7 +4807,7 @@
    "notes": [
     "20 min per side"
    ],
-   "panel": null,
+   "panel": "Jones, Smith, Oldham",
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca5.uscourts.gov/court-calendars/sitting?d=2027-01-07",
@@ -4490,7 +4830,7 @@
    "notes": [
     "20 min per side"
    ],
-   "panel": null,
+   "panel": "Elrod, Higginson, Duncan",
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca5.uscourts.gov/court-calendars/sitting?d=2027-01-07",
@@ -4513,7 +4853,7 @@
    "notes": [
     "20 min per side"
    ],
-   "panel": null,
+   "panel": "Elrod, Higginson, Duncan",
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca5.uscourts.gov/court-calendars/sitting?d=2027-01-07",
@@ -4536,7 +4876,7 @@
    "notes": [
     "20 min per side"
    ],
-   "panel": null,
+   "panel": "Elrod, Higginson, Duncan",
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca5.uscourts.gov/court-calendars/sitting?d=2027-01-07",
@@ -4559,7 +4899,7 @@
    "notes": [
     "20 min per side"
    ],
-   "panel": null,
+   "panel": "Jones, Smith, Oldham",
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca5.uscourts.gov/court-calendars/sitting?d=2027-01-07",
@@ -4582,7 +4922,7 @@
    "notes": [
     "20 min per side"
    ],
-   "panel": null,
+   "panel": "Jones, Smith, Oldham",
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca5.uscourts.gov/court-calendars/sitting?d=2027-01-07",
@@ -4605,7 +4945,7 @@
    "notes": [
     "20 min per side"
    ],
-   "panel": null,
+   "panel": "Elrod, Higginson, Duncan",
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca5.uscourts.gov/court-calendars/sitting?d=2027-01-07",
@@ -4628,7 +4968,7 @@
    "notes": [
     "20 min per side"
    ],
-   "panel": null,
+   "panel": "Elrod, Higginson, Duncan",
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca5.uscourts.gov/court-calendars/sitting?d=2027-01-07",
@@ -5000,7 +5340,7 @@
    "notes": [
     "20 min per side"
    ],
-   "panel": null,
+   "panel": "Elrod, Higginson, Duncan",
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca5.uscourts.gov/court-calendars/sitting?d=2027-01-08",
@@ -5023,7 +5363,7 @@
    "notes": [
     "20 min per side"
    ],
-   "panel": null,
+   "panel": "Elrod, Higginson, Duncan",
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca5.uscourts.gov/court-calendars/sitting?d=2027-01-08",
@@ -5046,7 +5386,7 @@
    "notes": [
     "20 min per side"
    ],
-   "panel": null,
+   "panel": "Elrod, Higginson, Duncan",
    "no_argument": false,
    "links": {
     "calendar": "https://www.ca5.uscourts.gov/court-calendars/sitting?d=2027-01-08",
@@ -13242,7 +13582,8 @@
    "origin": "Civil · Eastern District of Wisconsin · No. 2:24-cv-00630-BHL",
    "issue": null,
    "notes": [
-    "15 min per side"
+    "15 min per side",
+    "No. 3 on the day's list"
    ],
    "panel": null,
    "no_argument": false,
@@ -13940,6 +14281,156 @@
     "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
    },
    "live_note": null
+  },
+  {
+   "id": "ca7-17-1234-2027-01-27",
+   "court": "ca7",
+   "docket": "17-1234",
+   "title": "Denzell Grant v. USA",
+   "date": "2027-01-27",
+   "time_local": "09:30",
+   "tz": "America/Chicago",
+   "location": "Chicago, IL",
+   "room": "Main Courtroom",
+   "origin": "Prisoner · Southern District of Illinois · No. 3:16-cv-00677-MJR",
+   "issue": null,
+   "notes": [
+    "15 min per side",
+    "No. 2 on the day's list"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://media.ca7.uscourts.gov/cgi-bin/oralArgCal/getOralArgCalendar.pl?DateKey=2027-01-27&CourtRoom=both",
+    "live": "https://www.youtube.com/channel/UCWvXsHlWdsIJHy3R_znCUsA/streams",
+    "docket": "https://ecf.ca7.uscourts.gov/n/beam/servlet/TransportRoom?servlet=CaseSummary.jsp&caseNum=17-1234&incOrigDkt=Y&incDktEntries=Y"
+   },
+   "live_note": "The 7th Circuit streams arguments live on YouTube."
+  },
+  {
+   "id": "ca7-23-1554-2027-01-27",
+   "court": "ca7",
+   "docket": "23-1554",
+   "title": "USA v. Anthony Sanders",
+   "date": "2027-01-27",
+   "time_local": "09:30",
+   "tz": "America/Chicago",
+   "location": "Chicago, IL",
+   "room": "Main Courtroom",
+   "origin": "Criminal · Northern District of Indiana, South Bend Division · No. 3:21-cr-00031-DRL-MGG-1",
+   "issue": null,
+   "notes": [
+    "10 min per side",
+    "No. 4 on the day's list"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://media.ca7.uscourts.gov/cgi-bin/oralArgCal/getOralArgCalendar.pl?DateKey=2027-01-27&CourtRoom=both",
+    "live": "https://www.youtube.com/channel/UCWvXsHlWdsIJHy3R_znCUsA/streams",
+    "docket": "https://ecf.ca7.uscourts.gov/n/beam/servlet/TransportRoom?servlet=CaseSummary.jsp&caseNum=23-1554&incOrigDkt=Y&incDktEntries=Y"
+   },
+   "live_note": "The 7th Circuit streams arguments live on YouTube."
+  },
+  {
+   "id": "ca7-25-3350-2027-01-27",
+   "court": "ca7",
+   "docket": "25-3350",
+   "title": "Darrell Rhyme v. Niculy Polley",
+   "date": "2027-01-27",
+   "time_local": "09:30",
+   "tz": "America/Chicago",
+   "location": "Chicago, IL",
+   "room": "Main Courtroom",
+   "origin": "Civil · Southern District of Indiana, Indianapolis Division · No. 1:23-cv-00469-TWP-TAB",
+   "issue": null,
+   "notes": [
+    "15 min per side",
+    "No. 3 on the day's list"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://media.ca7.uscourts.gov/cgi-bin/oralArgCal/getOralArgCalendar.pl?DateKey=2027-01-27&CourtRoom=both",
+    "live": "https://www.youtube.com/channel/UCWvXsHlWdsIJHy3R_znCUsA/streams",
+    "docket": "https://ecf.ca7.uscourts.gov/n/beam/servlet/TransportRoom?servlet=CaseSummary.jsp&caseNum=25-3350&incOrigDkt=Y&incDktEntries=Y"
+   },
+   "live_note": "The 7th Circuit streams arguments live on YouTube."
+  },
+  {
+   "id": "ca7-26-1911-2027-01-27",
+   "court": "ca7",
+   "docket": "26-1911",
+   "title": "Graduate Students for Academic Freedom, Inc. v. United Elec., Radio & Machine Workers of America",
+   "date": "2027-01-27",
+   "time_local": "09:30",
+   "tz": "America/Chicago",
+   "location": "Chicago, IL",
+   "room": "Main Courtroom",
+   "origin": "Civil · Northern District of Illinois, Eastern Division · No. 1:24-cv-06143",
+   "issue": null,
+   "notes": [
+    "20 min per side",
+    "No. 1 on the day's list"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://media.ca7.uscourts.gov/cgi-bin/oralArgCal/getOralArgCalendar.pl?DateKey=2027-01-27&CourtRoom=both",
+    "live": "https://www.youtube.com/channel/UCWvXsHlWdsIJHy3R_znCUsA/streams",
+    "docket": "https://ecf.ca7.uscourts.gov/n/beam/servlet/TransportRoom?servlet=CaseSummary.jsp&caseNum=26-1911&incOrigDkt=Y&incDktEntries=Y"
+   },
+   "live_note": "The 7th Circuit streams arguments live on YouTube."
+  },
+  {
+   "id": "ca7-26-2106-2027-01-27",
+   "court": "ca7",
+   "docket": "26-2106",
+   "title": "International Union of Operating Engineers, Local v. Republic Services Inc.",
+   "date": "2027-01-27",
+   "time_local": "09:30",
+   "tz": "America/Chicago",
+   "location": "Chicago, IL",
+   "room": "Main Courtroom",
+   "origin": "Civil · Northern District of Indiana, Hammond Division · No. 2:25-cv-00286-GSL-JEM",
+   "issue": null,
+   "notes": [
+    "10 min per side",
+    "No. 5 on the day's list"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://media.ca7.uscourts.gov/cgi-bin/oralArgCal/getOralArgCalendar.pl?DateKey=2027-01-27&CourtRoom=both",
+    "live": "https://www.youtube.com/channel/UCWvXsHlWdsIJHy3R_znCUsA/streams",
+    "docket": "https://ecf.ca7.uscourts.gov/n/beam/servlet/TransportRoom?servlet=CaseSummary.jsp&caseNum=26-2106&incOrigDkt=Y&incDktEntries=Y"
+   },
+   "live_note": "The 7th Circuit streams arguments live on YouTube."
+  },
+  {
+   "id": "ca7-26-2528-2027-01-27",
+   "court": "ca7",
+   "docket": "26-2528",
+   "title": "Osman Salim Toklu v. Todd W. Blanche",
+   "date": "2027-01-27",
+   "time_local": "09:30",
+   "tz": "America/Chicago",
+   "location": "Chicago, IL",
+   "room": "Main Courtroom",
+   "origin": "Agency · Board of Immigration Appeals · No. A241-806-031",
+   "issue": null,
+   "notes": [
+    "10 min per side",
+    "No. 6 on the day's list"
+   ],
+   "panel": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://media.ca7.uscourts.gov/cgi-bin/oralArgCal/getOralArgCalendar.pl?DateKey=2027-01-27&CourtRoom=both",
+    "live": "https://www.youtube.com/channel/UCWvXsHlWdsIJHy3R_znCUsA/streams",
+    "docket": "https://ecf.ca7.uscourts.gov/n/beam/servlet/TransportRoom?servlet=CaseSummary.jsp&caseNum=26-2528&incOrigDkt=Y&incDktEntries=Y"
+   },
+   "live_note": "The 7th Circuit streams arguments live on YouTube."
   },
   {
    "id": "ca9-26-209-2027-01-27",
@@ -22742,10 +23233,10 @@
    "live_note": "Every 9th Circuit argument is streamed live on YouTube."
   },
   {
-   "id": "cafc-25-1902-2027-02-09",
+   "id": "cafc-25-1818-2027-02-09",
    "court": "cafc",
-   "docket": "25-1902",
-   "title": "CAVC",
+   "docket": "25-1818",
+   "title": "ITC",
    "date": "2027-02-09",
    "time_local": "10:00",
    "tz": "America/New_York",
@@ -22762,10 +23253,10 @@
    "live_note": null
   },
   {
-   "id": "cafc-25-1919-2027-02-09",
+   "id": "cafc-25-1902-2027-02-09",
    "court": "cafc",
-   "docket": "25-1919",
-   "title": "PTO",
+   "docket": "25-1902",
+   "title": "CAVC PTO25-1919",
    "date": "2027-02-09",
    "time_local": "10:00",
    "tz": "America/New_York",
@@ -22786,26 +23277,6 @@
    "court": "cafc",
    "docket": "25-2043",
    "title": "DCT",
-   "date": "2027-02-09",
-   "time_local": "10:00",
-   "tz": "America/New_York",
-   "location": "Washington, DC",
-   "room": "Courtroom (Room 127)",
-   "origin": null,
-   "issue": null,
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.cafc.uscourts.gov/wp-content/uploads/OralArguments/PublicCalendar-February2027.pdf",
-    "live": "https://www.cafc.uscourts.gov/home/oral-argument/listen-to-oral-arguments/"
-   },
-   "live_note": null
-  },
-  {
-   "id": "cafc-26-1059-2027-02-09",
-   "court": "cafc",
-   "docket": "26-1059",
-   "title": "CFC",
    "date": "2027-02-09",
    "time_local": "10:00",
    "tz": "America/New_York",
@@ -22845,7 +23316,7 @@
    "id": "cafc-26-2061-2027-02-09",
    "court": "cafc",
    "docket": "26-2061",
-   "title": "CAVC Jerins v. Collins McGhee v. OPM Caro v. Collins",
+   "title": "CAVC ECTO World LLC v. ITC Jerins v. Collins McGhee v. OPM Caro v. Collins",
    "date": "2027-02-09",
    "time_local": "10:00",
    "tz": "America/New_York",
