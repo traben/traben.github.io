@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T22:34:47+00:00",
+ "generated_at": "2026-12-29T03:47:20+00:00",
  "cases": [
   {
    "id": "dcd-26-cv-477",
@@ -38,6 +38,12 @@
     }
    ],
    "recent": [
+    {
+     "date": "2026-12-28",
+     "entry": 198,
+     "text": "NOTICE by JESSICA BOWRON, DOUG BURGUM, DEPARTMENT OF INTERIOR, NATIONAL PARK SERVICE (Attachments: # 1 Exhibit Declaration of Dr. Kevin Griess)(Robertson, Michael) (Entered: 12/28/2026)",
+     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289401/gov.uscourts.dcd.289401.198.0.pdf"
+    },
     {
      "date": "2026-12-26",
      "entry": null,
@@ -91,12 +97,6 @@
      "entry": 192,
      "text": "Transmission of the Notice of Appeal, Order Appealed (Memorandum Opinion), and Docket Sheet to US Court of Appeals. The Court of Appeals docketing fee was not paid because the appeal was filed by the government re 190 Notice of Interlocutory Appeal,. (znmw) (Entered: 12/14/2026)",
      "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289401/gov.uscourts.dcd.289401.192.0_2.pdf"
-    },
-    {
-     "date": "2026-12-14",
-     "entry": null,
-     "text": "DEPOSIT of Bond re 189 by DC PRESERVATION LEAGUE in the amount of $ 1.00, Receipt Number 213076. (zjm)",
-     "doc": null
     }
    ],
    "brief": {
@@ -257,7 +257,7 @@
     "through": "2026-10-30",
     "author": "Claude (AI)"
    },
-   "updated": "2026-12-28",
+   "updated": "2026-12-29",
    "stale": false
   },
   {
@@ -466,7 +466,7 @@
     "through": "2026-11-09",
     "author": "Claude (AI)"
    },
-   "updated": "2026-12-28",
+   "updated": "2026-12-29",
    "stale": false
   },
   {
@@ -696,7 +696,7 @@
     "through": "2026-11-09",
     "author": "Claude (AI)"
    },
-   "updated": "2026-12-28",
+   "updated": "2026-12-29",
    "stale": false
   },
   {
@@ -921,7 +921,7 @@
     "through": "2026-11-09",
     "author": "Claude (AI)"
    },
-   "updated": "2026-12-28",
+   "updated": "2026-12-29",
    "stale": false
   }
  ]
