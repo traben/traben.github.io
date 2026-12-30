@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T20:04:25+00:00",
+ "generated_at": "2026-12-30T01:57:44+00:00",
  "cases": [
   {
    "id": "dcd-26-cv-477",
@@ -30,6 +30,10 @@
    "deadlines": [
     {
      "date": "2027-01-15",
+     "what": "Defendants' Notice of Compliance"
+    },
+    {
+     "date": "2027-01-15",
      "what": "On consideration of the 197 Joint Status Report, the Court ORDERS Defendants to file a Notice of Compliance with the Court's Order by 12:00 p.m. on January 15, 2027."
     },
     {
@@ -38,6 +42,12 @@
     }
    ],
    "recent": [
+    {
+     "date": "2026-12-29",
+     "entry": null,
+     "text": "Set/Reset Deadlines/Hearings: Defendants' Notice of Compliance due by 1/15/2027. (zcdw)",
+     "doc": null
+    },
     {
      "date": "2026-12-28",
      "entry": 198,
@@ -91,12 +101,6 @@
      "entry": 193,
      "text": "RESPONSE re Order,, Order,,,,,,, filed by JESSICA BOWRON, DOUG BURGUM, DEPARTMENT OF INTERIOR, NATIONAL PARK SERVICE. (Robertson, Michael) (Entered: 12/15/2026)",
      "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289401/gov.uscourts.dcd.289401.193.0.pdf"
-    },
-    {
-     "date": "2026-12-14",
-     "entry": 192,
-     "text": "Transmission of the Notice of Appeal, Order Appealed (Memorandum Opinion), and Docket Sheet to US Court of Appeals. The Court of Appeals docketing fee was not paid because the appeal was filed by the government re 190 Notice of Interlocutory Appeal,. (znmw) (Entered: 12/14/2026)",
-     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289401/gov.uscourts.dcd.289401.192.0_2.pdf"
     }
    ],
    "brief": {
@@ -257,7 +261,7 @@
     "through": "2026-10-30",
     "author": "Claude (AI)"
    },
-   "updated": "2026-12-29",
+   "updated": "2026-12-30",
    "stale": false
   },
   {
@@ -466,7 +470,7 @@
     "through": "2026-11-09",
     "author": "Claude (AI)"
    },
-   "updated": "2026-12-29",
+   "updated": "2026-12-30",
    "stale": false
   },
   {
@@ -696,7 +700,7 @@
     "through": "2026-11-09",
     "author": "Claude (AI)"
    },
-   "updated": "2026-12-29",
+   "updated": "2026-12-30",
    "stale": false
   },
   {
@@ -921,7 +925,7 @@
     "through": "2026-11-09",
     "author": "Claude (AI)"
    },
-   "updated": "2026-12-29",
+   "updated": "2026-12-30",
    "stale": false
   }
  ]

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T20:03:06+00:00",
+ "generated_at": "2026-12-30T01:56:25+00:00",
  "courts": [
   "ca1",
   "ca4",
@@ -16,447 +16,6 @@
   "ca2"
  ],
  "cases": [
-  {
-   "id": "ca7-25-1704-2026-12-15",
-   "court": "ca7",
-   "docket": "25-1704",
-   "title": "USA v. Joseph Garza",
-   "date": "2026-12-15",
-   "time_local": "09:30",
-   "tz": "America/Chicago",
-   "location": "Chicago, IL",
-   "room": "Main Courtroom",
-   "origin": "Criminal · Northern District of Illinois, Western Division · No. 3:22-cr-50037-1",
-   "issue": null,
-   "notes": [
-    "10 min per side",
-    "No. 1 on the day's list"
-   ],
-   "panel": "Diane S. Sykes, David F. Hamilton, Candace Jackson-Akiwumi",
-   "no_argument": false,
-   "links": {
-    "calendar": "https://media.ca7.uscourts.gov/cgi-bin/oralArgCal/getOralArgCalendar.pl?DateKey=2026-12-15&CourtRoom=both",
-    "live": "https://www.youtube.com/channel/UCWvXsHlWdsIJHy3R_znCUsA/streams",
-    "docket": "https://ecf.ca7.uscourts.gov/n/beam/servlet/TransportRoom?servlet=CaseSummary.jsp&caseNum=25-1704&incOrigDkt=Y&incDktEntries=Y"
-   },
-   "live_note": "The 7th Circuit streams arguments live on YouTube."
-  },
-  {
-   "id": "ca7-25-2588-2026-12-15",
-   "court": "ca7",
-   "docket": "25-2588",
-   "title": "USA v. Samuel Jackson",
-   "date": "2026-12-15",
-   "time_local": "09:30",
-   "tz": "America/Chicago",
-   "location": "Chicago, IL",
-   "room": "Main Courtroom",
-   "origin": "Criminal · Northern District of Illinois, Eastern Division · No. 1:22-cr-00381-1",
-   "issue": null,
-   "notes": [
-    "10 min per side",
-    "No. 4 on the day's list"
-   ],
-   "panel": "Diane S. Sykes, David F. Hamilton, Candace Jackson-Akiwumi",
-   "no_argument": false,
-   "links": {
-    "calendar": "https://media.ca7.uscourts.gov/cgi-bin/oralArgCal/getOralArgCalendar.pl?DateKey=2026-12-15&CourtRoom=both",
-    "live": "https://www.youtube.com/channel/UCWvXsHlWdsIJHy3R_znCUsA/streams",
-    "docket": "https://ecf.ca7.uscourts.gov/n/beam/servlet/TransportRoom?servlet=CaseSummary.jsp&caseNum=25-2588&incOrigDkt=Y&incDktEntries=Y"
-   },
-   "live_note": "The 7th Circuit streams arguments live on YouTube."
-  },
-  {
-   "id": "ca7-25-2682-2026-12-15",
-   "court": "ca7",
-   "docket": "25-2682",
-   "title": "Aaron Fillmore v. Melissa Wise",
-   "date": "2026-12-15",
-   "time_local": "09:30",
-   "tz": "America/Chicago",
-   "location": "Chicago, IL",
-   "room": "Main Courtroom",
-   "origin": "Prisoner · Southern District of Illinois · No. 3:22-cv-02705-GCS",
-   "issue": null,
-   "notes": [
-    "10 min per side",
-    "No. 5 on the day's list"
-   ],
-   "panel": "Diane S. Sykes, David F. Hamilton, Candace Jackson-Akiwumi",
-   "no_argument": false,
-   "links": {
-    "calendar": "https://media.ca7.uscourts.gov/cgi-bin/oralArgCal/getOralArgCalendar.pl?DateKey=2026-12-15&CourtRoom=both",
-    "live": "https://www.youtube.com/channel/UCWvXsHlWdsIJHy3R_znCUsA/streams",
-    "docket": "https://ecf.ca7.uscourts.gov/n/beam/servlet/TransportRoom?servlet=CaseSummary.jsp&caseNum=25-2682&incOrigDkt=Y&incDktEntries=Y"
-   },
-   "live_note": "The 7th Circuit streams arguments live on YouTube."
-  },
-  {
-   "id": "ca7-25-2830-2026-12-15",
-   "court": "ca7",
-   "docket": "25-2830",
-   "title": "Jaclyn Kelly v. USA",
-   "date": "2026-12-15",
-   "time_local": "09:30",
-   "tz": "America/Chicago",
-   "location": "Chicago, IL",
-   "room": "Main Courtroom",
-   "origin": "Civil · Northern District of Illinois, Eastern Division · No. 1:23-cv-01867",
-   "issue": null,
-   "notes": [
-    "10 min per side",
-    "No. 3 on the day's list"
-   ],
-   "panel": "Diane S. Sykes, David F. Hamilton, Candace Jackson-Akiwumi",
-   "no_argument": false,
-   "links": {
-    "calendar": "https://media.ca7.uscourts.gov/cgi-bin/oralArgCal/getOralArgCalendar.pl?DateKey=2026-12-15&CourtRoom=both",
-    "live": "https://www.youtube.com/channel/UCWvXsHlWdsIJHy3R_znCUsA/streams",
-    "docket": "https://ecf.ca7.uscourts.gov/n/beam/servlet/TransportRoom?servlet=CaseSummary.jsp&caseNum=25-2830&incOrigDkt=Y&incDktEntries=Y"
-   },
-   "live_note": "The 7th Circuit streams arguments live on YouTube."
-  },
-  {
-   "id": "ca7-25-3182-2026-12-15",
-   "court": "ca7",
-   "docket": "25-3182",
-   "title": "USA v. James Ching",
-   "date": "2026-12-15",
-   "time_local": "09:30",
-   "tz": "America/Chicago",
-   "location": "Chicago, IL",
-   "room": "Main Courtroom",
-   "origin": "Criminal · Eastern District of Wisconsin · No. 1:25-cr-00098-WCG-1",
-   "issue": null,
-   "notes": [
-    "10 min per side",
-    "No. 6 on the day's list"
-   ],
-   "panel": "Diane S. Sykes, David F. Hamilton, Candace Jackson-Akiwumi",
-   "no_argument": false,
-   "links": {
-    "calendar": "https://media.ca7.uscourts.gov/cgi-bin/oralArgCal/getOralArgCalendar.pl?DateKey=2026-12-15&CourtRoom=both",
-    "live": "https://www.youtube.com/channel/UCWvXsHlWdsIJHy3R_znCUsA/streams",
-    "docket": "https://ecf.ca7.uscourts.gov/n/beam/servlet/TransportRoom?servlet=CaseSummary.jsp&caseNum=25-3182&incOrigDkt=Y&incDktEntries=Y"
-   },
-   "live_note": "The 7th Circuit streams arguments live on YouTube."
-  },
-  {
-   "id": "ca7-26-1089-2026-12-15",
-   "court": "ca7",
-   "docket": "26-1089",
-   "title": "USA v. Rodrigo Castro-Molina",
-   "date": "2026-12-15",
-   "time_local": "09:30",
-   "tz": "America/Chicago",
-   "location": "Chicago, IL",
-   "room": "Main Courtroom",
-   "origin": "Criminal · Northern District of Illinois, Eastern Division · No. 1:24-cr-00170-1",
-   "issue": null,
-   "notes": [
-    "10 min per side",
-    "No. 7 on the day's list"
-   ],
-   "panel": "Diane S. Sykes, David F. Hamilton, Candace Jackson-Akiwumi",
-   "no_argument": false,
-   "links": {
-    "calendar": "https://media.ca7.uscourts.gov/cgi-bin/oralArgCal/getOralArgCalendar.pl?DateKey=2026-12-15&CourtRoom=both",
-    "live": "https://www.youtube.com/channel/UCWvXsHlWdsIJHy3R_znCUsA/streams",
-    "docket": "https://ecf.ca7.uscourts.gov/n/beam/servlet/TransportRoom?servlet=CaseSummary.jsp&caseNum=26-1089&incOrigDkt=Y&incDktEntries=Y"
-   },
-   "live_note": "The 7th Circuit streams arguments live on YouTube."
-  },
-  {
-   "id": "ca7-26-1739-2026-12-15",
-   "court": "ca7",
-   "docket": "26-1739",
-   "title": "USA v. Robert Trammell",
-   "date": "2026-12-15",
-   "time_local": "09:30",
-   "tz": "America/Chicago",
-   "location": "Chicago, IL",
-   "room": "Main Courtroom",
-   "origin": "Criminal · Eastern District of Wisconsin · No. 2:25-cr-00058-BHL-1",
-   "issue": null,
-   "notes": [
-    "10 min per side",
-    "No. 2 on the day's list"
-   ],
-   "panel": "Diane S. Sykes, David F. Hamilton, Candace Jackson-Akiwumi",
-   "no_argument": false,
-   "links": {
-    "calendar": "https://media.ca7.uscourts.gov/cgi-bin/oralArgCal/getOralArgCalendar.pl?DateKey=2026-12-15&CourtRoom=both",
-    "live": "https://www.youtube.com/channel/UCWvXsHlWdsIJHy3R_znCUsA/streams",
-    "docket": "https://ecf.ca7.uscourts.gov/n/beam/servlet/TransportRoom?servlet=CaseSummary.jsp&caseNum=26-1739&incOrigDkt=Y&incDktEntries=Y"
-   },
-   "live_note": "The 7th Circuit streams arguments live on YouTube."
-  },
-  {
-   "id": "ca8-25-1555-2026-12-15",
-   "court": "ca8",
-   "docket": "25-1555",
-   "title": "Lucas Kendall, et al. v. City of Valley Park, Missouri, et al.",
-   "date": "2026-12-15",
-   "time_local": "09:00",
-   "tz": "America/Chicago",
-   "location": "Omaha",
-   "room": null,
-   "origin": "EM",
-   "issue": null,
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://ecf.ca8.uscourts.gov/webcal/dec26stl.pdf",
-    "live": "https://www.ca8.uscourts.gov/news/"
-   },
-   "live_note": "The 8th Circuit posts a public listen-in phone number before each session."
-  },
-  {
-   "id": "ca8-25-3367-2026-12-15",
-   "court": "ca8",
-   "docket": "25-3367",
-   "title": "Wilderness Watch v. Tom Hall, et al.",
-   "date": "2026-12-15",
-   "time_local": "09:00",
-   "tz": "America/Chicago",
-   "location": "Omaha",
-   "room": null,
-   "origin": "MN",
-   "issue": null,
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://ecf.ca8.uscourts.gov/webcal/dec26stp.pdf",
-    "live": "https://www.ca8.uscourts.gov/news/"
-   },
-   "live_note": "The 8th Circuit posts a public listen-in phone number before each session."
-  },
-  {
-   "id": "ca8-25-3468-2026-12-15",
-   "court": "ca8",
-   "docket": "25-3468",
-   "title": "United States v. Jules Stuer",
-   "date": "2026-12-15",
-   "time_local": "09:00",
-   "tz": "America/Chicago",
-   "location": "Omaha",
-   "room": null,
-   "origin": "WM",
-   "issue": null,
-   "notes": null,
-   "no_argument": true,
-   "links": {
-    "calendar": "https://ecf.ca8.uscourts.gov/webcal/dec26stl.pdf",
-    "live": "https://www.ca8.uscourts.gov/news/"
-   },
-   "live_note": "The 8th Circuit posts a public listen-in phone number before each session."
-  },
-  {
-   "id": "ca8-26-1692-2026-12-15",
-   "court": "ca8",
-   "docket": "26-1692",
-   "title": "Reginald Lockhart v. Eric Petty, et al.",
-   "date": "2026-12-15",
-   "time_local": "09:00",
-   "tz": "America/Chicago",
-   "location": "Omaha",
-   "room": null,
-   "origin": "EA",
-   "issue": null,
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://ecf.ca8.uscourts.gov/webcal/dec26stl.pdf",
-    "live": "https://www.ca8.uscourts.gov/news/"
-   },
-   "live_note": "The 8th Circuit posts a public listen-in phone number before each session."
-  },
-  {
-   "id": "ca8-26-1711-2026-12-15",
-   "court": "ca8",
-   "docket": "26-1711",
-   "title": "Roderick Sly v. Douglas Collins",
-   "date": "2026-12-15",
-   "time_local": "09:00",
-   "tz": "America/Chicago",
-   "location": "Omaha",
-   "room": null,
-   "origin": "WM",
-   "issue": null,
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://ecf.ca8.uscourts.gov/webcal/dec26stl.pdf",
-    "live": "https://www.ca8.uscourts.gov/news/"
-   },
-   "live_note": "The 8th Circuit posts a public listen-in phone number before each session."
-  },
-  {
-   "id": "ca8-26-1824-2026-12-15",
-   "court": "ca8",
-   "docket": "26-1824",
-   "title": "Jennifer Styczinski, et al. v. City of Eden Prairie, et al.",
-   "date": "2026-12-15",
-   "time_local": "09:00",
-   "tz": "America/Chicago",
-   "location": "Omaha",
-   "room": null,
-   "origin": "MN",
-   "issue": null,
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://ecf.ca8.uscourts.gov/webcal/dec26stp.pdf",
-    "live": "https://www.ca8.uscourts.gov/news/"
-   },
-   "live_note": "The 8th Circuit posts a public listen-in phone number before each session."
-  },
-  {
-   "id": "ca8-26-1852-2026-12-15",
-   "court": "ca8",
-   "docket": "26-1852",
-   "title": "United States v. Paul Billingsley",
-   "date": "2026-12-15",
-   "time_local": "09:00",
-   "tz": "America/Chicago",
-   "location": "Omaha",
-   "room": null,
-   "origin": "NE",
-   "issue": null,
-   "notes": null,
-   "no_argument": true,
-   "links": {
-    "calendar": "https://ecf.ca8.uscourts.gov/webcal/dec26stp.pdf",
-    "live": "https://www.ca8.uscourts.gov/news/"
-   },
-   "live_note": "The 8th Circuit posts a public listen-in phone number before each session."
-  },
-  {
-   "id": "ca8-26-1856-2026-12-15",
-   "court": "ca8",
-   "docket": "26-1856",
-   "title": "United States v. Blake Johnson",
-   "date": "2026-12-15",
-   "time_local": "09:00",
-   "tz": "America/Chicago",
-   "location": "Omaha",
-   "room": null,
-   "origin": "NI",
-   "issue": null,
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://ecf.ca8.uscourts.gov/webcal/dec26stp.pdf",
-    "live": "https://www.ca8.uscourts.gov/news/"
-   },
-   "live_note": "The 8th Circuit posts a public listen-in phone number before each session."
-  },
-  {
-   "id": "ca8-26-1990-2026-12-15",
-   "court": "ca8",
-   "docket": "26-1990",
-   "title": "Yitzchak Simon v. Tishaura Jones, et al.",
-   "date": "2026-12-15",
-   "time_local": "09:00",
-   "tz": "America/Chicago",
-   "location": "Omaha",
-   "room": null,
-   "origin": "EM",
-   "issue": null,
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://ecf.ca8.uscourts.gov/webcal/dec26stl.pdf",
-    "live": "https://www.ca8.uscourts.gov/news/"
-   },
-   "live_note": "The 8th Circuit posts a public listen-in phone number before each session."
-  },
-  {
-   "id": "ca9-26-4902-2026-12-15",
-   "court": "ca9",
-   "docket": "26-4902",
-   "title": "L. T., et al. v. United States Immigration and Customs Enforcement, et al.",
-   "date": "2026-12-15",
-   "time_local": "10:00",
-   "tz": "America/Los_Angeles",
-   "location": "San Francisco",
-   "room": "Courtroom 2, 3rd Floor Rm 330",
-   "origin": "Civil · C. CA",
-   "issue": null,
-   "notes": [
-    "20 min per side"
-   ],
-   "panel": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-12-15&loc=SF",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
-   },
-   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
-  },
-  {
-   "id": "ca9-26-6685-2026-12-15",
-   "court": "ca9",
-   "docket": "26-6685",
-   "title": "L. T., et al. v. United States Immigration and Customs Enforcement, et al.",
-   "date": "2026-12-15",
-   "time_local": "10:00",
-   "tz": "America/Los_Angeles",
-   "location": "San Francisco",
-   "room": "Courtroom 2, 3rd Floor Rm 330",
-   "origin": "Civil · C. CA",
-   "issue": null,
-   "notes": [
-    "20 min per side"
-   ],
-   "panel": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2026-12-15&loc=SF",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
-   },
-   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
-  },
-  {
-   "id": "cafc-25-1245-2026-12-15",
-   "court": "cafc",
-   "docket": "25-1245",
-   "title": "Litton v. DOJ",
-   "date": "2026-12-15",
-   "time_local": "14:00",
-   "tz": "America/New_York",
-   "location": "Washington, DC",
-   "room": "Panel N · Courtroom 402",
-   "origin": "MSPB",
-   "issue": null,
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.cafc.uscourts.gov/wp-content/uploads/OralArguments/PublicCalendar-December2026.pdf",
-    "live": "https://www.cafc.uscourts.gov/home/oral-argument/listen-to-oral-arguments/"
-   },
-   "live_note": null
-  },
-  {
-   "id": "cafc-25-1570-2026-12-15",
-   "court": "cafc",
-   "docket": "25-1570",
-   "title": "Ravgen, Inc. v. Laboratory Corporation of America Holdings",
-   "date": "2026-12-15",
-   "time_local": "14:00",
-   "tz": "America/New_York",
-   "location": "Washington, DC",
-   "room": "Panel M · Courtroom 402",
-   "origin": "DCT",
-   "issue": null,
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.cafc.uscourts.gov/wp-content/uploads/OralArguments/PublicCalendar-December2026.pdf",
-    "live": "https://www.cafc.uscourts.gov/home/oral-argument/listen-to-oral-arguments/"
-   },
-   "live_note": null
-  },
   {
    "id": "ca2-25-1313-2026-12-16",
    "court": "ca2",
@@ -14251,7 +13810,8 @@
    "origin": "Prisoner · Eastern District of Wisconsin · No. 2:23-cv-01638-BHL",
    "issue": null,
    "notes": [
-    "15 min per side"
+    "15 min per side",
+    "No. 3 on the day's list"
    ],
    "panel": null,
    "no_argument": false,
@@ -14275,7 +13835,8 @@
    "origin": "Criminal · Central District of Illinois · No. 3:22-cr-30059-SEM-EIL-1",
    "issue": null,
    "notes": [
-    "10 min per side"
+    "10 min per side",
+    "No. 4 on the day's list"
    ],
    "panel": null,
    "no_argument": false,
@@ -14299,7 +13860,8 @@
    "origin": "Criminal · Central District of Illinois · No. 3:22-cr-30029-CRL-1",
    "issue": null,
    "notes": [
-    "15 min per side"
+    "15 min per side",
+    "No. 2 on the day's list"
    ],
    "panel": null,
    "no_argument": false,
@@ -14323,7 +13885,8 @@
    "origin": "Civil · Northern District of Indiana, Hammond Division · No. 2:21-cv-00071-JTM-JEM",
    "issue": null,
    "notes": [
-    "10 min per side"
+    "10 min per side",
+    "No. 5 on the day's list"
    ],
    "panel": null,
    "no_argument": false,
@@ -14347,7 +13910,8 @@
    "origin": "Agency · Board of Immigration Appeals · No. A077-657-533",
    "issue": null,
    "notes": [
-    "10 min per side"
+    "10 min per side",
+    "No. 6 on the day's list"
    ],
    "panel": null,
    "no_argument": false,
@@ -14776,7 +14340,7 @@
    "id": "ca4-26-1532-2027-01-29",
    "court": "ca4",
    "docket": "26-1532",
-   "title": "Democracy North Carolina v. Francis De Luca",
+   "title": "Democracy North Carolina v. Stacy Eggers, IV",
    "date": "2027-01-29",
    "time_local": "08:30",
    "tz": "America/New_York",
@@ -14784,26 +14348,6 @@
    "room": "Panel 3 · Blue Courtroom (Room 339)",
    "origin": null,
    "issue": "Constitutional Law: Whether changes to same-day voter registration procedures violate First, Fourth, Twenty-Sixth Amendments.",
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca4.uscourts.gov/cal/internetcalJan262027.pdf",
-    "live": "https://www.ca4.uscourts.gov/oral-argument/livestream-oral-arguments"
-   },
-   "live_note": null
-  },
-  {
-   "id": "ca4-26-1692-2027-01-29",
-   "court": "ca4",
-   "docket": "26-1692",
-   "title": "Jeremy Osinski v. General Dynamics Information Technology, Inc.",
-   "date": "2027-01-29",
-   "time_local": "08:30",
-   "tz": "America/New_York",
-   "location": "Richmond, VA",
-   "room": "Panel 5 · Tweed Courtroom",
-   "origin": null,
-   "issue": "Civil: Whether district court erred in dismissing complaint alleging retaliation in violation of Whistleblower Protection Enhancement Act.",
    "notes": null,
    "no_argument": false,
    "links": {
@@ -28899,19 +28443,6 @@
   }
  ],
  "sessions": [
-  {
-   "id": "ca6-session-2026-12-15",
-   "court": "ca6",
-   "date": "2026-12-15",
-   "tz": "America/New_York",
-   "location": "Cincinnati, OH",
-   "note": "Court in session. The case list is posted about two weeks ahead.",
-   "links": {
-    "calendar": "https://www.ca6.uscourts.gov/oral-argument-calendars",
-    "schedule": "https://www.ca6.uscourts.gov/sites/ca6/files/documents/oral_argument_calendars/2026%20Public%20Master%20Sitting%20Schedule.pdf",
-    "live": "https://www.ca6.uscourts.gov/live-arguments"
-   }
-  },
   {
    "id": "ca6-session-2026-12-16",
    "court": "ca6",
