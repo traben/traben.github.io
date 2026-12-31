@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T01:47:47+00:00",
+ "generated_at": "2026-12-31T19:56:58+00:00",
  "courts": [
   "ca1",
   "ca4",
@@ -1175,26 +1175,6 @@
    "live_note": null
   },
   {
-   "id": "cafc-25-1984-2027-01-04",
-   "court": "cafc",
-   "docket": "25-1984",
-   "title": "In Re ACT Education Corp.",
-   "date": "2027-01-04",
-   "time_local": "10:00",
-   "tz": "America/New_York",
-   "location": "Washington, DC",
-   "room": "Panel C · Courtroom 203",
-   "origin": "PTO",
-   "issue": null,
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.cafc.uscourts.gov/wp-content/uploads/OralArguments/PublicCalendar-January2027.pdf",
-    "live": "https://www.cafc.uscourts.gov/home/oral-argument/listen-to-oral-arguments/"
-   },
-   "live_note": null
-  },
-  {
    "id": "cafc-25-2020-2027-01-04",
    "court": "cafc",
    "docket": "25-2020",
@@ -1255,26 +1235,6 @@
    "live_note": null
   },
   {
-   "id": "cafc-25-2090-2027-01-04",
-   "court": "cafc",
-   "docket": "25-2090",
-   "title": "Giorgio Foods, Inc. v. US",
-   "date": "2027-01-04",
-   "time_local": "10:00",
-   "tz": "America/New_York",
-   "location": "Washington, DC",
-   "room": "Panel C · Courtroom 203",
-   "origin": "CIT",
-   "issue": null,
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.cafc.uscourts.gov/wp-content/uploads/OralArguments/PublicCalendar-January2027.pdf",
-    "live": "https://www.cafc.uscourts.gov/home/oral-argument/listen-to-oral-arguments/"
-   },
-   "live_note": null
-  },
-  {
    "id": "cafc-26-1016-2027-01-04",
    "court": "cafc",
    "docket": "26-1016",
@@ -1284,26 +1244,6 @@
    "tz": "America/New_York",
    "location": "Washington, DC",
    "room": "Panel A · Courtroom 201",
-   "origin": "CFC",
-   "issue": null,
-   "notes": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.cafc.uscourts.gov/wp-content/uploads/OralArguments/PublicCalendar-January2027.pdf",
-    "live": "https://www.cafc.uscourts.gov/home/oral-argument/listen-to-oral-arguments/"
-   },
-   "live_note": null
-  },
-  {
-   "id": "cafc-26-1178-2027-01-04",
-   "court": "cafc",
-   "docket": "26-1178",
-   "title": "Exum v. HHS",
-   "date": "2027-01-04",
-   "time_local": "10:00",
-   "tz": "America/New_York",
-   "location": "Washington, DC",
-   "room": "Panel C · Courtroom 203",
    "origin": "CFC",
    "issue": null,
    "notes": null,
@@ -1345,46 +1285,6 @@
    "location": "Washington, DC",
    "room": "Panel A · Courtroom 201",
    "origin": "CFC",
-   "issue": null,
-   "notes": null,
-   "no_argument": true,
-   "links": {
-    "calendar": "https://www.cafc.uscourts.gov/wp-content/uploads/OralArguments/PublicCalendar-January2027.pdf",
-    "live": "https://www.cafc.uscourts.gov/home/oral-argument/listen-to-oral-arguments/"
-   },
-   "live_note": null
-  },
-  {
-   "id": "cafc-26-1750-2027-01-04",
-   "court": "cafc",
-   "docket": "26-1750",
-   "title": "Dixon v. Collins",
-   "date": "2027-01-04",
-   "time_local": "10:00",
-   "tz": "America/New_York",
-   "location": "Washington, DC",
-   "room": "Panel C · Courtroom 203",
-   "origin": "CAVC",
-   "issue": null,
-   "notes": null,
-   "no_argument": true,
-   "links": {
-    "calendar": "https://www.cafc.uscourts.gov/wp-content/uploads/OralArguments/PublicCalendar-January2027.pdf",
-    "live": "https://www.cafc.uscourts.gov/home/oral-argument/listen-to-oral-arguments/"
-   },
-   "live_note": null
-  },
-  {
-   "id": "cafc-26-1825-2027-01-04",
-   "court": "cafc",
-   "docket": "26-1825",
-   "title": "Eshenaur v. MSPB",
-   "date": "2027-01-04",
-   "time_local": "10:00",
-   "tz": "America/New_York",
-   "location": "Washington, DC",
-   "room": "Panel C · Courtroom 203",
-   "origin": "MSPB",
    "issue": null,
    "notes": null,
    "no_argument": true,
@@ -1843,6 +1743,26 @@
    "live_note": null
   },
   {
+   "id": "cafc-25-1984-2027-01-05",
+   "court": "cafc",
+   "docket": "25-1984",
+   "title": "In Re ACT Education Corp.",
+   "date": "2027-01-05",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "Washington, DC",
+   "room": "Panel D · Courtroom 201",
+   "origin": "PTO",
+   "issue": null,
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.cafc.uscourts.gov/wp-content/uploads/OralArguments/PublicCalendar-January2027.pdf",
+    "live": "https://www.cafc.uscourts.gov/home/oral-argument/listen-to-oral-arguments/"
+   },
+   "live_note": null
+  },
+  {
    "id": "cafc-25-1989-2027-01-05",
    "court": "cafc",
    "docket": "25-1989",
@@ -1903,6 +1823,26 @@
    "live_note": null
   },
   {
+   "id": "cafc-25-2090-2027-01-05",
+   "court": "cafc",
+   "docket": "25-2090",
+   "title": "Giorgio Foods, Inc. v. US",
+   "date": "2027-01-05",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "Washington, DC",
+   "room": "Panel D · Courtroom 201",
+   "origin": "CIT",
+   "issue": null,
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.cafc.uscourts.gov/wp-content/uploads/OralArguments/PublicCalendar-January2027.pdf",
+    "live": "https://www.cafc.uscourts.gov/home/oral-argument/listen-to-oral-arguments/"
+   },
+   "live_note": null
+  },
+  {
    "id": "cafc-26-1174-2027-01-05",
    "court": "cafc",
    "docket": "26-1174",
@@ -1923,10 +1863,70 @@
    "live_note": null
   },
   {
+   "id": "cafc-26-1178-2027-01-05",
+   "court": "cafc",
+   "docket": "26-1178",
+   "title": "Exum v. HHS",
+   "date": "2027-01-05",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "Washington, DC",
+   "room": "Panel D · Courtroom 201",
+   "origin": "CFC",
+   "issue": null,
+   "notes": null,
+   "no_argument": false,
+   "links": {
+    "calendar": "https://www.cafc.uscourts.gov/wp-content/uploads/OralArguments/PublicCalendar-January2027.pdf",
+    "live": "https://www.cafc.uscourts.gov/home/oral-argument/listen-to-oral-arguments/"
+   },
+   "live_note": null
+  },
+  {
+   "id": "cafc-26-1750-2027-01-05",
+   "court": "cafc",
+   "docket": "26-1750",
+   "title": "Dixon v. Collins",
+   "date": "2027-01-05",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "Washington, DC",
+   "room": "Panel D · Courtroom 201",
+   "origin": "CAVC",
+   "issue": null,
+   "notes": null,
+   "no_argument": true,
+   "links": {
+    "calendar": "https://www.cafc.uscourts.gov/wp-content/uploads/OralArguments/PublicCalendar-January2027.pdf",
+    "live": "https://www.cafc.uscourts.gov/home/oral-argument/listen-to-oral-arguments/"
+   },
+   "live_note": null
+  },
+  {
    "id": "cafc-26-1824-2027-01-05",
    "court": "cafc",
    "docket": "26-1824",
    "title": "Dickerson-Brown v. MSPB",
+   "date": "2027-01-05",
+   "time_local": "10:00",
+   "tz": "America/New_York",
+   "location": "Washington, DC",
+   "room": "Panel D · Courtroom 201",
+   "origin": "MSPB",
+   "issue": null,
+   "notes": null,
+   "no_argument": true,
+   "links": {
+    "calendar": "https://www.cafc.uscourts.gov/wp-content/uploads/OralArguments/PublicCalendar-January2027.pdf",
+    "live": "https://www.cafc.uscourts.gov/home/oral-argument/listen-to-oral-arguments/"
+   },
+   "live_note": null
+  },
+  {
+   "id": "cafc-26-1825-2027-01-05",
+   "court": "cafc",
+   "docket": "26-1825",
+   "title": "Eshenaur v. MSPB",
    "date": "2027-01-05",
    "time_local": "10:00",
    "tz": "America/New_York",
@@ -3187,7 +3187,7 @@
    "time_local": "10:00",
    "tz": "America/New_York",
    "location": "Washington, DC",
-   "room": "Panel I · Courtroom 201",
+   "room": "Panel J · Courtroom 402",
    "origin": "PTO",
    "issue": null,
    "notes": null,
@@ -3247,7 +3247,7 @@
    "time_local": "10:00",
    "tz": "America/New_York",
    "location": "Washington, DC",
-   "room": "Panel I · Courtroom 201",
+   "room": "Panel J · Courtroom 402",
    "origin": "MSPB",
    "issue": null,
    "notes": null,
@@ -3267,7 +3267,7 @@
    "time_local": "10:00",
    "tz": "America/New_York",
    "location": "Washington, DC",
-   "room": "Panel I · Courtroom 201",
+   "room": "Panel J · Courtroom 402",
    "origin": "MSPB",
    "issue": null,
    "notes": null,
@@ -18922,11 +18922,9 @@
    "room": "Courtroom 1",
    "origin": "Immigration · C. CA",
    "issue": null,
-   "notes": [
-    "10 min per side"
-   ],
+   "notes": null,
    "panel": null,
-   "no_argument": false,
+   "no_argument": true,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-02-04&loc=PAS",
     "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
@@ -23885,11 +23883,9 @@
    "room": "Courtroom 1",
    "origin": "Immigration · S. CA",
    "issue": null,
-   "notes": [
-    "10 min per side"
-   ],
+   "notes": null,
    "panel": null,
-   "no_argument": false,
+   "no_argument": true,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-02-11&loc=PAS",
     "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
@@ -23908,11 +23904,9 @@
    "room": "Courtroom 1",
    "origin": "Immigration · C. CA",
    "issue": null,
-   "notes": [
-    "10 min per side"
-   ],
+   "notes": null,
    "panel": null,
-   "no_argument": false,
+   "no_argument": true,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-02-11&loc=PAS",
     "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
@@ -24046,11 +24040,9 @@
    "room": "Courtroom 1",
    "origin": "Immigration · C. CA",
    "issue": null,
-   "notes": [
-    "10 min per side"
-   ],
+   "notes": null,
    "panel": null,
-   "no_argument": false,
+   "no_argument": true,
    "links": {
     "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-02-11&loc=PAS",
     "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
@@ -25096,29 +25088,6 @@
    "court": "ca9",
    "docket": "25-3718",
    "title": "Avino, et al. v. Crocs, Inc.",
-   "date": "2027-02-12",
-   "time_local": "10:00",
-   "tz": "America/Los_Angeles",
-   "location": "San Francisco",
-   "room": "Courtroom 3, 3rd Floor Rm 307",
-   "origin": "Civil · N. CA",
-   "issue": null,
-   "notes": [
-    "15 min per side"
-   ],
-   "panel": null,
-   "no_argument": false,
-   "links": {
-    "calendar": "https://www.ca9.uscourts.gov/cases/calendar/calendar-week/?date=2027-02-12&loc=SF",
-    "live": "https://www.ca9.uscourts.gov/media/live-oral-arguments"
-   },
-   "live_note": "Every 9th Circuit argument is streamed live on YouTube."
-  },
-  {
-   "id": "ca9-25-3736-2027-02-12",
-   "court": "ca9",
-   "docket": "25-3736",
-   "title": "USA v. iRhythm Technologies, Inc.",
    "date": "2027-02-12",
    "time_local": "10:00",
    "tz": "America/Los_Angeles",
