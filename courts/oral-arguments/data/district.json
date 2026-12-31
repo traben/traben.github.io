@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T19:41:46+00:00",
+ "generated_at": "2026-12-31T01:49:05+00:00",
  "cases": [
   {
    "id": "dcd-26-cv-477",
@@ -42,6 +42,18 @@
     }
    ],
    "recent": [
+    {
+     "date": "2026-12-30",
+     "entry": 200,
+     "text": "RESPONSE re Order,, on Special Master, Plaintiffs' Response to Defendants' Response to Court's November 18, 2026 Minute Order filed by DC PRESERVATION LEAGUE, ALEX DICKSON, DAVE ROBERTS. (Zimliki, Lindsay) (Entered: 12/30/2026)",
+     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289401/gov.uscourts.dcd.289401.200.0.pdf"
+    },
+    {
+     "date": "2026-12-30",
+     "entry": 199,
+     "text": "RESPONSE re 194 MOTION to Stay re 189 Order on Motion for Preliminary Injunction, Order on Motion to Stay, 188 Memorandum & Opinion Pending Appeal filed by DC PRESERVATION LEAGUE, ALEX DICKSON, DAVE ROBERTS. (Deffebach, Anna) (Entered: 12/30/2026)",
+     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289401/gov.uscourts.dcd.289401.199.0.pdf"
+    },
     {
      "date": "2026-12-29",
      "entry": null,
@@ -89,18 +101,6 @@
      "entry": 195,
      "text": "STATUS REPORT re: December 9 Minute Order and Defendants' Response (193) by DC PRESERVATION LEAGUE, ALEX DICKSON, DAVE ROBERTS. (Samburg, Mark) (Entered: 12/17/2026)",
      "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289401/gov.uscourts.dcd.289401.195.0_2.pdf"
-    },
-    {
-     "date": "2026-12-16",
-     "entry": 194,
-     "text": "MOTION to Stay re 189 Order on Motion for Preliminary Injunction, Order on Motion to Stay, 188 Memorandum & Opinion Pending Appeal by JESSICA BOWRON, DOUG BURGUM, DEPARTMENT OF INTERIOR, NATIONAL PARK SERVICE. (Robertson, Michael) (Entered: 12/16/2026)",
-     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289401/gov.uscourts.dcd.289401.194.0_2.pdf"
-    },
-    {
-     "date": "2026-12-15",
-     "entry": 193,
-     "text": "RESPONSE re Order,, Order,,,,,,, filed by JESSICA BOWRON, DOUG BURGUM, DEPARTMENT OF INTERIOR, NATIONAL PARK SERVICE. (Robertson, Michael) (Entered: 12/15/2026)",
-     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289401/gov.uscourts.dcd.289401.193.0.pdf"
     }
    ],
    "brief": {
@@ -261,7 +261,7 @@
     "through": "2026-10-30",
     "author": "Claude (AI)"
    },
-   "updated": "2026-12-30",
+   "updated": "2026-12-31",
    "stale": false
   },
   {
@@ -284,12 +284,7 @@
     "source_label": "Court's site"
    },
    "hearings": [],
-   "deadlines": [
-    {
-     "date": "2026-12-30",
-     "what": "Those filings are due by 12/30/2026."
-    }
-   ],
+   "deadlines": [],
    "recent": [
     {
      "date": "2026-12-30",
@@ -470,7 +465,7 @@
     "through": "2026-11-09",
     "author": "Claude (AI)"
    },
-   "updated": "2026-12-30",
+   "updated": "2026-12-31",
    "stale": false
   },
   {
@@ -501,7 +496,7 @@
      "date": "2026-12-18",
      "entry": 152,
      "text": "NOTICE OF WITHDRAWAL OF APPEARANCE as to AMERICAN INSTITUTE OF ARCHITECTS, COALITION TO PROTECT AMERICA'S NATIONAL PARKS, COMMITTEE OF 100 ON THE FEDERAL CITY, CULTURAL LANDSCAPE FOUNDATION, DC PRESERVATION LEAGUE, NATIONAL PARKS CONSERVATION ASSOCIATION, NATIONAL TRUST FOR HISTORIC PRESERVATION IN THE UNITED STATES. Attorney Caitlin Grace McCurdy terminated. (McCurdy, Caitlin) (Entered: 12/18/2026)",
-     "doc": null
+     "doc": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289572/gov.uscourts.dcd.289572.152.0.pdf"
     },
     {
      "date": "2026-12-18",
@@ -700,7 +695,7 @@
     "through": "2026-11-09",
     "author": "Claude (AI)"
    },
-   "updated": "2026-12-30",
+   "updated": "2026-12-31",
    "stale": false
   },
   {
@@ -925,7 +920,7 @@
     "through": "2026-11-09",
     "author": "Claude (AI)"
    },
-   "updated": "2026-12-30",
+   "updated": "2026-12-31",
    "stale": false
   }
  ]
