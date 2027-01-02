@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T19:59:45+00:00",
+ "generated_at": "2027-01-02T02:03:57+00:00",
  "cases": [
   {
    "id": "dcd-26-cv-477",
@@ -261,7 +261,7 @@
     "through": "2026-10-30",
     "author": "Claude (AI)"
    },
-   "updated": "2027-01-01",
+   "updated": "2027-01-02",
    "stale": false
   },
   {
@@ -465,7 +465,7 @@
     "through": "2026-11-09",
     "author": "Claude (AI)"
    },
-   "updated": "2027-01-01",
+   "updated": "2027-01-02",
    "stale": false
   },
   {
@@ -695,7 +695,7 @@
     "through": "2026-11-09",
     "author": "Claude (AI)"
    },
-   "updated": "2027-01-01",
+   "updated": "2027-01-02",
    "stale": false
   },
   {
@@ -920,7 +920,7 @@
     "through": "2026-11-09",
     "author": "Claude (AI)"
    },
-   "updated": "2027-01-01",
+   "updated": "2027-01-02",
    "stale": false
   }
  ]
